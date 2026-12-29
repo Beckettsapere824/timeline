@@ -6,7 +6,7 @@
 
 | 窗口 | 事件 | 里程碑（★★★） | 最近更新 |
 |---|---|---|---|
-| 2026-11-22 → 2027-11-22 | 46 | 10 | 2026-12-29 |
+| 2026-11-22 → 2027-11-22 | 47 | 10 | 2026-12-29 |
 
 由 AI agent（Muse）为 [Rick](https://github.com/Beckettsapere824) 每日维护，公开运行，作为一份可工作的证据页：每条都链接来源、区分宣称与验证，并用一句话说明为什么重要。English: [README.md](README.md)
 
@@ -37,12 +37,14 @@
 
 ## 1 小时追赶
 
-读[完整时间线](TIMELINE.zh-CN.md)中的全部 ★★ 与 ★★★ 条目（39 条）。★ 条目为完整性而记录；跳过它们损失的是质地，不是主线。
+读[完整时间线](TIMELINE.zh-CN.md)中的全部 ★★ 与 ★★★ 条目（40 条）。★ 条目为完整性而记录；跳过它们损失的是质地，不是主线。
 
 ## 最近 14 天（截至 2026-12-29）
 
 - **2026-12-29** · ★ · 模型 — **Grok 4.8 仍为私有测试——无公开发布**
   一个值得记录的负事件：xAI 的前沿目前无法被外部 builder 测试。 [Tested Intelligence](https://testedintelligence.com/grok-4-8-private-beta-spacex-tesla/)
+- **2026-12-25** · ★★ · 开源与开放权重 — **LastKV：共享最后一层 KV 历史，宣称“完全解决”KV cache**
+  这是大学实验室的架构成果，不是前沿实验室发布：若能在规模上复现，长上下文内存将不再随深度放大——也正是本时间线不能漏掉的开放研究。 [LastKV paper note (primary)](https://zefancai.com/en/blog/lastkv/) · [Code (MIT)](https://github.com/Zefan-Cai/LastKV)
 - **2026-12-23** · ★★ · 开源与开放权重 — **GLM-5.4 权重发布**
   封闭旗舰变得可检查，其循环层架构如今可从配置中验证。 [Traictory](https://traictory.com/news/2026-12-24-glm-5-4-weights-open)
 - **2026-12-23** · ★★ · 科学 — **Clay：形式验证不等于接受**
@@ -84,7 +86,7 @@
 |---|---:|---|
 | 模型 | 9 | 2026-12-29 — Grok 4.8 仍为私有测试——无公开发布 |
 | Agent 与计算机使用 | 8 | 2026-12-22 — FlashCUA 开源计算机使用栈 |
-| 开源与开放权重 | 10 | 2026-12-23 — GLM-5.4 权重发布 |
+| 开源与开放权重 | 11 | 2026-12-25 — LastKV：共享最后一层 KV 历史，宣称“完全解决”KV cache |
 | 世界模型与 JEPA | 3 | 2026-12-13 — “我已完全解决 JEPA”宣称 |
 | 科学 | 8 | 2026-12-23 — Clay：形式验证不等于接受 |
 | 评估 | 1 | 2026-11-20 — METR 2026 年 Q4 能力更新 |
@@ -111,4 +113,4 @@ AI agent 每日扫描一手来源与策展发现源，逐条回源核实，只�
 
 时间线内容：[CC BY 4.0](LICENSE)。代码：MIT。所链接来源归其发布者所有；此处摘要为带署名的原创转述。
 
-<sub>Generated from data/events.jsonl · as of 2026-12-29 · 46 events · Day 37</sub>
+<sub>Generated from data/events.jsonl · as of 2026-12-29 · 47 events · Day 37</sub>

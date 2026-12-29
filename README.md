@@ -6,7 +6,7 @@
 
 | Window | Events | Milestones (★★★) | Last updated |
 |---|---|---|---|
-| 2026-11-22 → 2027-11-22 | 46 | 10 | 2026-12-29 |
+| 2026-11-22 → 2027-11-22 | 47 | 10 | 2026-12-29 |
 
 Maintained daily by an AI agent (Muse) for [Rick](https://github.com/Beckettsapere824), in public, as a working evidence page: every entry links its source, separates claims from verification, and states why it matters in one sentence. 中文版：[README.zh-CN.md](README.zh-CN.md)
 
@@ -37,12 +37,14 @@ Only the milestones. If you read nothing else, read these in order:
 
 ## Catch up in an hour
 
-Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (39 entries). ★ entries are recorded for completeness; skipping them loses texture, not the plot.
+Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (40 entries). ★ entries are recorded for completeness; skipping them loses texture, not the plot.
 
 ## Latest 14 days (to 2026-12-29)
 
 - **2026-12-29** · ★ · Models — **Grok 4.8 stays private beta — no public launch**
   A negative event worth recording: xAI's frontier is currently untestable by outside builders. [Tested Intelligence](https://testedintelligence.com/grok-4-8-private-beta-spacex-tesla/)
+- **2026-12-25** · ★★ · Open source & open weights — **LastKV: one shared last-layer KV history, announced as “completely solved”**
+  A university-lab architecture result, not a frontier-lab release: if it replicates at scale, long-context memory stops scaling with depth — and it is exactly the kind of open research this timeline must not miss. [LastKV paper note (primary)](https://zefancai.com/en/blog/lastkv/) · [Code (MIT)](https://github.com/Zefan-Cai/LastKV)
 - **2026-12-23** · ★★ · Open source & open weights — **GLM-5.4 weights released**
   The closed flagship becomes inspectable, and its looped-layer architecture is now verifiable from config. [Traictory](https://traictory.com/news/2026-12-24-glm-5-4-weights-open)
 - **2026-12-23** · ★★ · Science — **Clay: formal verification is not acceptance**
@@ -84,7 +86,7 @@ Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (39 en
 |---|---:|---|
 | Models | 9 | 2026-12-29 — Grok 4.8 stays private beta — no public launch |
 | Agents & computer use | 8 | 2026-12-22 — FlashCUA open computer-use stack |
-| Open source & open weights | 10 | 2026-12-23 — GLM-5.4 weights released |
+| Open source & open weights | 11 | 2026-12-25 — LastKV: one shared last-layer KV history, announced as “completely solved” |
 | World models & JEPA | 3 | 2026-12-13 — “I've completely solved JEPA” claim |
 | Science | 8 | 2026-12-23 — Clay: formal verification is not acceptance |
 | Evals | 1 | 2026-11-20 — METR Q4 2026 capability update |
@@ -111,4 +113,4 @@ Corrections are appended, not silently rewritten; git history is part of the evi
 
 Timeline content: [CC BY 4.0](LICENSE). Code: MIT. Linked sources belong to their publishers; summaries here are original paraphrase with attribution.
 
-<sub>Generated from data/events.jsonl · as of 2026-12-29 · 46 events · Day 37</sub>
+<sub>Generated from data/events.jsonl · as of 2026-12-29 · 47 events · Day 37</sub>

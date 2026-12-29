@@ -1,6 +1,6 @@
 # 完整时间线
 
-最新在前。窗口：2026-11-22（第 0 天）→ 2027-11-22（第 365 天）。截至 2026-12-29（第 37 天），共 46 条事件。另含 2026-11-20 的两条序章，因为它们触发了锚点长文。
+最新在前。窗口：2026-11-22（第 0 天）→ 2027-11-22（第 365 天）。截至 2026-12-29（第 37 天），共 47 条事件。另含 2026-11-20 的两条序章，因为它们触发了锚点长文。
 
 ## 2026-12
 
@@ -11,6 +11,14 @@ Musk 澄清 Grok 4.8 仅在 SpaceX、Tesla 与可信合作伙伴内部测试，�
 **为什么重要：** 一个值得记录的负事件：xAI 的前沿目前无法被外部 builder 测试。
 
 <sub>模型 · 状态：已报道 · 证据：claim · 主体：xAI / SpaceXSI · 来源：[Tested Intelligence](https://testedintelligence.com/grok-4-8-private-beta-spacex-tesla/)</sub>
+
+### 2026-12-25 · ★★ · LastKV：共享最后一层 KV 历史，宣称“完全解决”KV cache
+
+Cai 在 X 宣布 LastKV：较早的 chunk 只保留最后一层 KV、供所有层共享，作者实测 3B 模型 128K 上下文 KV 内存从 36.0 降至 3.75 GiB，质量保持或提升；代码与 8B 检查点已以 MIT 公开。合作者确认约 10 倍削减属实，但反对“完全解决”：它须训练进模型、稠密注意力仍是二次复杂度、cache 仍随上下文增长。
+
+**为什么重要：** 这是大学实验室的架构成果，不是前沿实验室发布：若能在规模上复现，长上下文内存将不再随深度放大——也正是本时间线不能漏掉的开放研究。
+
+<sub>开源与开放权重 · 状态：宣称·未验证 · 证据：primary · 主体：Zefan Cai et al. (UW–Madison / Adobe Research) · 来源：[LastKV paper note (primary)](https://zefancai.com/en/blog/lastkv/) · [Code (MIT)](https://github.com/Zefan-Cai/LastKV)</sub>
 
 ### 2026-12-23 · ★★ · GLM-5.4 权重发布
 

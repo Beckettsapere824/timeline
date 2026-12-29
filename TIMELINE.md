@@ -1,6 +1,6 @@
 # Full timeline
 
-Newest first. Window: 2026-11-22 (Day 0) → 2027-11-22 (Day 365). As of 2026-12-29 (Day 37), 46 events. Two prologue entries from 2026-11-20 are included because they triggered the anchor essay.
+Newest first. Window: 2026-11-22 (Day 0) → 2027-11-22 (Day 365). As of 2026-12-29 (Day 37), 47 events. Two prologue entries from 2026-11-20 are included because they triggered the anchor essay.
 
 ## 2026-12
 
@@ -11,6 +11,14 @@ Musk clarified Grok 4.8 is only beta testing inside SpaceX, Tesla and trusted pa
 **Why it matters:** A negative event worth recording: xAI's frontier is currently untestable by outside builders.
 
 <sub>Models · Status: reported · Evidence: claim · Actor: xAI / SpaceXSI · Source: [Tested Intelligence](https://testedintelligence.com/grok-4-8-private-beta-spacex-tesla/)</sub>
+
+### 2026-12-25 · ★★ · LastKV: one shared last-layer KV history, announced as “completely solved”
+
+Cai announced LastKV on X: older chunks keep only last-layer KV, shared by every layer, cutting measured KV memory at 128K on a 3B model from 36.0 to 3.75 GiB with quality held or improved in author-run tests; code and an 8B checkpoint are public under MIT. A collaborator confirmed the ~10x reduction but disputed “completely solved”: it must be trained in, dense attention stays quadratic, and cache still grows with context.
+
+**Why it matters:** A university-lab architecture result, not a frontier-lab release: if it replicates at scale, long-context memory stops scaling with depth — and it is exactly the kind of open research this timeline must not miss.
+
+<sub>Open source & open weights · Status: claimed · unverified · Evidence: primary · Actor: Zefan Cai et al. (UW–Madison / Adobe Research) · Source: [LastKV paper note (primary)](https://zefancai.com/en/blog/lastkv/) · [Code (MIT)](https://github.com/Zefan-Cai/LastKV)</sub>
 
 ### 2026-12-23 · ★★ · GLM-5.4 weights released
 

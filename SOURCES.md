@@ -67,6 +67,15 @@ circle · World Labs · Physical Intelligence · Runway · Alibaba AMAP CV Lab.
 A JEPA/world-model claim without paper, code or weights is recorded as a
 claim and then watched for artifacts.
 
+**Research frontier — university and corporate research labs (daily):**
+architecture, inference and systems results often come from outside the
+frontier labs (e.g. LastKV, UW–Madison / Adobe Research, 2026-12-25).
+Discovery runs over arXiv (cs.CL/cs.LG/cs.AI), OpenReview, Hugging Face
+Daily Papers and Papers With Code, plus Adobe Research, Microsoft Research,
+NVIDIA Research and university groups with a record of checkable artifacts.
+A result enters only with paper, code or weights attached; a viral claim
+without artifacts is recorded as a claim and watched.
+
 **Institutions and evals (daily):** METR · Clay Mathematics Institute ·
 Epoch AI · *Science* / *Nature* (AI breakthroughs) · frontier-lab policy
 posts and the regulators they address.
