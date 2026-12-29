@@ -114,7 +114,7 @@ Gil 论证 AI 能力指数复合增长，而理解与部署大致线性增长，
 
 **为什么重要：** 这是窗口内对非实验室读者最具传播力的 catch-up 地图，也是本时间线公开存在的原因。
 
-<sub>设定议程的长文 · 状态：已确认 · 证据：reporting · 主体：Elad Gil · 来源：[Calcalist](https://www.calcalistech.com/ctechnews/article/hjmwh8c11xx)</sub>
+<sub>设定议程的长文 · 状态：已确认 · 证据：primary · 主体：Elad Gil · 来源：[Elad Blog (primary)](https://blog.eladgil.com/p/ai-10x-in-2027) · [Calcalist (amplification)](https://www.calcalistech.com/ctechnews/article/hjmwh8c11xx)</sub>
 
 ### 2026-12-16 · ★ · llama.cpp v1.2.0 服务模式
 

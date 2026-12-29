@@ -49,15 +49,43 @@ redirects to login; public profile and post pages are readable). So:
   (sourced amplification, institutional response, or durable framing),
   not merely because it was popular.
 
-### Watchlist (people whose posts can move the agenda)
+### Watchlist — labs first, people second
 
-Alexandr Wang (@alexandr_wang) · Elad Gil · Jack Clark · Dario Amodei ·
-Sam Altman (@sama) · Demis Hassabis (@demishassabis) · Yann LeCun (@ylecun) ·
-Andrej Karpathy (@karpathy) · Jakub Pachocki · Elon Musk (@elonmusk, for
-xAI/Grok announcements and amplification signal).
+Labs are tracked through their primary channels (blog, changelog, docs,
+GitHub/Hugging Face orgs), checked daily. People are tracked for statements
+that change what builders should believe or decide — not for commentary.
 
-This list is deliberately short. It grows only when someone repeatedly
-passes the inclusion test from outside it.
+**Frontier labs (daily):** OpenAI · Anthropic · Google DeepMind ·
+Meta Superintelligence Labs · xAI / SpaceXSI · Mistral AI.
+
+**Open-weight and applied labs (daily):** DeepSeek · Alibaba Qwen ·
+Moonshot AI (Kimi) · Z.ai (GLM) · MiniMax · Allen Institute for AI (Ai2) ·
+Amazon Frontier Model Research · NVIDIA Research · Microsoft AI.
+
+**World models, JEPA and robotics (daily):** Meta FAIR / Yann LeCun's
+circle · World Labs · Physical Intelligence · Runway · Alibaba AMAP CV Lab.
+A JEPA/world-model claim without paper, code or weights is recorded as a
+claim and then watched for artifacts.
+
+**Institutions and evals (daily):** METR · Clay Mathematics Institute ·
+Epoch AI · *Science* / *Nature* (AI breakthroughs) · frontier-lab policy
+posts and the regulators they address.
+
+**People — signal-dense, read closely:** Alexandr Wang (@alexandr_wang) ·
+Dario Amodei · Jack Clark · Jakub Pachocki · Demis Hassabis
+(@demishassabis) · Yann LeCun (@ylecun) · Andrej Karpathy (@karpathy) ·
+Elad Gil (@eladgil) · Simon Willison.
+
+**People — high-volume, filtered hard:** Elon Musk (@elonmusk) ·
+Sam Altman (@sama) · Mark Zuckerberg. Most of what they post is not
+timeline material. Only three things pass: a model/product/policy
+announcement, a capability or timeline claim attributable to their lab, or
+amplification of an agenda-setting essay (recorded as amplification, not as
+evidence). Memes, politics and engagement posts are ignored by design.
+
+This list is deliberately bounded. It grows only when a lab or person
+repeatedly passes the inclusion test from outside it, and shrinks when a
+source stops producing checkable signal.
 
 ## What is not used
 

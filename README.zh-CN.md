@@ -31,7 +31,7 @@
 - **2026-12-14** · ★★★ · Agent 与计算机使用 — **Skydive 计算机使用**
   计算机使用从截图循环跨入对话速度的连续感知-行动，使现有 GUI 成为可行的 agent 界面。 [OpenAI](https://openai.com/index/meet-skydive/)
 - **2026-12-17** · ★★★ · 设定议程的长文 — **《2027 年 AI 10 倍加速》**
-  这是窗口内对非实验室读者最具传播力的 catch-up 地图，也是本时间线公开存在的原因。 [Calcalist](https://www.calcalistech.com/ctechnews/article/hjmwh8c11xx)
+  这是窗口内对非实验室读者最具传播力的 catch-up 地图，也是本时间线公开存在的原因。 [Elad Blog (primary)](https://blog.eladgil.com/p/ai-10x-in-2027) · [Calcalist (amplification)](https://www.calcalistech.com/ctechnews/article/hjmwh8c11xx)
 - **2026-12-21** · ★★★ · 模型 — **Voyager 与 GPT-Ada（仅限邀请）**
   前沿正分裂为公开层与之上的合作伙伴专属层——决定真实上限的是访问权，而非存在本身。 [OpenAI](https://openai.com/index/voyager/)
 
@@ -68,7 +68,7 @@
 - **2026-12-17** · ★★ · 开源与开放权重 — **Mistral 5 Nano 与 Flash 预览权重**
   廉价可下载的 agent 模型持续进步，但许可门槛正在成为真正的访问约束。 [The Ledger](https://www.the-ledger.net/events/mistral-5-nano-flash-preview-nvidia-nemotron-coalition)
 - **2026-12-17** · ★★★ · 设定议程的长文 — **《2027 年 AI 10 倍加速》**
-  这是窗口内对非实验室读者最具传播力的 catch-up 地图，也是本时间线公开存在的原因。 [Calcalist](https://www.calcalistech.com/ctechnews/article/hjmwh8c11xx)
+  这是窗口内对非实验室读者最具传播力的 catch-up 地图，也是本时间线公开存在的原因。 [Elad Blog (primary)](https://blog.eladgil.com/p/ai-10x-in-2027) · [Calcalist (amplification)](https://www.calcalistech.com/ctechnews/article/hjmwh8c11xx)
 - **2026-12-16** · ★ · 开源与开放权重 — **llama.cpp v1.2.0 服务模式**
   本地推理变成个人可以像基础设施一样运行的持久多模型服务。 [s-scottek.com](https://s-scottek.com/news/llama-cpp-1-2-0-service-mode-moe-cache-release)
 - **2026-12-16** · ★★ · 开源与开放权重 — **Replit 收购 Cline；代码保持 Apache-2.0**

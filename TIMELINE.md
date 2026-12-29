@@ -114,7 +114,7 @@ Gil argued AI capability compounds exponentially while understanding and deploym
 
 **Why it matters:** The window's most viral catch-up map for non-lab readers — and the reason this timeline exists in public.
 
-<sub>Essays that set the agenda · Status: confirmed · Evidence: reporting · Actor: Elad Gil · Source: [Calcalist](https://www.calcalistech.com/ctechnews/article/hjmwh8c11xx)</sub>
+<sub>Essays that set the agenda · Status: confirmed · Evidence: primary · Actor: Elad Gil · Source: [Elad Blog (primary)](https://blog.eladgil.com/p/ai-10x-in-2027) · [Calcalist (amplification)](https://www.calcalistech.com/ctechnews/article/hjmwh8c11xx)</sub>
 
 ### 2026-12-16 · ★ · llama.cpp v1.2.0 service mode
 

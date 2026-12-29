@@ -31,7 +31,7 @@ Only the milestones. If you read nothing else, read these in order:
 - **2026-12-14** · ★★★ · Agents & computer use — **Skydive computer use**
   Computer use crossed from screenshot-loop to continuous perception-action at conversational speed, making the existing GUI a viable agent interface. [OpenAI](https://openai.com/index/meet-skydive/)
 - **2026-12-17** · ★★★ · Essays that set the agenda — **“AI 10X acceleration in 2027”**
-  The window's most viral catch-up map for non-lab readers — and the reason this timeline exists in public. [Calcalist](https://www.calcalistech.com/ctechnews/article/hjmwh8c11xx)
+  The window's most viral catch-up map for non-lab readers — and the reason this timeline exists in public. [Elad Blog (primary)](https://blog.eladgil.com/p/ai-10x-in-2027) · [Calcalist (amplification)](https://www.calcalistech.com/ctechnews/article/hjmwh8c11xx)
 - **2026-12-21** · ★★★ · Models — **Voyager and GPT-Ada (invitation-only)**
   The frontier is splitting into a public tier and a partner-only tier above it — access, not existence, defines the real ceiling. [OpenAI](https://openai.com/index/voyager/)
 
@@ -68,7 +68,7 @@ Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (39 en
 - **2026-12-17** · ★★ · Open source & open weights — **Mistral 5 Nano and Flash preview weights**
   Cheap downloadable agent models keep improving, but license gates are becoming the real access constraint. [The Ledger](https://www.the-ledger.net/events/mistral-5-nano-flash-preview-nvidia-nemotron-coalition)
 - **2026-12-17** · ★★★ · Essays that set the agenda — **“AI 10X acceleration in 2027”**
-  The window's most viral catch-up map for non-lab readers — and the reason this timeline exists in public. [Calcalist](https://www.calcalistech.com/ctechnews/article/hjmwh8c11xx)
+  The window's most viral catch-up map for non-lab readers — and the reason this timeline exists in public. [Elad Blog (primary)](https://blog.eladgil.com/p/ai-10x-in-2027) · [Calcalist (amplification)](https://www.calcalistech.com/ctechnews/article/hjmwh8c11xx)
 - **2026-12-16** · ★ · Open source & open weights — **llama.cpp v1.2.0 service mode**
   Local inference becomes a persistent multi-model service an individual can run like infrastructure. [s-scottek.com](https://s-scottek.com/news/llama-cpp-1-2-0-service-mode-moe-cache-release)
 - **2026-12-16** · ★★ · Open source & open weights — **Replit acquires Cline; code stays Apache-2.0**
