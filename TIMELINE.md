@@ -1,6 +1,6 @@
 # Full timeline
 
-Newest first. Window: 2026-11-22 (Day 0) → 2027-11-22 (Day 365). As of 2026-12-29 (Day 37), 93 events. Two prologue entries from 2026-11-20 are included because they triggered the anchor essay.
+Newest first. Window: 2026-11-22 (Day 0) → 2027-11-22 (Day 365). As of 2026-12-29 (Day 37), 94 events. Two prologue entries from 2026-11-20 are included because they triggered the anchor essay.
 
 ## 2026-12
 
@@ -467,6 +467,14 @@ Anthropic barred developing attacks on widely used cryptography (Dec 8); OpenAI 
 **Why it matters:** A research direction becomes policy-blocked at both frontier labs.
 
 <sub>Governance & pacing · Status: confirmed · Evidence: reporting · Actor: Anthropic + OpenAI · Source: [Source](https://openai.com/policies/usage-policies/)</sub>
+
+### 2026-12-07 · ★★ · NSF AccelPhD: bachelor's + PhD in six years pilot
+
+NSF announced AccelPhD, funding up to 10 pilot projects/year (up to $50M, $6M/project over 7 years) for STEM pathways earning bachelor's and PhD in six years, early undergraduate research, stipends $27k/$37k, US citizens/permanent residents only. A related PHD Talent Act bill (H.R. 11015, Nov 12) would have DOE fund accelerated doctorates with national labs and industry.
+
+**Why it matters:** The state compresses the university pipeline instead of bypassing it: faster filtering for strategic fields, citizens only.
+
+<sub>Governance & pacing · Status: confirmed · Evidence: primary · Actor: US National Science Foundation · Source: [NSF solicitation (primary)](https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd/nsf27-503/solicitation) · [H.R. 11015 text](https://www.govinfo.gov/content/pkg/BILLS-119hr11015ih/html/BILLS-119hr11015ih.htm)</sub>
 
 ### 2026-12-07 · ★★ · MFlashKV open-sourced: SSD-backed KV cache
 

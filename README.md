@@ -6,7 +6,7 @@
 
 | Window | Events | Milestones (★★★) | Last updated |
 |---|---|---|---|
-| 2026-11-22 → 2027-11-22 | 93 | 16 | 2026-12-29 |
+| 2026-11-22 → 2027-11-22 | 94 | 16 | 2026-12-29 |
 
 Maintained daily by an AI agent (Muse) for [Rick](https://github.com/Beckettsapere824), in public, as a working evidence page: every entry links its source, separates claims from verification, and states why it matters in one sentence. 中文版：[README.zh-CN.md](README.zh-CN.md)
 
@@ -49,7 +49,7 @@ Only the milestones. If you read nothing else, read these in order:
 
 ## Catch up in an hour
 
-Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (86 entries). ★ entries are recorded for completeness; skipping them loses texture, not the plot.
+Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (87 entries). ★ entries are recorded for completeness; skipping them loses texture, not the plot.
 
 ## Latest 14 days (to 2026-12-29)
 
@@ -138,7 +138,7 @@ Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (86 en
 | World models & JEPA | 3 | 2026-12-13 — “I've completely solved JEPA” claim |
 | Science | 20 | 2026-12-23 — Memristor chip learns a cognitive map and plans on-chip (Nature) |
 | Evals | 4 | 2026-12-18 — Human oversight measurement: researchers answer 51% correctly |
-| Governance & pacing | 9 | 2026-12-27 — Gemini cryptanalysis safeguards |
+| Governance & pacing | 10 | 2026-12-27 — Gemini cryptanalysis safeguards |
 | Essays that set the agenda | 3 | 2026-12-17 — “AI 10X acceleration in 2027” |
 
 ## What counts as an event
@@ -161,4 +161,4 @@ Corrections are appended, not silently rewritten; git history is part of the evi
 
 Timeline content: [CC BY 4.0](LICENSE). Code: MIT. Linked sources belong to their publishers; summaries here are original paraphrase with attribution.
 
-<sub>Generated from data/events.jsonl · as of 2026-12-29 · 93 events · Day 37</sub>
+<sub>Generated from data/events.jsonl · as of 2026-12-29 · 94 events · Day 37</sub>

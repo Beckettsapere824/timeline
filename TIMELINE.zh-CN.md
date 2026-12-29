@@ -1,6 +1,6 @@
 # 完整时间线
 
-最新在前。窗口：2026-11-22（第 0 天）→ 2027-11-22（第 365 天）。截至 2026-12-29（第 37 天），共 93 条事件。另含 2026-11-20 的两条序章，因为它们触发了锚点长文。
+最新在前。窗口：2026-11-22（第 0 天）→ 2027-11-22（第 365 天）。截至 2026-12-29（第 37 天），共 94 条事件。另含 2026-11-20 的两条序章，因为它们触发了锚点长文。
 
 ## 2026-12
 
@@ -467,6 +467,14 @@ Anthropic 禁止开发针对广泛使用密码学的攻击（12-08）；OpenAI �
 **为什么重要：** 一个研究方向在两家前沿实验室被政策封锁。
 
 <sub>治理与定速 · 状态：已确认 · 证据：reporting · 主体：Anthropic + OpenAI · 来源：[Source](https://openai.com/policies/usage-policies/)</sub>
+
+### 2026-12-07 · ★★ · NSF AccelPhD：六年本博连读试点
+
+NSF 宣布 AccelPhD，每年资助至多 10 个试点（总额至多 5000 万美元、每项目 7 年至多 600 万），STEM 本博六年连读、本科早期进研究、津贴 2.7 万/3.7 万美元，仅限美国公民/永久居民。相关法案 PHD Talent Act（H.R. 11015，11-12）拟由能源部资助与国家实验室和产业合作的加速博士项目。
+
+**为什么重要：** 国家选择压缩大学管道而非绕过它：战略领域加速筛选，且仅限本国公民。
+
+<sub>治理与定速 · 状态：已确认 · 证据：primary · 主体：US National Science Foundation · 来源：[NSF solicitation (primary)](https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd/nsf27-503/solicitation) · [H.R. 11015 text](https://www.govinfo.gov/content/pkg/BILLS-119hr11015ih/html/BILLS-119hr11015ih.htm)</sub>
 
 ### 2026-12-07 · ★★ · MFlashKV 开源：SSD 支撑的 KV cache
 
