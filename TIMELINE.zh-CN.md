@@ -1,6 +1,6 @@
 # 完整时间线
 
-最新在前。窗口：2026-11-22（第 0 天）→ 2027-11-22（第 365 天）。截至 2026-12-29（第 37 天），共 47 条事件。另含 2026-11-20 的两条序章，因为它们触发了锚点长文。
+最新在前。窗口：2026-11-22（第 0 天）→ 2027-11-22（第 365 天）。截至 2026-12-29（第 37 天），共 49 条事件。另含 2026-11-20 的两条序章，因为它们触发了锚点长文。
 
 ## 2026-12
 
@@ -19,6 +19,14 @@ Cai 在 X 宣布 LastKV：较早的 chunk 只保留最后一层 KV、供所有�
 **为什么重要：** 这是大学实验室的架构成果，不是前沿实验室发布：若能在规模上复现，长上下文内存将不再随深度放大——也正是本时间线不能漏掉的开放研究。
 
 <sub>开源与开放权重 · 状态：宣称·未验证 · 证据：primary · 主体：Zefan Cai et al. (UW–Madison / Adobe Research) · 来源：[LastKV paper note (primary)](https://zefancai.com/en/blog/lastkv/) · [Code (MIT)](https://github.com/Zefan-Cai/LastKV)</sub>
+
+### 2026-12-23 · ★★ · 忆阻器芯片在片上学习认知地图并规划（《自然》）
+
+USC 主导团队在《自然》发表台积电 22nm 忆阻系统级芯片，用局部预测规则学习海马式认知地图并全程片上规划：模拟 100 房间迷宫平均 16.28 步（最优 15.53），规划时间由 26.5ms 降至 2.05ms。仍是模拟、小规模、非产品。
+
+**为什么重要：** 学习与规划硬件是大学主导的前沿；它不与前沿模型拼能力，它探索的是另一种基质。
+
+<sub>科学 · 状态：已确认 · 证据：reporting · 主体：USC-led team (Graz TU, UMass Amherst, TetraMem, TSMC) · 来源：[Dong-A Science (reporting)](https://dongascience.com/en/news/81564)</sub>
 
 ### 2026-12-23 · ★★ · GLM-5.4 权重发布
 
@@ -147,6 +155,14 @@ Apache-2.0 计算机使用 agent 框架：沙箱化 agent、凭据保留在沙�
 **为什么重要：** 一个用模型之外的确定性控制约束计算机使用 agent 的参考设计。
 
 <sub>Agent 与计算机使用 · 状态：已报道 · 证据：reporting · 主体：NVIDIA Labs · 来源：[DeepTechPost](https://deeptechpost.com/story/nvidia-releases-noca-open-computer-agent-apache-2)</sub>
+
+### 2026-12-16 · ★★ · 无矩阵乘法语言模型跑上神经形态芯片（《自然·计算科学》）
+
+UC Santa Cruz 与 Intel 的同行评审工作去掉稠密矩阵乘法（三值权重、门控循环替代注意力），在 Intel Loihi 2 上跑到 2.7B；370M 模型约 100 token/秒、芯片功耗约 2.5W，质量接近同规模 Transformer（2.7B 时 49.9 对 50.7）。前沿规模与整机能耗尚未证明。
+
+**为什么重要：** 这是大学主导、前沿实验室没有发表的架构成果：能耗前沿在模型实验室之外被探索，只是规模还小。
+
+<sub>开源与开放权重 · 状态：已确认 · 证据：primary · 主体：UC Santa Cruz + Intel Labs · 来源：[UC Santa Cruz (primary)](https://news.ucsc.edu/2026/12/worlds-most-energy-efficient-llm-uses-brain-inspired-chips)</sub>
 
 ### 2026-12-16 · ★★ · Gemini Live 1 与 Live Duplex 1
 

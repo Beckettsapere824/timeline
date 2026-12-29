@@ -1,6 +1,6 @@
 # Full timeline
 
-Newest first. Window: 2026-11-22 (Day 0) → 2027-11-22 (Day 365). As of 2026-12-29 (Day 37), 47 events. Two prologue entries from 2026-11-20 are included because they triggered the anchor essay.
+Newest first. Window: 2026-11-22 (Day 0) → 2027-11-22 (Day 365). As of 2026-12-29 (Day 37), 49 events. Two prologue entries from 2026-11-20 are included because they triggered the anchor essay.
 
 ## 2026-12
 
@@ -19,6 +19,14 @@ Cai announced LastKV on X: older chunks keep only last-layer KV, shared by every
 **Why it matters:** A university-lab architecture result, not a frontier-lab release: if it replicates at scale, long-context memory stops scaling with depth — and it is exactly the kind of open research this timeline must not miss.
 
 <sub>Open source & open weights · Status: claimed · unverified · Evidence: primary · Actor: Zefan Cai et al. (UW–Madison / Adobe Research) · Source: [LastKV paper note (primary)](https://zefancai.com/en/blog/lastkv/) · [Code (MIT)](https://github.com/Zefan-Cai/LastKV)</sub>
+
+### 2026-12-23 · ★★ · Memristor chip learns a cognitive map and plans on-chip (Nature)
+
+A USC-led team published in Nature a TSMC 22nm memristive system-on-chip that learns a hippocampus-inspired cognitive map with a local predictive rule and plans routes entirely on-chip: 16.28 average steps vs 15.53 optimal in a simulated 100-room maze, planning 26.5ms to 2.05ms with the neural core. Simulated, small-scale, not a product.
+
+**Why it matters:** Learning-and-planning hardware is a university-led frontier; it does not compete with frontier models on capability, it explores a different substrate.
+
+<sub>Science · Status: confirmed · Evidence: reporting · Actor: USC-led team (Graz TU, UMass Amherst, TetraMem, TSMC) · Source: [Dong-A Science (reporting)](https://dongascience.com/en/news/81564)</sub>
 
 ### 2026-12-23 · ★★ · GLM-5.4 weights released
 
@@ -147,6 +155,14 @@ Apache-2.0 computer-use agent framework: sandboxed agent, credentials kept outsi
 **Why it matters:** A reference design for constraining computer-use agents with deterministic controls outside the model.
 
 <sub>Agents & computer use · Status: reported · Evidence: reporting · Actor: NVIDIA Labs · Source: [DeepTechPost](https://deeptechpost.com/story/nvidia-releases-noca-open-computer-agent-apache-2)</sub>
+
+### 2026-12-16 · ★★ · MatMul-free language models on neuromorphic hardware (Nature Computational Science)
+
+Peer-reviewed UC Santa Cruz/Intel work removed dense matrix multiplication (ternary weights, gated recurrence instead of attention) and ran models up to 2.7B on Intel Loihi 2; the 370M model generated ~100 tokens/s at ~2.5W chip power, with quality close to matched Transformers (49.9 vs 50.7 at 2.7B). Frontier scale and whole-system energy remain unshown.
+
+**Why it matters:** A university-led architecture result the frontier labs did not publish: the energy frontier is being explored outside the model labs, at small scale.
+
+<sub>Open source & open weights · Status: confirmed · Evidence: primary · Actor: UC Santa Cruz + Intel Labs · Source: [UC Santa Cruz (primary)](https://news.ucsc.edu/2026/12/worlds-most-energy-efficient-llm-uses-brain-inspired-chips)</sub>
 
 ### 2026-12-16 · ★★ · Gemini Live 1 and Live Duplex 1
 

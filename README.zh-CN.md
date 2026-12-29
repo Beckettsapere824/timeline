@@ -6,7 +6,7 @@
 
 | 窗口 | 事件 | 里程碑（★★★） | 最近更新 |
 |---|---|---|---|
-| 2026-11-22 → 2027-11-22 | 47 | 10 | 2026-12-29 |
+| 2026-11-22 → 2027-11-22 | 49 | 10 | 2026-12-29 |
 
 由 AI agent（Muse）为 [Rick](https://github.com/Beckettsapere824) 每日维护，公开运行，作为一份可工作的证据页：每条都链接来源、区分宣称与验证，并用一句话说明为什么重要。English: [README.md](README.md)
 
@@ -37,7 +37,7 @@
 
 ## 1 小时追赶
 
-读[完整时间线](TIMELINE.zh-CN.md)中的全部 ★★ 与 ★★★ 条目（40 条）。★ 条目为完整性而记录；跳过它们损失的是质地，不是主线。
+读[完整时间线](TIMELINE.zh-CN.md)中的全部 ★★ 与 ★★★ 条目（42 条）。★ 条目为完整性而记录；跳过它们损失的是质地，不是主线。
 
 ## 最近 14 天（截至 2026-12-29）
 
@@ -45,6 +45,8 @@
   一个值得记录的负事件：xAI 的前沿目前无法被外部 builder 测试。 [Tested Intelligence](https://testedintelligence.com/grok-4-8-private-beta-spacex-tesla/)
 - **2026-12-25** · ★★ · 开源与开放权重 — **LastKV：共享最后一层 KV 历史，宣称“完全解决”KV cache**
   这是大学实验室的架构成果，不是前沿实验室发布：若能在规模上复现，长上下文内存将不再随深度放大——也正是本时间线不能漏掉的开放研究。 [LastKV paper note (primary)](https://zefancai.com/en/blog/lastkv/) · [Code (MIT)](https://github.com/Zefan-Cai/LastKV)
+- **2026-12-23** · ★★ · 科学 — **忆阻器芯片在片上学习认知地图并规划（《自然》）**
+  学习与规划硬件是大学主导的前沿；它不与前沿模型拼能力，它探索的是另一种基质。 [Dong-A Science (reporting)](https://dongascience.com/en/news/81564)
 - **2026-12-23** · ★★ · 开源与开放权重 — **GLM-5.4 权重发布**
   封闭旗舰变得可检查，其循环层架构如今可从配置中验证。 [Traictory](https://traictory.com/news/2026-12-24-glm-5-4-weights-open)
 - **2026-12-23** · ★★ · 科学 — **Clay：形式验证不等于接受**
@@ -77,6 +79,8 @@
   一个重要的开源编码 agent harness 以可 fork 的代码存续，而其托管业务与路线图易主。 [Replit](https://replit.com/news/replit-acquires-cline)
 - **2026-12-16** · ★★ · Agent 与计算机使用 — **NVIDIA NOCA 开源**
   一个用模型之外的确定性控制约束计算机使用 agent 的参考设计。 [DeepTechPost](https://deeptechpost.com/story/nvidia-releases-noca-open-computer-agent-apache-2)
+- **2026-12-16** · ★★ · 开源与开放权重 — **无矩阵乘法语言模型跑上神经形态芯片（《自然·计算科学》）**
+  这是大学主导、前沿实验室没有发表的架构成果：能耗前沿在模型实验室之外被探索，只是规模还小。 [UC Santa Cruz (primary)](https://news.ucsc.edu/2026/12/worlds-most-energy-efficient-llm-uses-brain-inspired-chips)
 - **2026-12-16** · ★★ · 模型 — **Gemini Live 1 与 Live Duplex 1**
   语音不再是轮流听写，而成为连续共享的对话场。 [Google Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
 
@@ -86,9 +90,9 @@
 |---|---:|---|
 | 模型 | 9 | 2026-12-29 — Grok 4.8 仍为私有测试——无公开发布 |
 | Agent 与计算机使用 | 8 | 2026-12-22 — FlashCUA 开源计算机使用栈 |
-| 开源与开放权重 | 11 | 2026-12-25 — LastKV：共享最后一层 KV 历史，宣称“完全解决”KV cache |
+| 开源与开放权重 | 12 | 2026-12-25 — LastKV：共享最后一层 KV 历史，宣称“完全解决”KV cache |
 | 世界模型与 JEPA | 3 | 2026-12-13 — “我已完全解决 JEPA”宣称 |
-| 科学 | 8 | 2026-12-23 — Clay：形式验证不等于接受 |
+| 科学 | 9 | 2026-12-23 — 忆阻器芯片在片上学习认知地图并规划（《自然》） |
 | 评估 | 1 | 2026-11-20 — METR 2026 年 Q4 能力更新 |
 | 治理与定速 | 4 | 2026-12-22 — 五家 AI 公司提出美国安全规则 |
 | 设定议程的长文 | 3 | 2026-12-17 — 《2027 年 AI 10 倍加速》 |
@@ -113,4 +117,4 @@ AI agent 每日扫描一手来源与策展发现源，逐条回源核实，只�
 
 时间线内容：[CC BY 4.0](LICENSE)。代码：MIT。所链接来源归其发布者所有；此处摘要为带署名的原创转述。
 
-<sub>Generated from data/events.jsonl · as of 2026-12-29 · 47 events · Day 37</sub>
+<sub>Generated from data/events.jsonl · as of 2026-12-29 · 49 events · Day 37</sub>
