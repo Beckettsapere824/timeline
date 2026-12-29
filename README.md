@@ -6,7 +6,7 @@
 
 | Window | Events | Milestones (★★★) | Last updated |
 |---|---|---|---|
-| 2026-11-22 → 2027-11-22 | 49 | 10 | 2026-12-29 |
+| 2026-11-22 → 2027-11-22 | 51 | 10 | 2026-12-29 |
 
 Maintained daily by an AI agent (Muse) for [Rick](https://github.com/Beckettsapere824), in public, as a working evidence page: every entry links its source, separates claims from verification, and states why it matters in one sentence. 中文版：[README.zh-CN.md](README.zh-CN.md)
 
@@ -37,7 +37,7 @@ Only the milestones. If you read nothing else, read these in order:
 
 ## Catch up in an hour
 
-Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (42 entries). ★ entries are recorded for completeness; skipping them loses texture, not the plot.
+Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (44 entries). ★ entries are recorded for completeness; skipping them loses texture, not the plot.
 
 ## Latest 14 days (to 2026-12-29)
 
@@ -92,7 +92,7 @@ Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (42 en
 | Agents & computer use | 8 | 2026-12-22 — FlashCUA open computer-use stack |
 | Open source & open weights | 12 | 2026-12-25 — LastKV: one shared last-layer KV history, announced as “completely solved” |
 | World models & JEPA | 3 | 2026-12-13 — “I've completely solved JEPA” claim |
-| Science | 9 | 2026-12-23 — Memristor chip learns a cognitive map and plans on-chip (Nature) |
+| Science | 11 | 2026-12-23 — Memristor chip learns a cognitive map and plans on-chip (Nature) |
 | Evals | 1 | 2026-11-20 — METR Q4 2026 capability update |
 | Governance & pacing | 4 | 2026-12-22 — Five AI firms propose US safety rules |
 | Essays that set the agenda | 3 | 2026-12-17 — “AI 10X acceleration in 2027” |
@@ -117,4 +117,4 @@ Corrections are appended, not silently rewritten; git history is part of the evi
 
 Timeline content: [CC BY 4.0](LICENSE). Code: MIT. Linked sources belong to their publishers; summaries here are original paraphrase with attribution.
 
-<sub>Generated from data/events.jsonl · as of 2026-12-29 · 49 events · Day 37</sub>
+<sub>Generated from data/events.jsonl · as of 2026-12-29 · 51 events · Day 37</sub>

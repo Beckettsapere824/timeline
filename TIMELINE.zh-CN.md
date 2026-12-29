@@ -1,6 +1,6 @@
 # 完整时间线
 
-最新在前。窗口：2026-11-22（第 0 天）→ 2027-11-22（第 365 天）。截至 2026-12-29（第 37 天），共 49 条事件。另含 2026-11-20 的两条序章，因为它们触发了锚点长文。
+最新在前。窗口：2026-11-22（第 0 天）→ 2027-11-22（第 365 天）。截至 2026-12-29（第 37 天），共 51 条事件。另含 2026-11-20 的两条序章，因为它们触发了锚点长文。
 
 ## 2026-12
 
@@ -252,6 +252,14 @@ Duet 是 Anthropic 的主动式 agent，检查已连接的邮箱/日历并率先
 
 <sub>Agent 与计算机使用 · 状态：已报道 · 证据：reporting · 主体：Anthropic · 来源：[claude.vi.ki](https://claude.vi.ki/claude-duet-release/changes/5)</sub>
 
+### 2026-12-09 · ★★ · RaDaR：开源 32B 罕见病模型，医生随机试验（《自然·医学》）
+
+清华与协和医院在《自然·医学》发表开源 32B 罕见病推理模型 RaDaR；随机试验中 RaDaR 辅助使医生诊断准确率比仅用网络搜索高 21.4 个百分点（P<0.0001）。同一论文的警告：答错时高置信的比例也高得多（65.9% 对 27.1%）。
+
+**为什么重要：** 中国大学-医院团队拿出了窗口内最强的临床证据——随机试验加开源模型——这是前沿实验室很少发表的证明类型。
+
+<sub>科学 · 状态：已确认 · 证据：primary · 主体：Tsinghua University + Peking Union Medical College Hospital · 来源：[Nature Medicine (primary)](https://link.springer.com/article/10.1038/s41591-026-04765-0)</sub>
+
 ### 2026-12-09 · ★★ · Messages API 异步工具正式可用
 
 异步工具在 Messages API 正式可用、Claude Managed Agents 公开测试，让 Claude 在慢工具调用运行时继续工作，而非阻塞等待每个结果。
@@ -259,6 +267,14 @@ Duet 是 Anthropic 的主动式 agent，检查已连接的邮箱/日历并率先
 **为什么重要：** 非阻塞工具执行是 agent 原生系统需要的基本原语；它改变了长时运行循环的架构方式。
 
 <sub>Agent 与计算机使用 · 状态：已确认 · 证据：primary · 主体：Anthropic · 来源：[Claude changelog](https://claude.com/changelog/async-tools-keep-claude-working)</sub>
+
+### 2026-12-08 · ★★ · SpecDeck：可审计的 AI agent 化学发现
+
+牛津研究者发布开源 agent 框架 SpecDeck，每条科学宣称都链接回支撑它的原始测量；在 593 份未发表测量上，agent 解析 63/66 个 NMR 结构、解开五组分反应混合物，并修正 2017 年一个紫杉烷结构归属。预印本，未经同行评审。
+
+**为什么重要：** 大学的贡献不是模型，是审计链：证据链接的 agent 科学，前沿实验室并不交付这个。
+
+<sub>科学 · 状态：已报道 · 证据：preprint · 主体：University of Oxford · 来源：[Oxford Chemistry (primary)](https://www.chem.ox.ac.uk/article/new-ai-tool-opens-up-opportunities-for-chemical-discovery) · [arXiv preprint](https://arxiv.org/abs/2612.13505)</sub>
 
 ### 2026-12-07 · ★★ · 包括 abc 猜想在内的八项数论宣称
 

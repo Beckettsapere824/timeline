@@ -1,6 +1,6 @@
 # Full timeline
 
-Newest first. Window: 2026-11-22 (Day 0) → 2027-11-22 (Day 365). As of 2026-12-29 (Day 37), 49 events. Two prologue entries from 2026-11-20 are included because they triggered the anchor essay.
+Newest first. Window: 2026-11-22 (Day 0) → 2027-11-22 (Day 365). As of 2026-12-29 (Day 37), 51 events. Two prologue entries from 2026-11-20 are included because they triggered the anchor essay.
 
 ## 2026-12
 
@@ -252,6 +252,14 @@ Duet, Anthropic's proactive agent that checks connected email/calendar and messa
 
 <sub>Agents & computer use · Status: reported · Evidence: reporting · Actor: Anthropic · Source: [claude.vi.ki](https://claude.vi.ki/claude-duet-release/changes/5)</sub>
 
+### 2026-12-09 · ★★ · RaDaR: open 32B rare-disease model, randomized physician trial (Nature Medicine)
+
+Tsinghua/PUMCH published RaDaR, an open-source 32B reasoning model for rare-disease diagnosis; in a randomized trial RaDaR assistance improved physicians' diagnostic accuracy by 21.4 percentage points over internet search alone (P<0.0001). Warning in the same paper: wrong answers came with high confidence far more often (65.9% vs 27.1%).
+
+**Why it matters:** A Chinese university-hospital team produced the window's strongest clinical evidence — a randomized trial with an open model — a kind of proof frontier labs rarely publish.
+
+<sub>Science · Status: confirmed · Evidence: primary · Actor: Tsinghua University + Peking Union Medical College Hospital · Source: [Nature Medicine (primary)](https://link.springer.com/article/10.1038/s41591-026-04765-0)</sub>
+
 ### 2026-12-09 · ★★ · Async tools GA on the Messages API
 
 Async tools became generally available on the Messages API and public beta in Claude Managed Agents, letting Claude keep working while slow tool calls run instead of blocking on each result.
@@ -259,6 +267,14 @@ Async tools became generally available on the Messages API and public beta in Cl
 **Why it matters:** Non-blocking tool execution is a primitive agent-native systems need; it changes how long-running loops should be architected.
 
 <sub>Agents & computer use · Status: confirmed · Evidence: primary · Actor: Anthropic · Source: [Claude changelog](https://claude.com/changelog/async-tools-keep-claude-working)</sub>
+
+### 2026-12-08 · ★★ · SpecDeck: auditable chemical discovery with AI agents
+
+Oxford researchers released SpecDeck, an open agentic framework where every scientific claim links back to the raw measurement supporting it; on 593 unpublished measurements agents elucidated 63/66 NMR structures, resolved a reacting five-compound mixture, and revised a 2017 taxane structure assignment. Preprint, not yet peer-reviewed.
+
+**Why it matters:** The university contribution is not the model — it is the audit trail: evidence-linked agent science that frontier labs do not ship.
+
+<sub>Science · Status: reported · Evidence: preprint · Actor: University of Oxford · Source: [Oxford Chemistry (primary)](https://www.chem.ox.ac.uk/article/new-ai-tool-opens-up-opportunities-for-chemical-discovery) · [arXiv preprint](https://arxiv.org/abs/2612.13505)</sub>
 
 ### 2026-12-07 · ★★ · Eight number-theory claims including abc
 
