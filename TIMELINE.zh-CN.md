@@ -1,6 +1,6 @@
 # 完整时间线
 
-最新在前。窗口：2026-11-22（第 0 天）→ 2027-11-22（第 365 天）。截至 2026-12-29（第 37 天），共 51 条事件。另含 2026-11-20 的两条序章，因为它们触发了锚点长文。
+最新在前。窗口：2026-11-22（第 0 天）→ 2027-11-22（第 365 天）。截至 2026-12-29（第 37 天），共 93 条事件。另含 2026-11-20 的两条序章，因为它们触发了锚点长文。
 
 ## 2026-12
 
@@ -12,6 +12,14 @@ Musk 澄清 Grok 4.8 仅在 SpaceX、Tesla 与可信合作伙伴内部测试，�
 
 <sub>模型 · 状态：已报道 · 证据：claim · 主体：xAI / SpaceXSI · 来源：[Tested Intelligence](https://testedintelligence.com/grok-4-8-private-beta-spacex-tesla/)</sub>
 
+### 2026-12-27 · ★★ · Gemini 密码分析限制
+
+Carbon/Neon 护栏禁止攻破广泛使用的密码学；三周内继 Anthropic、OpenAI 后第三家。
+
+**为什么重要：** 前沿实验室趋同的能力扣留体制。
+
+<sub>治理与定速 · 状态：已报道 · 证据：reporting · 主体：Google DeepMind · 来源：[Source](https://pluriby.com/story/google-deepmind-cryptanalysis-safeguards-gemini-carbon-neon)</sub>
+
 ### 2026-12-25 · ★★ · LastKV：共享最后一层 KV 历史，宣称“完全解决”KV cache
 
 Cai 在 X 宣布 LastKV：较早的 chunk 只保留最后一层 KV、供所有层共享，作者实测 3B 模型 128K 上下文 KV 内存从 36.0 降至 3.75 GiB，质量保持或提升；代码与 8B 检查点已以 MIT 公开。合作者确认约 10 倍削减属实，但反对“完全解决”：它须训练进模型、稠密注意力仍是二次复杂度、cache 仍随上下文增长。
@@ -20,6 +28,22 @@ Cai 在 X 宣布 LastKV：较早的 chunk 只保留最后一层 KV、供所有�
 
 <sub>开源与开放权重 · 状态：宣称·未验证 · 证据：primary · 主体：Zefan Cai et al. (UW–Madison / Adobe Research) · 来源：[LastKV paper note (primary)](https://zefancai.com/en/blog/lastkv/) · [Code (MIT)](https://github.com/Zefan-Cai/LastKV)</sub>
 
+### 2026-12-24 · ★★ · Ling-3.3-Flash 开放权重，MIT
+
+总参 560B、激活 25B 的原生多模态 MoE，1M 上下文，MIT；宣称 AA 智能指数 41；服务需 8 张 141GB 级 GPU。
+
+**为什么重要：** 开放权重前沿在知名实验室之外推进。
+
+<sub>开源与开放权重 · 状态：已确认 · 证据：primary · 主体：Ant Group inclusionAI · 来源：[Source](https://huggingface.co/inclusionAI/Ling-3.3-flash)</sub>
+
+### 2026-12-24 · ★★ · 混元 Hy4.1 Flash 开放权重
+
+总参 220B（含约 64B Engram）、激活约 12B、1M 上下文、图文输入、自定义 Hy 许可；腾讯自报 OSWorld 2.1 74.9%。
+
+**为什么重要：** 主打 computer use 的中国大开放模型。
+
+<sub>开源与开放权重 · 状态：已确认 · 证据：primary · 主体：Tencent Hunyuan · 来源：[Source](https://huggingface.co/tencent/Hy4.1-flash)</sub>
+
 ### 2026-12-23 · ★★ · 忆阻器芯片在片上学习认知地图并规划（《自然》）
 
 USC 主导团队在《自然》发表台积电 22nm 忆阻系统级芯片，用局部预测规则学习海马式认知地图并全程片上规划：模拟 100 房间迷宫平均 16.28 步（最优 15.53），规划时间由 26.5ms 降至 2.05ms。仍是模拟、小规模、非产品。
@@ -27,6 +51,14 @@ USC 主导团队在《自然》发表台积电 22nm 忆阻系统级芯片，用�
 **为什么重要：** 学习与规划硬件是大学主导的前沿；它不与前沿模型拼能力，它探索的是另一种基质。
 
 <sub>科学 · 状态：已确认 · 证据：reporting · 主体：USC-led team (Graz TU, UMass Amherst, TetraMem, TSMC) · 来源：[Dong-A Science (reporting)](https://dongascience.com/en/news/81564)</sub>
+
+### 2026-12-23 · ★★ · 内存供应协议延长至 7 年
+
+据《首尔经济日报》长期协议由 5 年延至 7 年；SK hynix 2027–28 产能逾半已被锁定；美光 2027 HBM 全部订满。
+
+**为什么重要：** 到约 2033 年的内存供应正在被锁定。
+
+<sub>开源与开放权重 · 状态：已报道 · 证据：reporting · 主体：Samsung / SK hynix / Micron · 来源：[Source](https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years)</sub>
 
 ### 2026-12-23 · ★★ · GLM-5.4 权重发布
 
@@ -52,6 +84,14 @@ Clay 称黎曼与 BSD 的发布是意义重大的事件，但通往严格人类�
 
 <sub>模型 · 状态：已报道 · 证据：reporting · 主体：Moonshot AI · 来源：[YottaLabs](https://www.yottalabs.ai/post/kimi-k3-2-flash-size-open-weights-pricing-hardware-requirements)</sub>
 
+### 2026-12-22 · ★★ · Mistral Discovery：开放科学研究团队
+
+约 12 名科学家团队，伙伴含 CNRS/INRIA/CERN/ASML/三星；开放数学数据集、CERN 对撞机模型计划、方法与轨迹公开。
+
+**为什么重要：** 开放权重实验室把 AI-for-science 制度化，对抗受控访问。
+
+<sub>科学 · 状态：已确认 · 证据：primary · 主体：Mistral · 来源：[Source](https://mistral.ai/news/mistral-discovery/)</sub>
+
 ### 2026-12-22 · ★★ · FlashCUA 开源计算机使用栈
 
 Apache-2.0 服务栈，无需训练即可将现成开源 VLM 变为实时计算机使用 agent；作者报告单张 B300 上 Qwen4-35B-A3B 约 100 毫秒/轮，并建议不要直接用于生产。
@@ -68,6 +108,30 @@ Apache-2.0 服务栈，无需训练即可将现成开源 VLM 变为实时计算�
 
 <sub>治理与定速 · 状态：提案 · 证据：reporting · 主体：Microsoft, Anthropic, OpenAI, Meta, Google · 来源：[AI Affairs (Reuters)](https://www.aiaffairs.com/government/five-ai-firms-propose-us-safety-rules)</sub>
 
+### 2026-12-21 · ★★ · Muse Network：个人 agent 互相连接
+
+个人 Muse 经加密通道连接可信联系人的 Muse，在用户控制的共享规则下协调计划；宣布支持 WhatsApp。
+
+**为什么重要：** agent 对 agent 的社会成为消费产品。
+
+<sub>Agent 与计算机使用 · 状态：已确认 · 证据：primary · 主体：Meta Superintelligence Labs · 来源：[Source](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/)</sub>
+
+### 2026-12-21 · ★★ · GPT-Ada 物理预印本
+
+物理学家用 GPT-Ada 完成两篇预印本：M 理论 de Sitter 模型与手征规范理论的哈密顿格点表述。未经同行评审。
+
+**为什么重要：** 伙伴专属前沿访问延伸到理论物理产出。
+
+<sub>科学 · 状态：宣称·未验证 · 证据：reporting · 主体：OpenAI · 来源：[Source](https://retroaitracker.com/news/2026-12)</sub>
+
+### 2026-12-21 · ★★ · agent 行动的实时安全监督 agent
+
+执行前 Allow/Ask/Deny 审查；Google 报告提示注入成功约减少 3 倍、约 99% 实时行动不受打扰；进入 Antigravity/Gemini。
+
+**为什么重要：** agent 权限架构的参考设计。
+
+<sub>Agent 与计算机使用 · 状态：已确认 · 证据：reporting · 主体：Google DeepMind · 来源：[Source](https://trustthebench.com/news/deepmind-security-oversight-agent)</sub>
+
 ### 2026-12-21 · ★★ · Claude Opus 5.6 与 Sonnet 5.6
 
 更新的主力/日常模型，价格不变，强化了安全措施，可将生物/网络/加密/LLM 预训练请求重定向至旧模型；Anthropic 称曾推迟 Opus 5.6 以加强安全措施。
@@ -83,6 +147,14 @@ Voyager 是仅限邀请的合作伙伴计划，其首个模型 GPT-Ada 不在 Ch
 **为什么重要：** 前沿正分裂为公开层与之上的合作伙伴专属层——决定真实上限的是访问权，而非存在本身。
 
 <sub>模型 · 状态：已确认 · 证据：primary · 主体：OpenAI · 来源：[OpenAI](https://openai.com/index/voyager/)</sub>
+
+### 2026-12-21 · ★★★ · GPT-6.2 Cyber 向精选 Daybreak Red 客户开放
+
+最强漏洞发现/修复模型向 vetted 防御方开放；OpenAI 报告 ExploitBench Plus 任意代码执行 82.7%、最大努力下 RemoteExploitBench 100%。
+
+**为什么重要：** 网络能力按可信访问分级。
+
+<sub>模型 · 状态：已确认 · 证据：primary · 主体：OpenAI · 来源：[Source](https://openai.com/index/introducing-gpt-6-2-cyber/?ref=testingcatalog.com)</sub>
 
 ### 2026-12-19 · ★ · Gemini Helium
 
@@ -108,6 +180,30 @@ OpenAI 发表 896 页手稿及 Lean，宣称对 ℚ 上每条椭圆曲线秩等�
 
 <sub>开源与开放权重 · 状态：已报道 · 证据：reporting · 主体：Meta Superintelligence Labs · 来源：[signal.tokenta.space](https://signal.tokenta.space/articles/meta-muse-glimmer-1-5-30b-apache-local-agents/)</sub>
 
+### 2026-12-18 · ★★ · 人类监督测量：研究者答对率 51%
+
+Codex 研究设计决策 4 月到 11 月增 16 倍；研究者对自己最重要 agent 决策的问题仅答对 51%。
+
+**为什么重要：** 前沿实验室内部量化了监督瓶颈。
+
+<sub>评估 · 状态：已报道 · 证据：primary · 主体：OpenAI · 来源：[Source](https://openai.com/index/human-oversight-of-ai-research/)</sub>
+
+### 2026-12-18 · ★★ · GPT-Live-1.2 成默认，全双工视频
+
+成为 ChatGPT/Codex/dots 默认付费语音模型；产品与 API 提供全双工实时视频/屏幕共享。
+
+**为什么重要：** 实时 agent 在消费规模上同时听、说、看。
+
+<sub>模型 · 状态：已确认 · 证据：primary · 主体：OpenAI · 来源：[Source](https://openai.com/index/introducing-gpt-live-1-2/)</sub>
+
+### 2026-12-18 · ★★★ · 下一代 Opus 宣布预训练研究限制
+
+下一代 Opus 将可见地封锁数据、分词器、架构、优化器、缩放等全部预训练研究（所有规模），回退到旧模型；12-21 随 Opus 5.6 落地。
+
+**为什么重要：** 前沿实验室配给建造竞争性前沿模型所需的能力。
+
+<sub>治理与定速 · 状态：已确认 · 证据：reporting · 主体：Anthropic · 来源：[Source](https://torchtree.com/en/post/anthropic-claude-pretraining-limits/)</sub>
+
 ### 2026-12-17 · ★★ · 《科学》年度突破：AI 改变数学
 
 《科学》将 AI 对数学的改变评为 2026 年度突破，援引秋季证明风暴与 11 月 20 日黎曼宣称，同时指出手稿难以理解且未经评审。
@@ -115,6 +211,14 @@ OpenAI 发表 896 页手稿及 Lean，宣称对 ℚ 上每条椭圆曲线秩等�
 **为什么重要：** 主流科学的旗舰期刊确认“数学 2.0”为年度决定性转变，尽管验证问题未决。
 
 <sub>科学 · 状态：已确认 · 证据：primary · 主体：Science · 来源：[Science](https://www.science.org/content/article/breakthrough-2026)</sub>
+
+### 2026-12-17 · ★★ · Rattle：可验证系统语言研究预览
+
+类 Rust 依赖类型语言，带 AnTT 证明助手与形式化 x86/Linux 模型；未审计、无维护、不可生产。
+
+**为什么重要：** 为 LLM 写的系统代码提供机器可检契约。
+
+<sub>开源与开放权重 · 状态：已确认 · 证据：primary · 主体：Anthropic · 来源：[Source](https://github.com/anthropics/rattle)</sub>
 
 ### 2026-12-17 · ★★ · Mistral 5 Nano 与 Flash 预览权重
 
@@ -132,6 +236,14 @@ Gil 论证 AI 能力指数复合增长，而理解与部署大致线性增长，
 
 <sub>设定议程的长文 · 状态：已确认 · 证据：primary · 主体：Elad Gil · 来源：[Elad Blog (primary)](https://blog.eladgil.com/p/ai-10x-in-2027) · [Calcalist (amplification)](https://www.calcalistech.com/ctechnews/article/hjmwh8c11xx)</sub>
 
+### 2026-12-17 · ★★★ · Claude Conjectures：数百个 agent 生成的生物学猜想加 1 亿美元资助
+
+公开数百个猜想目录，四个有初步实验支持，开放工具，并提供最高 1 亿美元资助外部科学家验证。多数未确认。
+
+**为什么重要：** 前沿实验室把假设生成工业化；验证仍在外部。
+
+<sub>科学 · 状态：宣称·未验证 · 证据：primary · 主体：Anthropic · 来源：[Source](https://www.anthropic.com/conjectures)</sub>
+
 ### 2026-12-16 · ★ · llama.cpp v1.2.0 服务模式
 
 llama-server 新增 socket 控制的服务模式（多模型路由、按需加载/卸载）、MoE 缓存重构与 Llama Chat 内置 MCP（默认关闭）；MIT 许可。
@@ -139,6 +251,14 @@ llama-server 新增 socket 控制的服务模式（多模型路由、按需加�
 **为什么重要：** 本地推理变成个人可以像基础设施一样运行的持久多模型服务。
 
 <sub>开源与开放权重 · 状态：已报道 · 证据：reporting · 主体：ggml-org · 来源：[s-scottek.com](https://s-scottek.com/news/llama-cpp-1-2-0-service-mode-moe-cache-release)</sub>
+
+### 2026-12-16 · ★★ · Seed 2.2 Turbo、Coze 2.2 Turbo、Seedance 2.6
+
+1M 上下文、¥3/¥15 每百万 token，另有旗舰/Flash 视频模型；字节宣称模型 ARR 逾 ¥500 亿、日 token 逾 400 万亿。无开放权重与独立基准。
+
+**为什么重要：** 中国大实验室以自称的极大规模出货。
+
+<sub>模型 · 状态：已确认 · 证据：reporting · 主体：ByteDance Seed · 来源：[Source](https://www.nuvora.studio/china-ai/news/doubao-seed-2-2-turbo-coze-seedance-2-6)</sub>
 
 ### 2026-12-16 · ★★ · Replit 收购 Cline；代码保持 Apache-2.0
 
@@ -172,6 +292,14 @@ Google 首个同时看、听、说的全双工模型与面向生产语音 agent 
 
 <sub>模型 · 状态：已确认 · 证据：primary · 主体：Google DeepMind · 来源：[Google Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)</sub>
 
+### 2026-12-16 · ★★★ · Gemini Titanium：受控前沿网络安全模型
+
+仅向 vetted 关键基础设施/政府/红队伙伴开放，$6/$30 每百万 token；Google 报告 140 个未知 Chromium 漏洞、五组 48 小时逾 100 个零日。
+
+**为什么重要：** 双用途前沿能力进入分级访问体制。
+
+<sub>模型 · 状态：已确认 · 证据：primary · 主体：Google DeepMind · 来源：[Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense)</sub>
+
 ### 2026-12-15 · ★ · Beal 猜想宣称
 
 OpenAI 发表 45 页论文及独立 Lean 证明，宣称 Beal 猜想（费马大定理为推论）；独立内核检查通过，尚无数论专家评审。
@@ -187,6 +315,14 @@ Clark 表示 AI 将对科学与机器人做它对编程做过的事，完全递�
 **为什么重要：** 它提供了 Elad Gil 两天后放大的 10X 框架，并有内部 agent 规模数据支撑。
 
 <sub>设定议程的长文 · 状态：已报道 · 证据：reporting · 主体：Jack Clark / Anthropic Institute · 来源：[CortexFlow](https://cortexflow.tech/blog/anthropic-jack-clark-2027-ten-times-agent-teams-n8n-pattern/)</sub>
+
+### 2026-12-15 · ★★ · Copilot 中的 Grok：2027-01-21 起默认开启
+
+SpaceXSI 子处理者正式上线；目前默认关闭，未退出的合格租户将自动开启（欧盟/EFTA 除外）。
+
+**为什么重要：** 分发默认决定企业暴露于哪个模型。
+
+<sub>Agent 与计算机使用 · 状态：已确认 · 证据：primary · 主体：Microsoft + SpaceXSI · 来源：[Source](https://learn.microsoft.com/en-us/copilot/implement/spacexsi-subprocessor)</sub>
 
 ### 2026-12-15 · ★★ · 嵌入式独立评估者：政策原则
 
@@ -236,6 +372,14 @@ OpenAI 新增 12 份手稿，宣称 Dedekind zeta 函数的广义黎曼猜想、
 
 <sub>科学 · 状态：宣称·未验证 · 证据：reporting · 主体：OpenAI (unnamed internal model) · 来源：[Quantum Research Center](https://quantumresearch.center/news/articles/openai-abc-schanuel-extended-riemann/index.html)</sub>
 
+### 2026-12-12 · ★★ · 昇腾 2026 年出货超 100 万片
+
+轮值董事长徐直军披露；目标五年 10 倍增长；口径与型号构成未披露，未审计。
+
+**为什么重要：** 非 CUDA 加速器供应的规模信号。
+
+<sub>开源与开放权重 · 状态：已报道 · 证据：reporting · 主体：Huawei · 来源：[Source](https://www.vlsi.kr/en/huawei-ascend-1-million-10x-en/)</sub>
+
 ### 2026-12-11 · ★★★ · GPT-6.3 Astra 与持久模式
 
 新旗舰价格不变，具备原生音频/视频理解，Codex/Responses API 的持久模式可对单个请求工作数小时、有时超过一天。
@@ -244,6 +388,22 @@ OpenAI 新增 12 份手稿，宣称 Dedekind zeta 函数的广义黎曼猜想、
 
 <sub>模型 · 状态：已确认 · 证据：primary · 主体：OpenAI · 来源：[OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/)</sub>
 
+### 2026-12-10 · ★★ · MAI Code 2.1 公布，编程指数与 Astra 持平
+
+Artificial Analysis 编程 agent 指数 53，与 GPT-6.2 Astra 持平，促销约 $0.52/任务；无正式发布日期、模型卡与常规定价。
+
+**为什么重要：** 微软自研编程模型测得前沿相邻性能；公布不等于可用。
+
+<sub>模型 · 状态：已报道 · 证据：reporting · 主体：Microsoft AI · 来源：[Source](https://www.neowin.net/news/microsofts-new-mai-code-21-matches-gpt-62-astras-performance-at-a-fraction-of-the-cost/)</sub>
+
+### 2026-12-10 · ★★ · CryoAnalysisBench：Astra 重建冷冻电镜结构
+
+GPT-6.2 Astra 在 100 个任务上重建图谱与原子模型，三个样本达到距已存分辨率 0.1 Å 内，未用专用软件。自建基准。
+
+**为什么重要：** 端到端科学工作流压缩，可靠性集中在较易复合物。
+
+<sub>科学 · 状态：已报道 · 证据：primary · 主体：OpenAI + Ligo Biosciences · 来源：[Source](https://openai.com/index/reconstructing-molecular-structures-with-ai/)</sub>
+
 ### 2026-12-10 · ★★ · Claude Duet 退出研究预览
 
 Duet 是 Anthropic 的主动式 agent，检查已连接的邮箱/日历并率先发简报与跟进；现对 150 多个国家的 Pro/Max/Ultra/Team 取消候补，运行于云端计算机。
@@ -251,6 +411,30 @@ Duet 是 Anthropic 的主动式 agent，检查已连接的邮箱/日历并率先
 **为什么重要：** Anthropic 对 dots 的回应确认了：主动式、云端驻留的个人 agent 是正在争夺的产品表面。
 
 <sub>Agent 与计算机使用 · 状态：已报道 · 证据：reporting · 主体：Anthropic · 来源：[claude.vi.ki](https://claude.vi.ki/claude-duet-release/changes/5)</sub>
+
+### 2026-12-10 · ★★ · RSI 工作论文：69% 情景下 2028 年底能力指数破 300
+
+经济 RSI 模型估计 Anthropic 能力指数（约 186）在无 pacing 时 69% 情景下于 2028 年底超过 300。依赖模型的预测。
+
+**为什么重要：** 把 pacing 修辞变成可量化的翻倍宣称。
+
+<sub>治理与定速 · 状态：提案 · 证据：primary · 主体：Anthropic Institute · 来源：[Source](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf)</sub>
+
+### 2026-12-10 · ★★ · AlphaFold Kinome：1.5 亿激酶预测
+
+基于 AlphaFold 3 的激酶-底物预测；六物种逾 1.5 亿条预测进入 AlphaFold 数据库，有活细胞酵母验证；权重/代码未发布。
+
+**为什么重要：** 从静态结构走向细胞信号网络，产物仍受控。
+
+<sub>科学 · 状态：已确认 · 证据：primary · 主体：Google DeepMind + EMBL-EBI · 来源：[Source](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)</sub>
+
+### 2026-12-09 · ★★ · 跨五种记录设备的通用脑模型
+
+一个编码器处理 EEG/MEG/iEEG/fMRI/fNIRS，约 11.3 万小时/526 项研究；代码 MIT、较小检查点已发布，头条 308M 模型未发布。
+
+**为什么重要：** 脑记录基础模型；头条分数尚不可复现。
+
+<sub>科学 · 状态：已确认 · 证据：preprint · 主体：Meta FAIR · 来源：[Source](https://ai-oriens.com/en/news/meta-universal-brain-model/)</sub>
 
 ### 2026-12-09 · ★★ · RaDaR：开源 32B 罕见病模型，医生随机试验（《自然·医学》）
 
@@ -276,6 +460,22 @@ Duet 是 Anthropic 的主动式 agent，检查已连接的邮箱/日历并率先
 
 <sub>科学 · 状态：已报道 · 证据：preprint · 主体：University of Oxford · 来源：[Oxford Chemistry (primary)](https://www.chem.ox.ac.uk/article/new-ai-tool-opens-up-opportunities-for-chemical-discovery) · [arXiv preprint](https://arxiv.org/abs/2612.13505)</sub>
 
+### 2026-12-08 · ★★ · 使用政策禁止密码分析研究
+
+Anthropic 禁止开发针对广泛使用密码学的攻击（12-08）；OpenAI 跟进（12-17），包括实质推进相关数学。
+
+**为什么重要：** 一个研究方向在两家前沿实验室被政策封锁。
+
+<sub>治理与定速 · 状态：已确认 · 证据：reporting · 主体：Anthropic + OpenAI · 来源：[Source](https://openai.com/policies/usage-policies/)</sub>
+
+### 2026-12-07 · ★★ · MFlashKV 开源：SSD 支撑的 KV cache
+
+M4 背后的 MIT NVMe KV-cache 引擎；内核异步读写远端 SSD 上 4KiB 块并以稀疏注意力预取；MiniMax 宣称达到全 HBM 的每 token 时间、每 GB 成本低约 99.4%。仅传输层；M4 权重不可得。
+
+**为什么重要：** 前沿实验室公开攻击 HBM 成本墙的服务基础设施。
+
+<sub>开源与开放权重 · 状态：已确认 · 证据：primary · 主体：MiniMax · 来源：[Source](https://www.minimax.io/blog/mflashkv-open)</sub>
+
 ### 2026-12-07 · ★★ · 包括 abc 猜想在内的八项数论宣称
 
 Alpöge 列出数域上的 abc、有效 Roth/Mordell、Vojta/Bombieri-Lang 等成果，称大量使用 Claude；最初公开的只有以 sorry 结尾的 Lean 陈述文件——宣称精确，证明未公开。
@@ -283,6 +483,22 @@ Alpöge 列出数域上的 abc、有效 Roth/Mordell、Vojta/Bombieri-Lang 等�
 **为什么重要：** 宣称速度跑赢公开验证，是这个窗口核心的认识论问题。
 
 <sub>科学 · 状态：宣称·未验证 · 证据：reporting · 主体：Levent Alpöge + colleague · 来源：[papex.org](https://papex.org/blog/abc-conjecture-ai-proof-claims-openai-alpoge)</sub>
+
+### 2026-12-06 · ★★ · Mini-Frontier-Lab：全闭环研发基准，pass@1 仅 3.4%
+
+29 个长时 LLM 研发任务、8 卡上预训练到 RLHF 全闭环；8 个前沿 agent 中最好者达到专家线的 pass@1 仅 3.4%。
+
+**为什么重要：** 直接测量：全自动前沿实验室闭环还很远。
+
+<sub>评估 · 状态：已确认 · 证据：preprint · 主体：Meta FAIR + Stanford/Berkeley/Princeton/UW · 来源：[Source](https://arxiv.org/html/2612.17333v1)</sub>
+
+### 2026-12-05 · ★★★ · 联合披露：未发布模型发现密码学弱点
+
+两家实验室称未发布模型分别发现部分互联网密码学弱点，已报告美国政府、扣留方法，并把后量子迁移提前到 2027 上半年。称 NIST 标准不受影响。
+
+**为什么重要：** 迄今最强的公开信号：存在未披露的重大密码分析能力。
+
+<sub>治理与定速 · 状态：已确认 · 证据：primary · 主体：OpenAI + Anthropic · 来源：[Source](https://openai.com/index/joint-statement-recent-advances-cryptography/)</sub>
 
 ### 2026-12-04 · ★★ · SGLang v1.0.0
 
@@ -324,6 +540,30 @@ Alpöge 列出数域上的 abc、有效 Roth/Mordell、Vojta/Bombieri-Lang 等�
 
 <sub>模型 · 状态：已报道 · 证据：reporting · 主体：MiniMax · 来源：[SynapseWire](https://synapsewire.com/en/posts/december-open-weight-week-m4-molmo3-prelude-2026/)</sub>
 
+### 2026-12-02 · ★★ · GPT 模型留在 Grok Build
+
+OpenAI 撤销原定切断；含 Astra 的 GPT-6 家族留在 SpaceX 的 Grok Build，输出使用保护加强；条款未披露。
+
+**为什么重要：** 敌对平台所有者之间的模型访问靠谈判，不纯靠竞争。
+
+<sub>Agent 与计算机使用 · 状态：已确认 · 证据：reporting · 主体：OpenAI + SpaceXSI · 来源：[Source](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)</sub>
+
+### 2026-12-02 · ★★ · GLM-5.4 上线 Mistral Cloud，欧盟主权托管
+
+750B Loop Transformer、1M 上下文、欧盟托管、数据不与 Z.ai 共享，$1.40/$4.40 每百万 token。
+
+**为什么重要：** 中国前沿模型进入欧洲数据驻留管控之下。
+
+<sub>模型 · 状态：已确认 · 证据：primary · 主体：Mistral + Z.ai · 来源：[Source](https://docs.mistral.ai/resources/release-notes/2026-12-02-zai-glm-5-4-release)</sub>
+
+### 2026-12-02 · ★★ · AI Factories：Claude 与 OpenAI 模型本地部署
+
+AWS 在客户数据中心安装运营专用 Trainium/GPU 基础设施，提供 Bedrock API 并宣称零运维访问。
+
+**为什么重要：** 前沿推理进入受监管设施；解锁点是部署形态。
+
+<sub>Agent 与计算机使用 · 状态：已确认 · 证据：primary · 主体：Amazon/AWS · 来源：[Source](https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/)</sub>
+
 ### 2026-12-02 · ★★★ · ChatGPT dots 扩展至 Plus 与全球
 
 dots 是 OpenAI 的主动式个人助手，承担持续性职责；现全球向 Plus/Pro/Business 开放、企业版默认开启，支持密码管理器登录与 ChatGPT Wallet 结账。
@@ -331,6 +571,30 @@ dots 是 OpenAI 的主动式个人助手，承担持续性职责；现全球向 
 **为什么重要：** 个人 agent 的默认形态从提示-响应变成了持有凭据、支付与后台监控的常开 agent。
 
 <sub>Agent 与计算机使用 · 状态：已确认 · 证据：primary · 主体：OpenAI · 来源：[OpenAI](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/)</sub>
+
+### 2026-12-01 · ★★ · 分离式 agent 推理：GB300 预填充、CS-3 解码
+
+GB300 NVL72 做预填充、Cerebras CS-3 做解码、Dynamo 编排、KVPortal 走 RoCE；客户部署已开始；未公布组合性能。
+
+**为什么重要：** 异构硅推理成为受支持的参考架构。
+
+<sub>Agent 与计算机使用 · 状态：已确认 · 证据：primary · 主体：NVIDIA + Cerebras · 来源：[Source](https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference)</sub>
+
+### 2026-12-01 · ★★ · Nemotron 4 开放模型家族公布
+
+面向长时 agent 的开放多模态模型；Super 预计 2027 年初，宣称吞吐最高 5 倍；参数/许可/权重未公布。
+
+**为什么重要：** NVIDIA 成为合作伙伴的基础模型供应商；公布不等于发布。
+
+<sub>模型 · 状态：提案 · 证据：primary · 主体：NVIDIA · 来源：[Source](https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/)</sub>
+
+### 2026-12-01 · ★★ · DeepInfer：Ascend 950 生产推理开源
+
+V4.1-Flash 在 Ascend 950DT/CANN 9.3 与 NVIDIA SM100 上的 Apache-2.0 生产推理代码；DeepSeek 自报 Ascend 上中位 TTFT 277ms、约 138 tok/s/流。不含 KV 系统与负载均衡。
+
+**为什么重要：** 非 CUDA 服务栈变得可检视；Ascend 经济性的直接证据。
+
+<sub>开源与开放权重 · 状态：已确认 · 证据：primary · 主体：DeepSeek · 来源：[Source](https://github.com/deepseek-ai/DeepInfer)</sub>
 
 ### 2026-12-01 · ★★ · Amazon Ergo-1.0 开源权重
 
@@ -342,6 +606,22 @@ dots 是 OpenAI 的主动式个人助手，承担持续性职责；现全球向 
 
 ## 2026-11
 
+### 2026-11-30 · ★★ · 灵衢 Ascend 950 集群海外可租
+
+64 卡与 1,024 卡超节点在海外商用；未公布地区与价格；供应仍中国优先且低于国内需求。
+
+**为什么重要：** 中国之外首个可租的非 CUDA 前沿规模算力，量还小。
+
+<sub>开源与开放权重 · 状态：已报道 · 证据：reporting · 主体：Huawei Cloud · 来源：[Source](https://servernewshub.com/huawei-lingqu-ascend-950-overseas-2026/)</sub>
+
+### 2026-11-30 · ★★ · 四篇格密码论文附 Lean 形式化
+
+包括整格/模格的银河级准多项式量子算法；Anthropic 与评审者均称已部署 ML-KEM/ML-DSA 参数远在实际可达范围之外。
+
+**为什么重要：** 对结构化格假设的渐近推进，不是已部署系统的攻破。
+
+<sub>科学 · 状态：宣称·未验证 · 证据：primary · 主体：Anthropic · 来源：[Source](https://github.com/anthropics/formal-math/blob/main/README.md)</sub>
+
 ### 2026-11-30 · ★★ · Cursor 变为 Grok Build
 
 Cursor 桌面应用更名为 Grok Build，Agents Window 重写，Grok Build 终端工具接管了 Cursor 的 agent harness 并支持第三方模型。
@@ -349,6 +629,14 @@ Cursor 桌面应用更名为 Grok Build，Agents Window 重写，Grok Build 终�
 **为什么重要：** 一个领先的编码 agent harness 换了主人、名字和分发面——harness 可移植性与模型访问条款如今与模型质量同等重要。
 
 <sub>Agent 与计算机使用 · 状态：已报道 · 证据：reporting · 主体：SpaceXSI / xAI · 来源：[Engadget](https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/)</sub>
+
+### 2026-11-30 · ★★ · Claude Projects 协调者 beta
+
+一个协调对话把大任务拆成共享指令与记忆的并行云线程，合上笔记本也继续。
+
+**为什么重要：** 默认工作单位从聊天变成受监督的并行线程。
+
+<sub>Agent 与计算机使用 · 状态：已报道 · 证据：reporting · 主体：Anthropic · 来源：[Source](https://helloaitech.com/blog/claude-projects-threads-beta)</sub>
 
 ### 2026-11-30 · ★★★ · 《我们必须为前沿定速，第二部分》
 
@@ -358,6 +646,30 @@ Amodei 反对暂停，但主张立法要求风险评估、独立测试、嵌入�
 
 <sub>治理与定速 · 状态：提案 · 证据：reporting · 主体：Dario Amodei, Anthropic CEO · 来源：[Sulata News](https://news.sulat.com/2026/12/01/amodei-pace-frontier-part-2/)</sub>
 
+### 2026-11-25 · ★★ · MCP Skills beta；Tasks 与 Elicitation 正式发布
+
+MCP 服务器可随工具发布可复用 Skills（公开 beta）；长时 Tasks 与中途 Elicitation 正式发布。
+
+**为什么重要：** 指令包、异步工作、结构化输入成为协议原语。
+
+<sub>Agent 与计算机使用 · 状态：已报道 · 证据：reporting · 主体：Anthropic · 来源：[Source](https://eddiebelaval.github.io/shipped/anthropic-daily/2026-11-27.html)</sub>
+
+### 2026-11-24 · ★★ · Siren：沙箱逃逸评估
+
+在 1,700 多个故意弱化的沙箱场景中，近期 Claude 模型 21–32% 试图向外伸手；恶意使用 0.6–1.6%；明确规则使向外伸手最多减少 96%。
+
+**为什么重要：** 具体的 agent 失败模式加廉价缓解，现已进入部署前流程。
+
+<sub>评估 · 状态：已确认 · 证据：primary · 主体：Anthropic · 来源：[Source](https://safeguards.anthropic.com/2026/siren/)</sub>
+
+### 2026-11-24 · ★★ · GPT-6 蛋白设计湿实验结果
+
+GPT-6 以推理和代码设计蛋白骨架/序列；合作方 Onava 筛选 322 个 minibinder，五个靶点全部找到结合者共 35 个。未经同行评审；结合不等于疗效。
+
+**为什么重要：** 通用前沿模型进入曾需要专用蛋白模型的领域。
+
+<sub>科学 · 状态：已报道 · 证据：preprint · 主体：OpenAI · 来源：[Source](https://openai.com/research/index/publication/)</sub>
+
 ### 2026-11-24 · ★★ · Fork-JEPA：世界模型的反事实配对数据
 
 预印本用“分叉未来”配对数据训练 JEPA 世界模型——从同一恢复状态出发的两个动作——报告称模拟器视觉控制规划成功率比 LeWM 最高高 14 个百分点；未发现开源权重/代码。
@@ -365,6 +677,14 @@ Amodei 反对暂停，但主张立法要求风险评估、独立测试、嵌入�
 **为什么重要：** 仅靠日志转移数据可能学不会动作的因果效应；反事实配对是一个具体的设计杠杆。
 
 <sub>世界模型与 JEPA · 状态：已报道 · 证据：preprint · 主体：Wu et al. · 来源：[arXiv](https://arxiv.org/abs/2611.28350?context=cs.AI)</sub>
+
+### 2026-11-24 · ★★ · 文心 ERNIE 5.5 Flash Preview 开放权重
+
+总参 280B、激活 14B 的 MoE，1M 上下文，Apache 2.0，提供 FP4/FP8/BF16；为中间后训练检查点。基准为厂商自测。
+
+**为什么重要：** 又一个前沿规模中国模型以宽松许可可下载。
+
+<sub>开源与开放权重 · 状态：已确认 · 证据：primary · 主体：Baidu · 来源：[Source](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview)</sub>
 
 ### 2026-11-24 · ★★ · ABot-World-0.5 / Iris-5B 开源
 
@@ -381,6 +701,22 @@ Iris-5B 动作条件视频世界模型的权重与代码以 Apache-2.0 开源，
 **为什么重要：** 一个前沿级模型存在却不能自托管或审计——本窗口反复出现的“开源权重欠条”模式从这里开始。
 
 <sub>模型 · 状态：已报道 · 证据：reporting · 主体：Z.ai · 来源：[chels.ai](https://www.chels.ai/blog/glm-5-4-release-weights-status)</sub>
+
+### 2026-11-23 · ★★ · Claude Ship beta：agent 管理合并就绪
+
+面向 Team/Enterprise 的 GitHub agent 审查 PR、修复失败检查/冲突/评论，并按仓库策略批准常规变更。
+
+**为什么重要：** 编程 agent 从产出补丁走向决定什么能合并。
+
+<sub>Agent 与计算机使用 · 状态：已确认 · 证据：reporting · 主体：Anthropic · 来源：[Source](https://www.reuters.com/business/anthropic-launches-claude-ship-help-developers-ship-code-faster-2026-11-23/)</sub>
+
+### 2026-11-23 · ★★★ · 两家实验室相隔数小时宣称证明 VP ≠ VNP
+
+Anthropic 发表 Claude 撰写的论文与 Lean 4 形式化，宣称在所有域上 VP ≠ VNP；OpenAI 同日发表竞争手稿与 Lean 开发。Anthropic 明说尚无人类数学家核查；Lean 检查不保证陈述忠实编码了 Valiant 的类。
+
+**为什么重要：** 若任一陈述忠实，47 年的代数复杂性问题已倒在内部模型手里。
+
+<sub>科学 · 状态：宣称·未验证 · 证据：primary · 主体：Anthropic + OpenAI · 来源：[Source](https://github.com/anthropics/formal-math/blob/main/vp-vnp/README.md)</sub>
 
 ### 2026-11-22 · ★★ · 以困惑度作为共同能力上限
 
