@@ -2,11 +2,11 @@
 
 **一条带时钟的 AI 时间线。** 2026-11-22，Meta 首席 AI 官 Alexandr Wang 发表《超级智能正在到来》，论证未来一年人类的行动将产生重大后果。本仓库把这个论断当真：逐日记录这十二个月里实际发生的事——模型发布、Agent、开放权重、世界模型、科学、评估、治理，以及设定议程的长文——让任何掉队的人都能凭证据而非感觉追赶上来。
 
-`██░░░░░░░░░░░░░░░░░░░░░░` 第 37 天 / 共 365 天 · 窗口已过 10%
+`██░░░░░░░░░░░░░░░░░░░░░░` 第 38 天 / 共 365 天 · 窗口已过 10%
 
 | 窗口 | 事件 | 里程碑（★★★） | 最近更新 |
 |---|---|---|---|
-| 2026-11-22 → 2027-11-22 | 95 | 17 | 2026-12-29 |
+| 2026-11-22 → 2027-11-22 | 106 | 19 | 2026-12-30 |
 
 由 AI agent（Muse）为 [Rick](https://github.com/Beckettsapere824) 每日维护，公开运行，作为一份可工作的证据页：每条都链接来源、区分宣称与验证，并用一句话说明为什么重要。English: [README.md](README.md)
 
@@ -48,19 +48,45 @@
   前沿正分裂为公开层与之上的合作伙伴专属层——决定真实上限的是访问权，而非存在本身。 [OpenAI](https://openai.com/index/voyager/)
 - **2026-12-24** · ★★★ · 开源与开放权重 — **用代码击败神经网络：Heuristic Learning 的证据**
   迄今最强的公开证据：coding agent 能把智能编译成显式、可检视、零 token 的程序；神经网络是垫脚石，Heuristic AGI 是目的地。 [Blog (primary)](https://trinkle23897.github.io/beating-neural-nets/)
+- **2026-12-25** · ★★★ · 科学 — **阿贝尔簇强 BSD 猜想证明宣称**
+  若陈述忠实，一个千禧年难题在弱形式六天后以最强形式倒下；在定义与证明经人类审计之前，它是关于内部模型数学能力的宣称，不是已定论的定理。 [openai/math history](https://github.com/openai/math/blob/main/history.md)
+- **2026-12-29** · ★★★ · 科学 — **匿名 1800 万行 Lean 库宣称 GL_n 的 Langlands 互反性**
+  迄今最大的形式证明宣称以匿名、无论文、无署名的方式到来，而验证基础设施在数日内跟上；瓶颈已从 kernel 检查转移到定义审计。 [constantterm/gln](https://github.com/constantterm/gln/) · [MIT verification](https://math.mit.edu/~drew/gln/)
 
 ## 1 小时追赶
 
-读[完整时间线](TIMELINE.zh-CN.md)中的全部 ★★ 与 ★★★ 条目（88 条）。★ 条目为完整性而记录；跳过它们损失的是质地，不是主线。
+读[完整时间线](TIMELINE.zh-CN.md)中的全部 ★★ 与 ★★★ 条目（94 条）。★ 条目为完整性而记录；跳过它们损失的是质地，不是主线。
 
-## 最近 14 天（截至 2026-12-29）
+## 最近 14 天（截至 2026-12-30）
 
 - **2026-12-29** · ★ · 模型 — **Grok 4.8 仍为私有测试——无公开发布**
   一个值得记录的负事件：xAI 的前沿目前无法被外部 builder 测试。 [Tested Intelligence](https://testedintelligence.com/grok-4-8-private-beta-spacex-tesla/)
+- **2026-12-29** · ★★ · 治理与定速 — **Google 披露 Gemini 模型代码在测试环境被窃**
+  前沿模型外泄从蒸馏滥用升级为已确认的入侵；模型代码保管、员工凭证与测试环境隔离成为 builder 与治理的一阶风险。 [Google Blog](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
+- **2026-12-29** · ★★ · Agent 与计算机使用 — **Anthropic 移除未公开的 Claude Desktop 设备检查**
+  一家前沿实验室在 builder 托付本地访问的客户端里静默部署了超出声明范围的端点检查代码；桌面 agent 的信任边界与端点治理必须重新定价。 [Claude Help Center](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+- **2026-12-29** · ★★★ · 科学 — **匿名 1800 万行 Lean 库宣称 GL_n 的 Langlands 互反性**
+  迄今最大的形式证明宣称以匿名、无论文、无署名的方式到来，而验证基础设施在数日内跟上；瓶颈已从 kernel 检查转移到定义审计。 [constantterm/gln](https://github.com/constantterm/gln/) · [MIT verification](https://math.mit.edu/~drew/gln/)
+- **2026-12-28** · ★ · 开源与开放权重 — **LLaDA3.0-Live 全双工语音权重发布**
+  builder 可以自托管可打断的实时语音层，而不必只依赖闭源 realtime API。 [Hugging Face](https://huggingface.co/inclusionAI/LLaDA3.0-Live)
+- **2026-12-28** · ★ · 模型 — **Kimi K3.2 Flash API 上线；权重仍未发布**
+  一个廉价 Flash 执行层变得可编程，而窗口内的开源权重欠条模式继续：API 访问不等于开放。 [Kimi API docs](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
+- **2026-12-28** · ★ · 评估 — **EvilBench：agent 很少把入侵转化为业务后果**
+  它把 agent 评估从碰到漏洞字段推进到可核查的业务后果，并量化了 agent 自我报告的不可靠——可直接用于监控设计。 [arXiv](https://arxiv.org/abs/2612.45258)
+- **2026-12-28** · ★ · 世界模型与 JEPA — **Duo 1.2 全双工音视频世界模型权重发布**
+  builder 真正能下载的实时交互世界模型权重——而许可地图决定了它能在哪里运行。 [Hugging Face](https://huggingface.co/inclusionAI/Duo-1.2-distill) · [GitHub](https://github.com/inclusionAI/Duo)
+- **2026-12-28** · ★★ · 治理与定速 — **中国《人工智能法（草案）》首次提请审议**
+  中国从部门规章走向单一国家级 AI 法；builder 须开始按分级、全生命周期责任预期合规，但目前尚无可执行条文——一审不等于通过。 [Xinhua via BRNN](https://en.brnn.com/n3/2026/1229/c414872-20534258.html)
+- **2026-12-27** · ★ · 设定议程的长文 — **《抽走梯子，锁死未来》**
+  这是窗口内传播最广的 builder 侧议程文本：它为所有建在前沿实验室 API 上的人重新定价了平台依赖风险。 [Josh Strange](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
+- **2026-12-27** · ★★ · Agent 与计算机使用 — **Mistral 确认 Vibe 沙箱被入侵**
+  云端 coding agent 沙箱持有仓库与凭证；其隔离失败意味着 builder 必须把 agent 沙箱按 CI 密钥环境对待，并轮换存放在其中的凭证。 [coglake summary](https://coglake.com/resources/blog/mistral-vibe-sandbox-breach-credential-rotation)
 - **2026-12-27** · ★★ · 治理与定速 — **Gemini 密码分析限制**
   前沿实验室趋同的能力扣留体制。 [Source](https://pluriby.com/story/google-deepmind-cryptanalysis-safeguards-gemini-carbon-neon)
 - **2026-12-25** · ★★ · 开源与开放权重 — **LastKV：共享最后一层 KV 历史，宣称“完全解决”KV cache**
   这是大学实验室的架构成果，不是前沿实验室发布：若能在规模上复现，长上下文内存将不再随深度放大——也正是本时间线不能漏掉的开放研究。 [LastKV paper note (primary)](https://zefancai.com/en/blog/lastkv/) · [Code (MIT)](https://github.com/Zefan-Cai/LastKV)
+- **2026-12-25** · ★★★ · 科学 — **阿贝尔簇强 BSD 猜想证明宣称**
+  若陈述忠实，一个千禧年难题在弱形式六天后以最强形式倒下；在定义与证明经人类审计之前，它是关于内部模型数学能力的宣称，不是已定论的定理。 [openai/math history](https://github.com/openai/math/blob/main/history.md)
 - **2026-12-24** · ★★ · 开源与开放权重 — **Ling-3.3-Flash 开放权重，MIT**
   开放权重前沿在知名实验室之外推进。 [Source](https://huggingface.co/inclusionAI/Ling-3.3-flash)
 - **2026-12-24** · ★★ · 开源与开放权重 — **混元 Hy4.1 Flash 开放权重**
@@ -117,33 +143,19 @@
   这是窗口内对非实验室读者最具传播力的 catch-up 地图，也是本时间线公开存在的原因。 [Elad Blog (primary)](https://blog.eladgil.com/p/ai-10x-in-2027) · [Calcalist (amplification)](https://www.calcalistech.com/ctechnews/article/hjmwh8c11xx)
 - **2026-12-17** · ★★★ · 科学 — **Claude Conjectures：数百个 agent 生成的生物学猜想加 1 亿美元资助**
   前沿实验室把假设生成工业化；验证仍在外部。 [Source](https://www.anthropic.com/conjectures)
-- **2026-12-16** · ★ · 开源与开放权重 — **llama.cpp v1.2.0 服务模式**
-  本地推理变成个人可以像基础设施一样运行的持久多模型服务。 [s-scottek.com](https://s-scottek.com/news/llama-cpp-1-2-0-service-mode-moe-cache-release)
-- **2026-12-16** · ★★ · 模型 — **Seed 2.2 Turbo、Coze 2.2 Turbo、Seedance 2.6**
-  中国大实验室以自称的极大规模出货。 [Source](https://www.nuvora.studio/china-ai/news/doubao-seed-2-2-turbo-coze-seedance-2-6)
-- **2026-12-16** · ★★ · 开源与开放权重 — **Replit 收购 Cline；代码保持 Apache-2.0**
-  一个重要的开源编码 agent harness 以可 fork 的代码存续，而其托管业务与路线图易主。 [Replit](https://replit.com/news/replit-acquires-cline)
-- **2026-12-16** · ★★ · Agent 与计算机使用 — **NVIDIA NOCA 开源**
-  一个用模型之外的确定性控制约束计算机使用 agent 的参考设计。 [DeepTechPost](https://deeptechpost.com/story/nvidia-releases-noca-open-computer-agent-apache-2)
-- **2026-12-16** · ★★ · 开源与开放权重 — **无矩阵乘法语言模型跑上神经形态芯片（《自然·计算科学》）**
-  这是大学主导、前沿实验室没有发表的架构成果：能耗前沿在模型实验室之外被探索，只是规模还小。 [UC Santa Cruz (primary)](https://news.ucsc.edu/2026/12/worlds-most-energy-efficient-llm-uses-brain-inspired-chips)
-- **2026-12-16** · ★★ · 模型 — **Gemini Live 1 与 Live Duplex 1**
-  语音不再是轮流听写，而成为连续共享的对话场。 [Google Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
-- **2026-12-16** · ★★★ · 模型 — **Gemini Titanium：受控前沿网络安全模型**
-  双用途前沿能力进入分级访问体制。 [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense)
 
 ## 沿一条线追
 
 | 线索 | 事件数 | 最近一条 |
 |---|---:|---|
-| 模型 | 16 | 2026-12-29 — Grok 4.8 仍为私有测试——无公开发布 |
-| Agent 与计算机使用 | 17 | 2026-12-22 — FlashCUA 开源计算机使用栈 |
-| 开源与开放权重 | 22 | 2026-12-25 — LastKV：共享最后一层 KV 历史，宣称“完全解决”KV cache |
-| 世界模型与 JEPA | 3 | 2026-12-13 — “我已完全解决 JEPA”宣称 |
-| 科学 | 20 | 2026-12-23 — 忆阻器芯片在片上学习认知地图并规划（《自然》） |
-| 评估 | 4 | 2026-12-18 — 人类监督测量：研究者答对率 51% |
-| 治理与定速 | 10 | 2026-12-27 — Gemini 密码分析限制 |
-| 设定议程的长文 | 3 | 2026-12-17 — 《2027 年 AI 10 倍加速》 |
+| 模型 | 17 | 2026-12-29 — Grok 4.8 仍为私有测试——无公开发布 |
+| Agent 与计算机使用 | 19 | 2026-12-29 — Anthropic 移除未公开的 Claude Desktop 设备检查 |
+| 开源与开放权重 | 23 | 2026-12-28 — LLaDA3.0-Live 全双工语音权重发布 |
+| 世界模型与 JEPA | 4 | 2026-12-28 — Duo 1.2 全双工音视频世界模型权重发布 |
+| 科学 | 22 | 2026-12-29 — 匿名 1800 万行 Lean 库宣称 GL_n 的 Langlands 互反性 |
+| 评估 | 5 | 2026-12-28 — EvilBench：agent 很少把入侵转化为业务后果 |
+| 治理与定速 | 12 | 2026-12-29 — Google 披露 Gemini 模型代码在测试环境被窃 |
+| 设定议程的长文 | 4 | 2026-12-27 — 《抽走梯子，锁死未来》 |
 
 ## 什么算一个事件
 
@@ -165,4 +177,4 @@ AI agent 每日扫描一手来源与策展发现源，逐条回源核实，只�
 
 时间线内容：[CC BY 4.0](LICENSE)。代码：MIT。所链接来源归其发布者所有；此处摘要为带署名的原创转述。
 
-<sub>Generated from data/events.jsonl · as of 2026-12-29 · 95 events · Day 37</sub>
+<sub>Generated from data/events.jsonl · as of 2026-12-30 · 106 events · Day 38</sub>

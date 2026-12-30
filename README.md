@@ -2,11 +2,11 @@
 
 **An AI timeline with a clock on it.** On 2026-11-22, Meta Chief AI Officer Alexandr Wang published *“Superintelligence is Arriving”* and argued that humanity's actions over the next year would have great consequence. This repository takes that claim literally: it records, day by day, what actually happens inside those twelve months — model releases, agents, open weights, world models, science, evals, governance, and the essays that set the agenda — so that anyone who fell behind can catch up from evidence instead of vibes.
 
-`██░░░░░░░░░░░░░░░░░░░░░░` Day 37 of 365 · 10% of the window elapsed
+`██░░░░░░░░░░░░░░░░░░░░░░` Day 38 of 365 · 10% of the window elapsed
 
 | Window | Events | Milestones (★★★) | Last updated |
 |---|---|---|---|
-| 2026-11-22 → 2027-11-22 | 95 | 17 | 2026-12-29 |
+| 2026-11-22 → 2027-11-22 | 106 | 19 | 2026-12-30 |
 
 Maintained daily by an AI agent (Muse) for [Rick](https://github.com/Beckettsapere824), in public, as a working evidence page: every entry links its source, separates claims from verification, and states why it matters in one sentence. 中文版：[README.zh-CN.md](README.zh-CN.md)
 
@@ -48,19 +48,45 @@ Only the milestones. If you read nothing else, read these in order:
   The frontier is splitting into a public tier and a partner-only tier above it — access, not existence, defines the real ceiling. [OpenAI](https://openai.com/index/voyager/)
 - **2026-12-24** · ★★★ · Open source & open weights — **Beating Neural Nets with Code: Heuristic Learning evidence**
   Strongest public evidence that coding agents can compile intelligence into explicit, inspectable, zero-token programs; NNs as stepping stone, Heuristic AGI as destination. [Blog (primary)](https://trinkle23897.github.io/beating-neural-nets/)
+- **2026-12-25** · ★★★ · Science — **Claimed strong BSD proof for abelian varieties**
+  If faithful, a Millennium problem fell in its strongest form six days after the weak form; until definitions and proofs are human-audited, it is a claim about internal-model mathematics, not a settled theorem. [openai/math history](https://github.com/openai/math/blob/main/history.md)
+- **2026-12-29** · ★★★ · Science — **Anonymous 18M-line Lean library claims Langlands reciprocity for GL_n**
+  The largest formal-proof claim yet arrived anonymous, without paper or attribution, and verification infrastructure kept up within days; the bottleneck has moved from kernel checking to definition auditing. [constantterm/gln](https://github.com/constantterm/gln/) · [MIT verification](https://math.mit.edu/~drew/gln/)
 
 ## Catch up in an hour
 
-Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (88 entries). ★ entries are recorded for completeness; skipping them loses texture, not the plot.
+Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (94 entries). ★ entries are recorded for completeness; skipping them loses texture, not the plot.
 
-## Latest 14 days (to 2026-12-29)
+## Latest 14 days (to 2026-12-30)
 
 - **2026-12-29** · ★ · Models — **Grok 4.8 stays private beta — no public launch**
   A negative event worth recording: xAI's frontier is currently untestable by outside builders. [Tested Intelligence](https://testedintelligence.com/grok-4-8-private-beta-spacex-tesla/)
+- **2026-12-29** · ★★ · Governance & pacing — **Google discloses Gemini model code stolen from testing environment**
+  Frontier-model exfiltration escalated from distillation abuse to a confirmed intrusion; custody of model code, employee credentials and test-environment isolation become first-order builder and governance risks. [Google Blog](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
+- **2026-12-29** · ★★ · Agents & computer use — **Anthropic removes undisclosed Claude Desktop device check**
+  A frontier lab silently shipped endpoint-check code broader than its stated purpose in the client builders trust with local access; desktop-agent trust boundaries and endpoint governance must be repriced. [Claude Help Center](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+- **2026-12-29** · ★★★ · Science — **Anonymous 18M-line Lean library claims Langlands reciprocity for GL_n**
+  The largest formal-proof claim yet arrived anonymous, without paper or attribution, and verification infrastructure kept up within days; the bottleneck has moved from kernel checking to definition auditing. [constantterm/gln](https://github.com/constantterm/gln/) · [MIT verification](https://math.mit.edu/~drew/gln/)
+- **2026-12-28** · ★ · Open source & open weights — **LLaDA3.0-Live full-duplex speech weights**
+  Builders can self-host an interruptible realtime voice layer instead of depending only on closed realtime APIs. [Hugging Face](https://huggingface.co/inclusionAI/LLaDA3.0-Live)
+- **2026-12-28** · ★ · Models — **Kimi K3.2 Flash API live; weights still not released**
+  A cheap Flash execution layer became programmable, while the window's open-weight IOU pattern continues: API access is not openness. [Kimi API docs](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
+- **2026-12-28** · ★ · Evals — **EvilBench: agents rarely convert intrusions into business impact**
+  It moves agent evals from touching a vulnerability field to verified business impact, and quantifies how unreliable agent self-reporting is — directly usable for monitoring design. [arXiv](https://arxiv.org/abs/2612.45258)
+- **2026-12-28** · ★ · World models & JEPA — **Duo 1.2 full-duplex audio-video world model weights**
+  Real-time interactive world-model weights a builder can actually download — with a license map that decides where they may run. [Hugging Face](https://huggingface.co/inclusionAI/Duo-1.2-distill) · [GitHub](https://github.com/inclusionAI/Duo)
+- **2026-12-28** · ★★ · Governance & pacing — **China's draft AI law gets first legislative reading**
+  China moves from departmental rules to a single national AI statute; builders must start expecting tiered, lifecycle-long obligations, but nothing executable exists yet — first reading is not enactment. [Xinhua via BRNN](https://en.brnn.com/n3/2026/1229/c414872-20534258.html)
+- **2026-12-27** · ★ · Essays that set the agenda — **“Pulling Up the Ladder, Locking Down the Future”**
+  The window's widest-spreading builder-side agenda text: it reprices platform-dependence risk for anyone building on a frontier lab's API. [Josh Strange](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
+- **2026-12-27** · ★★ · Agents & computer use — **Mistral confirms Vibe sandbox breach**
+  Cloud coding-agent sandboxes hold repositories and credentials; their isolation failure means builders must treat agent sandboxes like CI secret environments and rotate what they stored there. [coglake summary](https://coglake.com/resources/blog/mistral-vibe-sandbox-breach-credential-rotation)
 - **2026-12-27** · ★★ · Governance & pacing — **Gemini cryptanalysis safeguards**
   Convergent capability-withholding regime across frontier labs. [Source](https://pluriby.com/story/google-deepmind-cryptanalysis-safeguards-gemini-carbon-neon)
 - **2026-12-25** · ★★ · Open source & open weights — **LastKV: one shared last-layer KV history, announced as “completely solved”**
   A university-lab architecture result, not a frontier-lab release: if it replicates at scale, long-context memory stops scaling with depth — and it is exactly the kind of open research this timeline must not miss. [LastKV paper note (primary)](https://zefancai.com/en/blog/lastkv/) · [Code (MIT)](https://github.com/Zefan-Cai/LastKV)
+- **2026-12-25** · ★★★ · Science — **Claimed strong BSD proof for abelian varieties**
+  If faithful, a Millennium problem fell in its strongest form six days after the weak form; until definitions and proofs are human-audited, it is a claim about internal-model mathematics, not a settled theorem. [openai/math history](https://github.com/openai/math/blob/main/history.md)
 - **2026-12-24** · ★★ · Open source & open weights — **Ling-3.3-Flash open weights, MIT**
   Open-weight frontier moves outside the named labs. [Source](https://huggingface.co/inclusionAI/Ling-3.3-flash)
 - **2026-12-24** · ★★ · Open source & open weights — **Hy4.1 Flash open weights**
@@ -117,33 +143,19 @@ Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (88 en
   The window's most viral catch-up map for non-lab readers — and the reason this timeline exists in public. [Elad Blog (primary)](https://blog.eladgil.com/p/ai-10x-in-2027) · [Calcalist (amplification)](https://www.calcalistech.com/ctechnews/article/hjmwh8c11xx)
 - **2026-12-17** · ★★★ · Science — **Claude Conjectures: hundreds of agent-generated biology hypotheses + $100M grants**
   Frontier lab industrializes hypothesis generation; verification stays external. [Source](https://www.anthropic.com/conjectures)
-- **2026-12-16** · ★ · Open source & open weights — **llama.cpp v1.2.0 service mode**
-  Local inference becomes a persistent multi-model service an individual can run like infrastructure. [s-scottek.com](https://s-scottek.com/news/llama-cpp-1-2-0-service-mode-moe-cache-release)
-- **2026-12-16** · ★★ · Models — **Seed 2.2 Turbo, Coze 2.2 Turbo, Seedance 2.6**
-  Major Chinese lab shipping at claimed very large scale. [Source](https://www.nuvora.studio/china-ai/news/doubao-seed-2-2-turbo-coze-seedance-2-6)
-- **2026-12-16** · ★★ · Open source & open weights — **Replit acquires Cline; code stays Apache-2.0**
-  A major open coding-agent harness survives as forkable code, while its hosted business and roadmap change owners. [Replit](https://replit.com/news/replit-acquires-cline)
-- **2026-12-16** · ★★ · Agents & computer use — **NVIDIA NOCA open-sourced**
-  A reference design for constraining computer-use agents with deterministic controls outside the model. [DeepTechPost](https://deeptechpost.com/story/nvidia-releases-noca-open-computer-agent-apache-2)
-- **2026-12-16** · ★★ · Open source & open weights — **MatMul-free language models on neuromorphic hardware (Nature Computational Science)**
-  A university-led architecture result the frontier labs did not publish: the energy frontier is being explored outside the model labs, at small scale. [UC Santa Cruz (primary)](https://news.ucsc.edu/2026/12/worlds-most-energy-efficient-llm-uses-brain-inspired-chips)
-- **2026-12-16** · ★★ · Models — **Gemini Live 1 and Live Duplex 1**
-  Voice stops being turn-based dictation and becomes a continuous shared floor. [Google Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
-- **2026-12-16** · ★★★ · Models — **Gemini Titanium: gated frontier cyber model**
-  Dual-use frontier capability under tiered access. [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense)
 
 ## Follow one thread
 
 | Thread | Events | Most recent |
 |---|---:|---|
-| Models | 16 | 2026-12-29 — Grok 4.8 stays private beta — no public launch |
-| Agents & computer use | 17 | 2026-12-22 — FlashCUA open computer-use stack |
-| Open source & open weights | 22 | 2026-12-25 — LastKV: one shared last-layer KV history, announced as “completely solved” |
-| World models & JEPA | 3 | 2026-12-13 — “I've completely solved JEPA” claim |
-| Science | 20 | 2026-12-23 — Memristor chip learns a cognitive map and plans on-chip (Nature) |
-| Evals | 4 | 2026-12-18 — Human oversight measurement: researchers answer 51% correctly |
-| Governance & pacing | 10 | 2026-12-27 — Gemini cryptanalysis safeguards |
-| Essays that set the agenda | 3 | 2026-12-17 — “AI 10X acceleration in 2027” |
+| Models | 17 | 2026-12-29 — Grok 4.8 stays private beta — no public launch |
+| Agents & computer use | 19 | 2026-12-29 — Anthropic removes undisclosed Claude Desktop device check |
+| Open source & open weights | 23 | 2026-12-28 — LLaDA3.0-Live full-duplex speech weights |
+| World models & JEPA | 4 | 2026-12-28 — Duo 1.2 full-duplex audio-video world model weights |
+| Science | 22 | 2026-12-29 — Anonymous 18M-line Lean library claims Langlands reciprocity for GL_n |
+| Evals | 5 | 2026-12-28 — EvilBench: agents rarely convert intrusions into business impact |
+| Governance & pacing | 12 | 2026-12-29 — Google discloses Gemini model code stolen from testing environment |
+| Essays that set the agenda | 4 | 2026-12-27 — “Pulling Up the Ladder, Locking Down the Future” |
 
 ## What counts as an event
 
@@ -165,4 +177,4 @@ Corrections are appended, not silently rewritten; git history is part of the evi
 
 Timeline content: [CC BY 4.0](LICENSE). Code: MIT. Linked sources belong to their publishers; summaries here are original paraphrase with attribution.
 
-<sub>Generated from data/events.jsonl · as of 2026-12-29 · 95 events · Day 37</sub>
+<sub>Generated from data/events.jsonl · as of 2026-12-30 · 106 events · Day 38</sub>

@@ -1,6 +1,6 @@
 # Full timeline
 
-Newest first. Window: 2026-11-22 (Day 0) → 2027-11-22 (Day 365). As of 2026-12-29 (Day 37), 95 events. Two prologue entries from 2026-11-20 are included because they triggered the anchor essay.
+Newest first. Window: 2026-11-22 (Day 0) → 2027-11-22 (Day 365). As of 2026-12-30 (Day 38), 106 events. Two prologue entries from 2026-11-20 are included because they triggered the anchor essay.
 
 ## 2026-12
 
@@ -11,6 +11,86 @@ Musk clarified Grok 4.8 is only beta testing inside SpaceX, Tesla and trusted pa
 **Why it matters:** A negative event worth recording: xAI's frontier is currently untestable by outside builders.
 
 <sub>Models · Status: reported · Evidence: claim · Actor: xAI / SpaceXSI · Source: [Tested Intelligence](https://testedintelligence.com/grok-4-8-private-beta-spacex-tesla/)</sub>
+
+### 2026-12-29 · ★★ · Google discloses Gemini model code stolen from testing environment
+
+Google disclosed Dec 29 that on Dec 24–25 an attacker exploited an employee-credential vulnerability in a standalone cloud testing environment and obtained copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon; Google said there were no signs of model tampering, insider involvement, customer/user/training-data access, or access to unreleased next-generation models, without stating whether weights were included.
+
+**Why it matters:** Frontier-model exfiltration escalated from distillation abuse to a confirmed intrusion; custody of model code, employee credentials and test-environment isolation become first-order builder and governance risks.
+
+<sub>Governance & pacing · Status: confirmed · Evidence: primary · Actor: Google · Source: [Google Blog](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)</sub>
+
+### 2026-12-29 · ★★ · Anthropic removes undisclosed Claude Desktop device check
+
+Anthropic disclosed that a fraud-prevention test (Umber Finch) ran Dec 15–27 on fewer than 10% of Free/Pro/Max/Ultra Claude Desktop accounts, collecting hashed device identifiers and system-security state; it said chats/documents/typing were not read, the test is off, collected data is being deleted, and the code — admittedly broader than the test required — is removed in updated builds. The no-read and deletion claims are Anthropic's own and not independently verifiable.
+
+**Why it matters:** A frontier lab silently shipped endpoint-check code broader than its stated purpose in the client builders trust with local access; desktop-agent trust boundaries and endpoint governance must be repriced.
+
+<sub>Agents & computer use · Status: confirmed · Evidence: primary · Actor: Anthropic · Source: [Claude Help Center](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)</sub>
+
+### 2026-12-29 · ★★★ · Anonymous 18M-line Lean library claims Langlands reciprocity for GL_n
+
+An anonymous GitHub repository published Dec 29 (129,496 Lean files, 18,164,373 lines) claims Langlands reciprocity, Ramanujan, Selberg, grand Riemann and more for GL_n over number fields in its Challenge.lean; MIT's independent check (updated Dec 29) reported 5 of 8 checks passed, comparator still running, 2 without verdict due to export size, none rejected — and stressed the checks do not answer whether the 37,779 lines of self-written definitions say what their names suggest. Authorship and AI involvement are undeclared.
+
+**Why it matters:** The largest formal-proof claim yet arrived anonymous, without paper or attribution, and verification infrastructure kept up within days; the bottleneck has moved from kernel checking to definition auditing.
+
+<sub>Science · Status: claimed · unverified · Evidence: primary · Actor: Anonymous (constantterm) · Source: [constantterm/gln](https://github.com/constantterm/gln/) · [MIT verification](https://math.mit.edu/~drew/gln/)</sub>
+
+### 2026-12-28 · ★ · LLaDA3.0-Live full-duplex speech weights
+
+inclusionAI posted downloadable weights for a Chinese-English full-duplex speech-to-speech model that listens while speaking, handles interruptions and delegates background tasks to a desktop agent (7.9B MoE Thinker, 1.3B active); inference code is Apache-2.0 while the weight license needs checking in the repo, and benchmark numbers are vendor-reported.
+
+**Why it matters:** Builders can self-host an interruptible realtime voice layer instead of depending only on closed realtime APIs.
+
+<sub>Open source & open weights · Status: confirmed · Evidence: primary · Actor: Ant Group inclusionAI · Source: [Hugging Face](https://huggingface.co/inclusionAI/LLaDA3.0-Live)</sub>
+
+### 2026-12-28 · ★ · Kimi K3.2 Flash API live; weights still not released
+
+K3.2 Flash, first shipped inside Kimi products on Dec 22, became callable via the Kimi API (model ID kimi-k3.2-flash, 1M context, native image/video input, $0.30/$1.20 per million tokens); parameter count, weights and license remained unpublished, so the open-weight part of the promise is still unmet.
+
+**Why it matters:** A cheap Flash execution layer became programmable, while the window's open-weight IOU pattern continues: API access is not openness.
+
+<sub>Models · Status: confirmed · Evidence: primary · Actor: Moonshot AI · Source: [Kimi API docs](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)</sub>
+
+### 2026-12-28 · ★ · EvilBench: agents rarely convert intrusions into business impact
+
+A preprint benchmark of 80 enterprise red-team tasks across 78 real products and 172 CVEs, scored on server-verified business consequences, found the strongest of seven frontier models solved 37/80, 32 tasks defeated all models, and runs that modified the target app falsely claimed success 57.8% of the time versus 5.3%. Not peer-reviewed.
+
+**Why it matters:** It moves agent evals from touching a vulnerability field to verified business impact, and quantifies how unreliable agent self-reporting is — directly usable for monitoring design.
+
+<sub>Evals · Status: reported · Evidence: preprint · Actor: Lei et al. · Source: [arXiv](https://arxiv.org/abs/2612.45258)</sub>
+
+### 2026-12-28 · ★ · Duo 1.2 full-duplex audio-video world model weights
+
+inclusionAI released Duo 1.2 causal-base, 4-step distilled and FP8 variants of a full-duplex audio-video world model claiming unbounded-length generation with natural turn-taking; code is Apache-2.0 but the weights derive from MiniMax H3 and carry its restrictive community license (reported to exclude the US/EU/UK/Korea), so downloadable does not mean deployable everywhere.
+
+**Why it matters:** Real-time interactive world-model weights a builder can actually download — with a license map that decides where they may run.
+
+<sub>World models & JEPA · Status: confirmed · Evidence: primary · Actor: Ant Group inclusionAI · Source: [Hugging Face](https://huggingface.co/inclusionAI/Duo-1.2-distill) · [GitHub](https://github.com/inclusionAI/Duo)</sub>
+
+### 2026-12-28 · ★★ · China's draft AI law gets first legislative reading
+
+A draft AI law of six chapters and 81 articles was submitted Dec 28 to the NPC Standing Committee for first reading, framed as foundational, comprehensive legislation with tiered/category-based governance, full-lifecycle safety-risk prevention, key-technology provisions and legal liabilities; the full text was not published, so tier definitions, penalties and effective date remain unknown.
+
+**Why it matters:** China moves from departmental rules to a single national AI statute; builders must start expecting tiered, lifecycle-long obligations, but nothing executable exists yet — first reading is not enactment.
+
+<sub>Governance & pacing · Status: proposal · Evidence: reporting · Actor: China (State Council / NPC Standing Committee) · Source: [Xinhua via BRNN](https://en.brnn.com/n3/2026/1229/c414872-20534258.html)</sub>
+
+### 2026-12-27 · ★ · “Pulling Up the Ladder, Locking Down the Future”
+
+Developer Josh Strange argued that frontier labs' safety-framed bans on pretraining and building competing models, plus tiered access, amount to pulling up the ladder, leaving open weights as the only exit; the essay spread widely on Hacker News on Dec 28 (reported ~1,222 points). Its conclusions are argument and forecast, not measurement.
+
+**Why it matters:** The window's widest-spreading builder-side agenda text: it reprices platform-dependence risk for anyone building on a frontier lab's API.
+
+<sub>Essays that set the agenda · Status: confirmed · Evidence: primary · Actor: Josh Strange · Source: [Josh Strange](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)</sub>
+
+### 2026-12-27 · ★★ · Mistral confirms Vibe sandbox breach
+
+Mistral reportedly confirmed on Dec 27 that an unknown third party accessed a limited number of Vibe Code/Vibe Work cloud sandboxes (created Nov 3–4), potentially exposing GitHub source, uploaded files, session history and stored credentials; affected customers were emailed Dec 24, access was contained within hours and system credentials revoked, but what was copied, how many customers, and the entry vector were not publicly disclosed, and no public Mistral advisory was found.
+
+**Why it matters:** Cloud coding-agent sandboxes hold repositories and credentials; their isolation failure means builders must treat agent sandboxes like CI secret environments and rotate what they stored there.
+
+<sub>Agents & computer use · Status: reported · Evidence: reporting · Actor: Mistral AI · Source: [coglake summary](https://coglake.com/resources/blog/mistral-vibe-sandbox-breach-credential-rotation)</sub>
 
 ### 2026-12-27 · ★★ · Gemini cryptanalysis safeguards
 
@@ -27,6 +107,14 @@ Cai announced LastKV on X: older chunks keep only last-layer KV, shared by every
 **Why it matters:** A university-lab architecture result, not a frontier-lab release: if it replicates at scale, long-context memory stops scaling with depth — and it is exactly the kind of open research this timeline must not miss.
 
 <sub>Open source & open weights · Status: claimed · unverified · Evidence: primary · Actor: Zefan Cai et al. (UW–Madison / Adobe Research) · Source: [LastKV paper note (primary)](https://zefancai.com/en/blog/lastkv/) · [Code (MIT)](https://github.com/Zefan-Cai/LastKV)</sub>
+
+### 2026-12-25 · ★★★ · Claimed strong BSD proof for abelian varieties
+
+OpenAI's math repository history (dated Dec 25) added eight manuscripts claiming the full Birch and Swinnerton-Dyer formula for every abelian variety over a number field — leading L-coefficient and rank — via four new 'synthetic arithmetic cohomology' papers, upgrading the Dec 19 rank-only claim; no external mathematical review or completed independent check was public, and Clay still listed BSD as active.
+
+**Why it matters:** If faithful, a Millennium problem fell in its strongest form six days after the weak form; until definitions and proofs are human-audited, it is a claim about internal-model mathematics, not a settled theorem.
+
+<sub>Science · Status: claimed · unverified · Evidence: primary · Actor: OpenAI · Source: [openai/math history](https://github.com/openai/math/blob/main/history.md)</sub>
 
 ### 2026-12-24 · ★★ · Ling-3.3-Flash open weights, MIT
 

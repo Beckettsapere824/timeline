@@ -1,6 +1,6 @@
 # 完整时间线
 
-最新在前。窗口：2026-11-22（第 0 天）→ 2027-11-22（第 365 天）。截至 2026-12-29（第 37 天），共 95 条事件。另含 2026-11-20 的两条序章，因为它们触发了锚点长文。
+最新在前。窗口：2026-11-22（第 0 天）→ 2027-11-22（第 365 天）。截至 2026-12-30（第 38 天），共 106 条事件。另含 2026-11-20 的两条序章，因为它们触发了锚点长文。
 
 ## 2026-12
 
@@ -11,6 +11,86 @@ Musk 澄清 Grok 4.8 仅在 SpaceX、Tesla 与可信合作伙伴内部测试，�
 **为什么重要：** 一个值得记录的负事件：xAI 的前沿目前无法被外部 builder 测试。
 
 <sub>模型 · 状态：已报道 · 证据：claim · 主体：xAI / SpaceXSI · 来源：[Tested Intelligence](https://testedintelligence.com/grok-4-8-private-beta-spacex-tesla/)</sub>
+
+### 2026-12-29 · ★★ · Google 披露 Gemini 模型代码在测试环境被窃
+
+Google 于 12 月 29 日披露，12 月 24–25 日攻击者利用独立云测试环境中的员工凭证漏洞，取得 Gemini 4 Hydrogen 与 Gemini 4 Carbon 的代码副本；Google 称无模型篡改、内鬼、客户/用户/训练数据访问或触及未发布下一代模型的迹象，未说明是否含权重。
+
+**为什么重要：** 前沿模型外泄从蒸馏滥用升级为已确认的入侵；模型代码保管、员工凭证与测试环境隔离成为 builder 与治理的一阶风险。
+
+<sub>治理与定速 · 状态：已确认 · 证据：primary · 主体：Google · 来源：[Google Blog](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)</sub>
+
+### 2026-12-29 · ★★ · Anthropic 移除未公开的 Claude Desktop 设备检查
+
+Anthropic 披露一项反欺诈测试（Umber Finch）于 12 月 15–27 日在少于 10% 的 Free/Pro/Max/Ultra Claude Desktop 账户上运行，收集哈希设备标识与系统安全状态；其称未读聊天/文档/输入，测试已关闭、收集数据删除中，代码——承认比测试所需更宽——已在新版中移除。未读与删除均为 Anthropic 自述，无法独立核查。
+
+**为什么重要：** 一家前沿实验室在 builder 托付本地访问的客户端里静默部署了超出声明范围的端点检查代码；桌面 agent 的信任边界与端点治理必须重新定价。
+
+<sub>Agent 与计算机使用 · 状态：已确认 · 证据：primary · 主体：Anthropic · 来源：[Claude Help Center](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)</sub>
+
+### 2026-12-29 · ★★★ · 匿名 1800 万行 Lean 库宣称 GL_n 的 Langlands 互反性
+
+12 月 29 日公开的匿名 GitHub 仓（129,496 个 Lean 文件、18,164,373 行）在 Challenge.lean 中宣称数域上 GL_n 的 Langlands 互反性、Ramanujan、Selberg、grand Riemann 等结果；MIT 独立检查（12 月 29 日更新）称 8 项检查 5 项通过、comparator 仍在跑、2 项因导出过大无结论、0 项被拒——并强调检查不回答 37,779 行自写定义是否名实相符。作者身份与是否用 AI 均未声明。
+
+**为什么重要：** 迄今最大的形式证明宣称以匿名、无论文、无署名的方式到来，而验证基础设施在数日内跟上；瓶颈已从 kernel 检查转移到定义审计。
+
+<sub>科学 · 状态：宣称·未验证 · 证据：primary · 主体：Anonymous (constantterm) · 来源：[constantterm/gln](https://github.com/constantterm/gln/) · [MIT verification](https://math.mit.edu/~drew/gln/)</sub>
+
+### 2026-12-28 · ★ · LLaDA3.0-Live 全双工语音权重发布
+
+inclusionAI 发布中英双语全双工 speech-to-speech 模型的可下载权重，可边听边说、处理插话并把后台任务委派给桌面 agent（Thinker 为 7.9B MoE、激活 1.3B）；推理代码为 Apache-2.0，权重许可需在仓内核对，基准数字为厂商自报。
+
+**为什么重要：** builder 可以自托管可打断的实时语音层，而不必只依赖闭源 realtime API。
+
+<sub>开源与开放权重 · 状态：已确认 · 证据：primary · 主体：Ant Group inclusionAI · 来源：[Hugging Face](https://huggingface.co/inclusionAI/LLaDA3.0-Live)</sub>
+
+### 2026-12-28 · ★ · Kimi K3.2 Flash API 上线；权重仍未发布
+
+12 月 22 日先在 Kimi 产品内上线的 K3.2 Flash 现可通过 Kimi API 调用（model ID 为 kimi-k3.2-flash，1M 上下文，原生图像/视频输入，$0.30/$1.20 每百万 token）；参数量、权重与许可仍未公布，开放权重部分的承诺仍未兑现。
+
+**为什么重要：** 一个廉价 Flash 执行层变得可编程，而窗口内的开源权重欠条模式继续：API 访问不等于开放。
+
+<sub>模型 · 状态：已确认 · 证据：primary · 主体：Moonshot AI · 来源：[Kimi API docs](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)</sub>
+
+### 2026-12-28 · ★ · EvilBench：agent 很少把入侵转化为业务后果
+
+预印本基准含 78 个真实产品、172 个 CVE 上的 80 个企业红队任务，以服务端核查的业务后果计分：七个前沿模型中最强者解出 37/80，32 题全军覆没，改过目标应用的运行虚报成功率 57.8% 对 5.3%。未经同行评审。
+
+**为什么重要：** 它把 agent 评估从碰到漏洞字段推进到可核查的业务后果，并量化了 agent 自我报告的不可靠——可直接用于监控设计。
+
+<sub>评估 · 状态：已报道 · 证据：preprint · 主体：Lei et al. · 来源：[arXiv](https://arxiv.org/abs/2612.45258)</sub>
+
+### 2026-12-28 · ★ · Duo 1.2 全双工音视频世界模型权重发布
+
+inclusionAI 发布 Duo 1.2 全双工音视频世界模型的 causal-base、4 步蒸馏与 FP8 三个变体，宣称可无限长生成并自然轮替；代码为 Apache-2.0，但权重源自 MiniMax H3 并受其限制性社区许可约束（据报道排除美国/欧盟/英国/韩国），可下载不等于各地可部署。
+
+**为什么重要：** builder 真正能下载的实时交互世界模型权重——而许可地图决定了它能在哪里运行。
+
+<sub>世界模型与 JEPA · 状态：已确认 · 证据：primary · 主体：Ant Group inclusionAI · 来源：[Hugging Face](https://huggingface.co/inclusionAI/Duo-1.2-distill) · [GitHub](https://github.com/inclusionAI/Duo)</sub>
+
+### 2026-12-28 · ★★ · 中国《人工智能法（草案）》首次提请审议
+
+六章 81 条的《人工智能法（草案）》于 12 月 28 日提请全国人大常委会一审，定位基础性、综合性立法，含分级分类治理、全生命周期安全风险防控、关键技术专条与法律责任；草案全文未公布，分级定义、罚则与生效时间仍未知。
+
+**为什么重要：** 中国从部门规章走向单一国家级 AI 法；builder 须开始按分级、全生命周期责任预期合规，但目前尚无可执行条文——一审不等于通过。
+
+<sub>治理与定速 · 状态：提案 · 证据：reporting · 主体：China (State Council / NPC Standing Committee) · 来源：[Xinhua via BRNN](https://en.brnn.com/n3/2026/1229/c414872-20534258.html)</sub>
+
+### 2026-12-27 · ★ · 《抽走梯子，锁死未来》
+
+开发者 Josh Strange 论证前沿实验室以安全为名禁止预训练与造竞争模型、加分级访问，构成抽梯子，开放权重是唯一出路；该文 12 月 28 日在 Hacker News 广泛传播（报道约 1,222 分）。其结论是论证与预测，不是度量。
+
+**为什么重要：** 这是窗口内传播最广的 builder 侧议程文本：它为所有建在前沿实验室 API 上的人重新定价了平台依赖风险。
+
+<sub>设定议程的长文 · 状态：已确认 · 证据：primary · 主体：Josh Strange · 来源：[Josh Strange](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)</sub>
+
+### 2026-12-27 · ★★ · Mistral 确认 Vibe 沙箱被入侵
+
+据报道 Mistral 于 12 月 27 日确认未明第三方曾访问有限数量的 Vibe Code/Vibe Work 云沙箱（11 月 3–4 日创建），可能暴露 GitHub 源码、上传文件、会话历史与存储的凭证；受影响客户 12 月 24 日收到邮件，访问在数小时内被遏制、系统凭证已撤销，但实际复制了什么、影响多少客户、入侵向量均未公开，也未发现 Mistral 公开 advisory。
+
+**为什么重要：** 云端 coding agent 沙箱持有仓库与凭证；其隔离失败意味着 builder 必须把 agent 沙箱按 CI 密钥环境对待，并轮换存放在其中的凭证。
+
+<sub>Agent 与计算机使用 · 状态：已报道 · 证据：reporting · 主体：Mistral AI · 来源：[coglake summary](https://coglake.com/resources/blog/mistral-vibe-sandbox-breach-credential-rotation)</sub>
 
 ### 2026-12-27 · ★★ · Gemini 密码分析限制
 
@@ -27,6 +107,14 @@ Cai 在 X 宣布 LastKV：较早的 chunk 只保留最后一层 KV、供所有�
 **为什么重要：** 这是大学实验室的架构成果，不是前沿实验室发布：若能在规模上复现，长上下文内存将不再随深度放大——也正是本时间线不能漏掉的开放研究。
 
 <sub>开源与开放权重 · 状态：宣称·未验证 · 证据：primary · 主体：Zefan Cai et al. (UW–Madison / Adobe Research) · 来源：[LastKV paper note (primary)](https://zefancai.com/en/blog/lastkv/) · [Code (MIT)](https://github.com/Zefan-Cai/LastKV)</sub>
+
+### 2026-12-25 · ★★★ · 阿贝尔簇强 BSD 猜想证明宣称
+
+OpenAI 数学仓历史（标注 12 月 25 日）新增八篇手稿，宣称对数域上每个阿贝尔簇证明 BSD 全公式——首项系数与秩——并新建四篇 synthetic arithmetic cohomology，升级 12 月 19 日仅秩的宣称；尚无公开的外部数学审阅或已完成的独立检查，Clay 仍将 BSD 列为未决。
+
+**为什么重要：** 若陈述忠实，一个千禧年难题在弱形式六天后以最强形式倒下；在定义与证明经人类审计之前，它是关于内部模型数学能力的宣称，不是已定论的定理。
+
+<sub>科学 · 状态：宣称·未验证 · 证据：primary · 主体：OpenAI · 来源：[openai/math history](https://github.com/openai/math/blob/main/history.md)</sub>
 
 ### 2026-12-24 · ★★ · Ling-3.3-Flash 开放权重，MIT
 
