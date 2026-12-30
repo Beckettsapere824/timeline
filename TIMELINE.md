@@ -1,6 +1,6 @@
 # Full timeline
 
-Newest first. Window: 2026-11-22 (Day 0) → 2027-11-22 (Day 365). As of 2026-12-29 (Day 37), 94 events. Two prologue entries from 2026-11-20 are included because they triggered the anchor essay.
+Newest first. Window: 2026-11-22 (Day 0) → 2027-11-22 (Day 365). As of 2026-12-29 (Day 37), 95 events. Two prologue entries from 2026-11-20 are included because they triggered the anchor essay.
 
 ## 2026-12
 
@@ -43,6 +43,14 @@ Cai announced LastKV on X: older chunks keep only last-layer KV, shared by every
 **Why it matters:** Large Chinese open model with computer-use positioning.
 
 <sub>Open source & open weights · Status: confirmed · Evidence: primary · Actor: Tencent Hunyuan · Source: [Source](https://huggingface.co/tencent/Hy4.1-flash)</sub>
+
+### 2026-12-24 · ★★★ · Beating Neural Nets with Code: Heuristic Learning evidence
+
+Weng's follow-up to Learning Beyond Gradients: GPT-6.3 Astra wrote a 237-line pure-code ImageNet classifier scoring 66.0% top-1 (AlexNet 56.5%, ResNet-18 69.8%) with no neural nets or gradient descent; heuristic policies across 104 Atari/11 MuJoCo tasks; a ~2,000-line Go program at 75% vs Pachi after 300 iterations. Full reproduction artifacts published. Prediction: next-generation model beats ResNet-18 and reaches ~5,000 Elo Go.
+
+**Why it matters:** Strongest public evidence that coding agents can compile intelligence into explicit, inspectable, zero-token programs; NNs as stepping stone, Heuristic AGI as destination.
+
+<sub>Open source & open weights · Status: reported · Evidence: primary · Actor: Jiayi Weng (OpenAI, personal views) · Source: [Blog (primary)](https://trinkle23897.github.io/beating-neural-nets/)</sub>
 
 ### 2026-12-23 · ★★ · Memristor chip learns a cognitive map and plans on-chip (Nature)
 

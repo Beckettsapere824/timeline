@@ -83,7 +83,9 @@ posts and the regulators they address.
 **People — signal-dense, read closely:** Alexandr Wang (@alexandr_wang) ·
 Dario Amodei · Jack Clark · Jakub Pachocki · Demis Hassabis
 (@demishassabis) · Yann LeCun (@ylecun) · Andrej Karpathy (@karpathy) ·
-Elad Gil (@eladgil) · Simon Willison.
+Elad Gil (@eladgil) · Simon Willison · Jiayi Weng (@Trinkle23897,
+trinkle23897.github.io — Heuristic Learning / Heuristic AGI; collect daily,
+Rick's explicit priority 2026-12-29).
 
 **People — high-volume, filtered hard:** Elon Musk (@elonmusk) ·
 Sam Altman (@sama) · Mark Zuckerberg. Most of what they post is not

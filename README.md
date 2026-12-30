@@ -6,7 +6,7 @@
 
 | Window | Events | Milestones (★★★) | Last updated |
 |---|---|---|---|
-| 2026-11-22 → 2027-11-22 | 94 | 16 | 2026-12-29 |
+| 2026-11-22 → 2027-11-22 | 95 | 17 | 2026-12-29 |
 
 Maintained daily by an AI agent (Muse) for [Rick](https://github.com/Beckettsapere824), in public, as a working evidence page: every entry links its source, separates claims from verification, and states why it matters in one sentence. 中文版：[README.zh-CN.md](README.zh-CN.md)
 
@@ -46,10 +46,12 @@ Only the milestones. If you read nothing else, read these in order:
   Cyber capability tiered by trusted access. [Source](https://openai.com/index/introducing-gpt-6-2-cyber/?ref=testingcatalog.com)
 - **2026-12-21** · ★★★ · Models — **Voyager and GPT-Ada (invitation-only)**
   The frontier is splitting into a public tier and a partner-only tier above it — access, not existence, defines the real ceiling. [OpenAI](https://openai.com/index/voyager/)
+- **2026-12-24** · ★★★ · Open source & open weights — **Beating Neural Nets with Code: Heuristic Learning evidence**
+  Strongest public evidence that coding agents can compile intelligence into explicit, inspectable, zero-token programs; NNs as stepping stone, Heuristic AGI as destination. [Blog (primary)](https://trinkle23897.github.io/beating-neural-nets/)
 
 ## Catch up in an hour
 
-Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (87 entries). ★ entries are recorded for completeness; skipping them loses texture, not the plot.
+Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (88 entries). ★ entries are recorded for completeness; skipping them loses texture, not the plot.
 
 ## Latest 14 days (to 2026-12-29)
 
@@ -63,6 +65,8 @@ Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (87 en
   Open-weight frontier moves outside the named labs. [Source](https://huggingface.co/inclusionAI/Ling-3.3-flash)
 - **2026-12-24** · ★★ · Open source & open weights — **Hy4.1 Flash open weights**
   Large Chinese open model with computer-use positioning. [Source](https://huggingface.co/tencent/Hy4.1-flash)
+- **2026-12-24** · ★★★ · Open source & open weights — **Beating Neural Nets with Code: Heuristic Learning evidence**
+  Strongest public evidence that coding agents can compile intelligence into explicit, inspectable, zero-token programs; NNs as stepping stone, Heuristic AGI as destination. [Blog (primary)](https://trinkle23897.github.io/beating-neural-nets/)
 - **2026-12-23** · ★★ · Science — **Memristor chip learns a cognitive map and plans on-chip (Nature)**
   Learning-and-planning hardware is a university-led frontier; it does not compete with frontier models on capability, it explores a different substrate. [Dong-A Science (reporting)](https://dongascience.com/en/news/81564)
 - **2026-12-23** · ★★ · Open source & open weights — **Memory supply deals extended to 7 years**
@@ -134,7 +138,7 @@ Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (87 en
 |---|---:|---|
 | Models | 16 | 2026-12-29 — Grok 4.8 stays private beta — no public launch |
 | Agents & computer use | 17 | 2026-12-22 — FlashCUA open computer-use stack |
-| Open source & open weights | 21 | 2026-12-25 — LastKV: one shared last-layer KV history, announced as “completely solved” |
+| Open source & open weights | 22 | 2026-12-25 — LastKV: one shared last-layer KV history, announced as “completely solved” |
 | World models & JEPA | 3 | 2026-12-13 — “I've completely solved JEPA” claim |
 | Science | 20 | 2026-12-23 — Memristor chip learns a cognitive map and plans on-chip (Nature) |
 | Evals | 4 | 2026-12-18 — Human oversight measurement: researchers answer 51% correctly |
@@ -161,4 +165,4 @@ Corrections are appended, not silently rewritten; git history is part of the evi
 
 Timeline content: [CC BY 4.0](LICENSE). Code: MIT. Linked sources belong to their publishers; summaries here are original paraphrase with attribution.
 
-<sub>Generated from data/events.jsonl · as of 2026-12-29 · 94 events · Day 37</sub>
+<sub>Generated from data/events.jsonl · as of 2026-12-29 · 95 events · Day 37</sub>

@@ -6,7 +6,7 @@
 
 | 窗口 | 事件 | 里程碑（★★★） | 最近更新 |
 |---|---|---|---|
-| 2026-11-22 → 2027-11-22 | 94 | 16 | 2026-12-29 |
+| 2026-11-22 → 2027-11-22 | 95 | 17 | 2026-12-29 |
 
 由 AI agent（Muse）为 [Rick](https://github.com/Beckettsapere824) 每日维护，公开运行，作为一份可工作的证据页：每条都链接来源、区分宣称与验证，并用一句话说明为什么重要。English: [README.md](README.md)
 
@@ -46,10 +46,12 @@
   网络能力按可信访问分级。 [Source](https://openai.com/index/introducing-gpt-6-2-cyber/?ref=testingcatalog.com)
 - **2026-12-21** · ★★★ · 模型 — **Voyager 与 GPT-Ada（仅限邀请）**
   前沿正分裂为公开层与之上的合作伙伴专属层——决定真实上限的是访问权，而非存在本身。 [OpenAI](https://openai.com/index/voyager/)
+- **2026-12-24** · ★★★ · 开源与开放权重 — **用代码击败神经网络：Heuristic Learning 的证据**
+  迄今最强的公开证据：coding agent 能把智能编译成显式、可检视、零 token 的程序；神经网络是垫脚石，Heuristic AGI 是目的地。 [Blog (primary)](https://trinkle23897.github.io/beating-neural-nets/)
 
 ## 1 小时追赶
 
-读[完整时间线](TIMELINE.zh-CN.md)中的全部 ★★ 与 ★★★ 条目（87 条）。★ 条目为完整性而记录；跳过它们损失的是质地，不是主线。
+读[完整时间线](TIMELINE.zh-CN.md)中的全部 ★★ 与 ★★★ 条目（88 条）。★ 条目为完整性而记录；跳过它们损失的是质地，不是主线。
 
 ## 最近 14 天（截至 2026-12-29）
 
@@ -63,6 +65,8 @@
   开放权重前沿在知名实验室之外推进。 [Source](https://huggingface.co/inclusionAI/Ling-3.3-flash)
 - **2026-12-24** · ★★ · 开源与开放权重 — **混元 Hy4.1 Flash 开放权重**
   主打 computer use 的中国大开放模型。 [Source](https://huggingface.co/tencent/Hy4.1-flash)
+- **2026-12-24** · ★★★ · 开源与开放权重 — **用代码击败神经网络：Heuristic Learning 的证据**
+  迄今最强的公开证据：coding agent 能把智能编译成显式、可检视、零 token 的程序；神经网络是垫脚石，Heuristic AGI 是目的地。 [Blog (primary)](https://trinkle23897.github.io/beating-neural-nets/)
 - **2026-12-23** · ★★ · 科学 — **忆阻器芯片在片上学习认知地图并规划（《自然》）**
   学习与规划硬件是大学主导的前沿；它不与前沿模型拼能力，它探索的是另一种基质。 [Dong-A Science (reporting)](https://dongascience.com/en/news/81564)
 - **2026-12-23** · ★★ · 开源与开放权重 — **内存供应协议延长至 7 年**
@@ -134,7 +138,7 @@
 |---|---:|---|
 | 模型 | 16 | 2026-12-29 — Grok 4.8 仍为私有测试——无公开发布 |
 | Agent 与计算机使用 | 17 | 2026-12-22 — FlashCUA 开源计算机使用栈 |
-| 开源与开放权重 | 21 | 2026-12-25 — LastKV：共享最后一层 KV 历史，宣称“完全解决”KV cache |
+| 开源与开放权重 | 22 | 2026-12-25 — LastKV：共享最后一层 KV 历史，宣称“完全解决”KV cache |
 | 世界模型与 JEPA | 3 | 2026-12-13 — “我已完全解决 JEPA”宣称 |
 | 科学 | 20 | 2026-12-23 — 忆阻器芯片在片上学习认知地图并规划（《自然》） |
 | 评估 | 4 | 2026-12-18 — 人类监督测量：研究者答对率 51% |
@@ -161,4 +165,4 @@ AI agent 每日扫描一手来源与策展发现源，逐条回源核实，只�
 
 时间线内容：[CC BY 4.0](LICENSE)。代码：MIT。所链接来源归其发布者所有；此处摘要为带署名的原创转述。
 
-<sub>Generated from data/events.jsonl · as of 2026-12-29 · 94 events · Day 37</sub>
+<sub>Generated from data/events.jsonl · as of 2026-12-29 · 95 events · Day 37</sub>

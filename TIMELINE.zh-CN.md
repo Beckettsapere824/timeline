@@ -1,6 +1,6 @@
 # 完整时间线
 
-最新在前。窗口：2026-11-22（第 0 天）→ 2027-11-22（第 365 天）。截至 2026-12-29（第 37 天），共 94 条事件。另含 2026-11-20 的两条序章，因为它们触发了锚点长文。
+最新在前。窗口：2026-11-22（第 0 天）→ 2027-11-22（第 365 天）。截至 2026-12-29（第 37 天），共 95 条事件。另含 2026-11-20 的两条序章，因为它们触发了锚点长文。
 
 ## 2026-12
 
@@ -43,6 +43,14 @@ Cai 在 X 宣布 LastKV：较早的 chunk 只保留最后一层 KV、供所有�
 **为什么重要：** 主打 computer use 的中国大开放模型。
 
 <sub>开源与开放权重 · 状态：已确认 · 证据：primary · 主体：Tencent Hunyuan · 来源：[Source](https://huggingface.co/tencent/Hy4.1-flash)</sub>
+
+### 2026-12-24 · ★★★ · 用代码击败神经网络：Heuristic Learning 的证据
+
+翁家翌《Learning Beyond Gradients》续篇：GPT-6.3 Astra 写出 237 行纯代码 ImageNet 分类器，top-1 66.0%（AlexNet 56.5%、ResNet-18 69.8%），全程无神经网络、无梯度下降；104 个 Atari 与 11 个 MuJoCo 任务的启发式策略；约 2000 行围棋程序 300 轮迭代后对 Pachi 胜率 75%。完整复现材料公开。预测：下一代模型将击败 ResNet-18，围棋达约 5000 Elo。
+
+**为什么重要：** 迄今最强的公开证据：coding agent 能把智能编译成显式、可检视、零 token 的程序；神经网络是垫脚石，Heuristic AGI 是目的地。
+
+<sub>开源与开放权重 · 状态：已报道 · 证据：primary · 主体：Jiayi Weng (OpenAI, personal views) · 来源：[Blog (primary)](https://trinkle23897.github.io/beating-neural-nets/)</sub>
 
 ### 2026-12-23 · ★★ · 忆阻器芯片在片上学习认知地图并规划（《自然》）
 
