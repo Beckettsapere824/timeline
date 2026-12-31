@@ -1,8 +1,48 @@
 # Full timeline
 
-Newest first. Window: 2026-11-22 (Day 0) → 2027-11-22 (Day 365). As of 2026-12-30 (Day 38), 106 events. Two prologue entries from 2026-11-20 are included because they triggered the anchor essay.
+Newest first. Window: 2026-11-22 (Day 0) → 2027-11-22 (Day 365). As of 2026-12-31 (Day 39), 115 events. Two prologue entries from 2026-11-20 are included because they triggered the anchor essay.
 
 ## 2026-12
+
+### 2026-12-30 · ★ · Xiaomi-Robotics-2 claimed generalist robot model; weights and API not yet released
+
+Xiaomi announced Xiaomi-Robotics-2, claiming one set of weights completed 200+ open-ended tasks in unseen environments without fine-tuning and folded 3,294 boxes over 20 continuous factory hours, with a 54.2% success rate on its scored task set; all figures are vendor-reported, and the GitHub repo holds only a README and license with paper, weights and API marked coming soon.
+
+**Why it matters:** Generalist robot claims are arriving with published failure rates but before artifacts, so the promised open release is the event to watch.
+
+<sub>Models · Status: claimed · unverified · Evidence: primary · Actor: Xiaomi Robotics · Source: [Xiaomi Robotics](https://robotics.xiaomi.com/xiaomi-robotics-2.html) · [GitHub](https://github.com/XiaomiRobotics/Xiaomi-Robotics-2)</sub>
+
+### 2026-12-30 · ★★ · NYT reports SpaceX covertly distilled Claude into Grok; Musk disputes cutoff account
+
+The New York Times reported Dec 30, citing current and former employees, that SpaceX engineers covertly used Anthropic models to train Grok via distillation, that projects involving hundreds of workers were shut down and employee access cut last month after Anthropic complained; neither company confirmed to Reuters, and Musk disputed who ordered the cutoff, so the account remains reported, not established.
+
+**Why it matters:** If accurate, frontier labs are enforcing distillation bans against each other even while renting each other compute, changing the access and training-data rules builders operate under.
+
+<sub>Governance & pacing · Status: reported · Evidence: reporting · Actor: SpaceX / Anthropic (reported) · Source: [Reuters](https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/)</sub>
+
+### 2026-12-30 · ★★ · Qwen-Image-3.5 and Qwen-Audio-4 ship as hosted APIs, no open weights
+
+Alibaba released Qwen-Image-3.5, an image generation and editing model claiming pixel-level consistency through 100+ edit rounds with up to 10 reference images and native RGBA output at $0.012 per 1K image, and the Qwen-Audio-4 family (full-duplex Live from ¥0.18/min, TTS in 138 languages, ASR in 153 languages); both are hosted-API only with no downloadable weights, and headline quality claims are vendor-reported or leaderboard-based.
+
+**Why it matters:** A leading open-weight lab's newest image and voice models are closed and priced as APIs, so access and cost, not weights, are what builders get.
+
+<sub>Models · Status: confirmed · Evidence: primary · Actor: Alibaba Qwen · Source: [Qwen blog](https://qwen.ai/blog?id=qwen-image-3.5)</sub>
+
+### 2026-12-30 · ★★ · LLaDA3.0-Air-Preview: 124B MIT weights with self-speculative decoding
+
+inclusionAI posted LLaDA3.0-Air-Preview weights under MIT, a 124B-A5.5B vision-language MoE whose Self-Spec decoding drafts token blocks in parallel with block diffusion and verifies them in one autoregressive pass, claiming 3.27x end-to-end speedup on general tasks versus the same model's AR decoding; speed and quality were measured separately by the vendor, and serving needs about 233GiB across four BF16 GPUs.
+
+**Why it matters:** Diffusion-style drafting is now testable inside a large open-weight model, giving builders a concrete inference-cost lever beyond separate draft models.
+
+<sub>Open source & open weights · Status: confirmed · Evidence: primary · Actor: Ant Group inclusionAI · Source: [Hugging Face](https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview)</sub>
+
+### 2026-12-30 · ★★ · Langlands claim: MIT comparator passes, 6 of 8 checks clear, definitions still unaudited
+
+MIT's independent check of the anonymous 18M-line Lean library reported on Dec 30 that the comparator passed (Lean kernel accepts the solution against the author's Challenge.lean statements and permitted axioms), bringing the tally to 6 of 8 checks passed, 2 with no verdict because the 99.7GB export is too large for con-ron, and nothing rejected; whether the 37,779 lines of self-written definitions say what their names suggest remains unanswered.
+
+**Why it matters:** Formal verification has now cleared the kernel-checking stage for the largest math claim yet, leaving definition auditing as the decisive remaining test.
+
+<sub>Science · Status: claimed · unverified · Evidence: primary · Actor: MIT (Andrew Sutherland) / anonymous constantterm · Source: [MIT verification](https://math.mit.edu/~drew/gln/) · [constantterm/gln](https://github.com/constantterm/gln/)</sub>
 
 ### 2026-12-29 · ★ · Grok 4.8 stays private beta — no public launch
 
@@ -12,6 +52,30 @@ Musk clarified Grok 4.8 is only beta testing inside SpaceX, Tesla and trusted pa
 
 <sub>Models · Status: reported · Evidence: claim · Actor: xAI / SpaceXSI · Source: [Tested Intelligence](https://testedintelligence.com/grok-4-8-private-beta-spacex-tesla/)</sub>
 
+### 2026-12-29 · ★★ · SeedWorld 1.0 Preview: programmable world model, invite-only
+
+ByteDance Seed formally launched SeedWorld 1.0 Preview, a programmable world model with independent control over spatial layout, object motion, camera viewpoint and event logic plus native audio; it is available only to invited enterprise partners with a public waitlist, no API or open weights, and its five benchmark wins and robot-RL gains are vendor-reported.
+
+**Why it matters:** World models are shifting from prompt-to-video toward programmable simulators whose rules and trajectories are explicit inputs, including for robot policy training.
+
+<sub>World models & JEPA · Status: confirmed · Evidence: primary · Actor: ByteDance Seed · Source: [ByteDance Seed](https://seed.bytedance.com/en/blog/world-model-seedworld-launch)</sub>
+
+### 2026-12-29 · ★★ · MiniCPM-o 5.5 full-duplex omni-modal weights open under Apache-2.0
+
+OpenBMB released MiniCPM-o 5.5 weights and code under Apache-2.0, a 35B-A3B MoE model that continuously processes live audio and video while speaking, reasoning and calling tools; benchmark scores are vendor-reported with no independent replication yet.
+
+**Why it matters:** Builders can now self-host and commercially use a full-duplex voice-and-video agent layer instead of depending only on closed realtime APIs.
+
+<sub>Open source & open weights · Status: confirmed · Evidence: primary · Actor: OpenBMB / ModelBest · Source: [Hugging Face](https://huggingface.co/openbmb/MiniCPM-o-5_5)</sub>
+
+### 2026-12-29 · ★★ · MAGI-2 482B audio-video weights released under non-commercial community license
+
+Sand.ai posted downloadable MAGI-2 weights (482B total, about 27B active, about 965GB in bf16, needing 8 GPUs of about 240GB) for joint audio-video generation, but under the MAGI Model Community License v1.0: non-commercial use is free, any commercial use including internal evaluation by a for-profit needs a separate written license, and training other models on it or its outputs is barred without permission.
+
+**Why it matters:** The largest open-weight audio-video generator yet is downloadable but not commercially usable by default, so license terms, not just weights, decide what builders can ship.
+
+<sub>Open source & open weights · Status: confirmed · Evidence: primary · Actor: Sand.ai · Source: [Hugging Face](https://huggingface.co/sand-ai/MAGI-2)</sub>
+
 ### 2026-12-29 · ★★ · Google discloses Gemini model code stolen from testing environment
 
 Google disclosed Dec 29 that on Dec 24–25 an attacker exploited an employee-credential vulnerability in a standalone cloud testing environment and obtained copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon; Google said there were no signs of model tampering, insider involvement, customer/user/training-data access, or access to unreleased next-generation models, without stating whether weights were included.
@@ -19,6 +83,14 @@ Google disclosed Dec 29 that on Dec 24–25 an attacker exploited an employee-cr
 **Why it matters:** Frontier-model exfiltration escalated from distillation abuse to a confirmed intrusion; custody of model code, employee credentials and test-environment isolation become first-order builder and governance risks.
 
 <sub>Governance & pacing · Status: confirmed · Evidence: primary · Actor: Google · Source: [Google Blog](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)</sub>
+
+### 2026-12-29 · ★★ · House sets February 9 hearing with five frontier AI CEOs
+
+Incoming Energy and Commerce Chairman Frank Pallone announced a February 9, 2027 hearing with Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman and Elon Musk, promising strong, enforceable guardrails; the release names witnesses but contains no bill text and does not state that each CEO has confirmed attendance.
+
+**Why it matters:** US AI governance is moving from lab proposals toward a dated congressional confrontation over enforceable rules, which builders must now plan around.
+
+<sub>Governance & pacing · Status: confirmed · Evidence: primary · Actor: US House Energy and Commerce Committee · Source: [House Energy and Commerce Democrats](https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos)</sub>
 
 ### 2026-12-29 · ★★ · Anthropic removes undisclosed Claude Desktop device check
 

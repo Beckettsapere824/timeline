@@ -85,7 +85,9 @@ Dario Amodei · Jack Clark · Jakub Pachocki · Demis Hassabis
 (@demishassabis) · Yann LeCun (@ylecun) · Andrej Karpathy (@karpathy) ·
 Elad Gil (@eladgil) · Simon Willison · Jiayi Weng (@Trinkle23897,
 trinkle23897.github.io — Heuristic Learning / Heuristic AGI; collect daily,
-Rick's explicit priority 2026-12-29).
+Rick's explicit priority 2026-12-29; check his X profile posts/replies/reposts daily — he replies to HL-related discussion, that is the tracking surface, no keyword search needed) · @noahatwhere · @Phoenixyin13 ·
+@GenAI_is_real (young, insightful; Rick's picks 2026-12-29, first two
+especially; one reposted by Yann LeCun on intelligence).
 
 **People — high-volume, filtered hard:** Elon Musk (@elonmusk) ·
 Sam Altman (@sama) · Mark Zuckerberg. Most of what they post is not

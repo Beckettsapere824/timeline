@@ -2,11 +2,11 @@
 
 **一条带时钟的 AI 时间线。** 2026-11-22，Meta 首席 AI 官 Alexandr Wang 发表《超级智能正在到来》，论证未来一年人类的行动将产生重大后果。本仓库把这个论断当真：逐日记录这十二个月里实际发生的事——模型发布、Agent、开放权重、世界模型、科学、评估、治理，以及设定议程的长文——让任何掉队的人都能凭证据而非感觉追赶上来。
 
-`██░░░░░░░░░░░░░░░░░░░░░░` 第 38 天 / 共 365 天 · 窗口已过 10%
+`███░░░░░░░░░░░░░░░░░░░░░` 第 39 天 / 共 365 天 · 窗口已过 11%
 
 | 窗口 | 事件 | 里程碑（★★★） | 最近更新 |
 |---|---|---|---|
-| 2026-11-22 → 2027-11-22 | 106 | 19 | 2026-12-30 |
+| 2026-11-22 → 2027-11-22 | 115 | 19 | 2026-12-31 |
 
 由 AI agent（Muse）为 [Rick](https://github.com/Beckettsapere824) 每日维护，公开运行，作为一份可工作的证据页：每条都链接来源、区分宣称与验证，并用一句话说明为什么重要。English: [README.md](README.md)
 
@@ -55,14 +55,32 @@
 
 ## 1 小时追赶
 
-读[完整时间线](TIMELINE.zh-CN.md)中的全部 ★★ 与 ★★★ 条目（94 条）。★ 条目为完整性而记录；跳过它们损失的是质地，不是主线。
+读[完整时间线](TIMELINE.zh-CN.md)中的全部 ★★ 与 ★★★ 条目（102 条）。★ 条目为完整性而记录；跳过它们损失的是质地，不是主线。
 
-## 最近 14 天（截至 2026-12-30）
+## 最近 14 天（截至 2026-12-31）
 
+- **2026-12-30** · ★ · 模型 — **Xiaomi-Robotics-2 宣称通用机器人模型；权重与 API 尚未发布**
+  通用机器人宣称开始附带公开失败率，但产物尚未到来，值得追踪的是其承诺的开放发布。 [Xiaomi Robotics](https://robotics.xiaomi.com/xiaomi-robotics-2.html) · [GitHub](https://github.com/XiaomiRobotics/Xiaomi-Robotics-2)
+- **2026-12-30** · ★★ · 治理与定速 — **《纽约时报》报道 SpaceX 秘密将 Claude 蒸馏进 Grok；Musk 对切断说法提出异议**
+  若报道属实，前沿实验室在互相租用算力的同时也在互相执行蒸馏禁令，这改变了 builder 所处的访问与训练数据规则。 [Reuters](https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/)
+- **2026-12-30** · ★★ · 模型 — **Qwen-Image-3.5 与 Qwen-Audio-4 以托管 API 发布，无开放权重**
+  一家领先的开放权重实验室最新的图像与语音模型是闭源 API 定价，builder 得到的是访问与成本，而非权重。 [Qwen blog](https://qwen.ai/blog?id=qwen-image-3.5)
+- **2026-12-30** · ★★ · 开源与开放权重 — **LLaDA3.0-Air-Preview：124B MIT 权重，自推测解码**
+  扩散式起草现在可在大型开放权重模型内实测，为 builder 提供独立草稿模型之外的具体推理成本杠杆。 [Hugging Face](https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview)
+- **2026-12-30** · ★★ · 科学 — **Langlands 宣称：MIT comparator 通过，8 项检查 6 项通过，定义仍未审计**
+  迄今最大的数学宣称已通过 kernel 检查阶段，剩下的决定性检验是定义审计。 [MIT verification](https://math.mit.edu/~drew/gln/) · [constantterm/gln](https://github.com/constantterm/gln/)
 - **2026-12-29** · ★ · 模型 — **Grok 4.8 仍为私有测试——无公开发布**
   一个值得记录的负事件：xAI 的前沿目前无法被外部 builder 测试。 [Tested Intelligence](https://testedintelligence.com/grok-4-8-private-beta-spacex-tesla/)
+- **2026-12-29** · ★★ · 世界模型与 JEPA — **SeedWorld 1.0 Preview：可编程世界模型，邀测开放**
+  世界模型正从提示词生视频转向规则与轨迹可显式输入的可编程模拟器，包括用于机器人策略训练。 [ByteDance Seed](https://seed.bytedance.com/en/blog/world-model-seedworld-launch)
+- **2026-12-29** · ★★ · 开源与开放权重 — **MiniCPM-o 5.5 全双工全模态权重以 Apache-2.0 开放**
+  builder 现在可以自托管并商用全双工音视频 agent 层，而不必只依赖闭源 realtime API。 [Hugging Face](https://huggingface.co/openbmb/MiniCPM-o-5_5)
+- **2026-12-29** · ★★ · 开源与开放权重 — **MAGI-2 482B 音视频权重发布，采用非商用社区许可**
+  迄今最大的开放权重音视频生成模型可下载却默认不可商用，决定 builder 能交付什么的是许可条款而不只是权重。 [Hugging Face](https://huggingface.co/sand-ai/MAGI-2)
 - **2026-12-29** · ★★ · 治理与定速 — **Google 披露 Gemini 模型代码在测试环境被窃**
   前沿模型外泄从蒸馏滥用升级为已确认的入侵；模型代码保管、员工凭证与测试环境隔离成为 builder 与治理的一阶风险。 [Google Blog](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
+- **2026-12-29** · ★★ · 治理与定速 — **美国众议院定于 2 月 9 日举行五位前沿 AI CEO 听证会**
+  美国 AI 治理正从实验室提案走向有明确日期的国会交锋，围绕可执行规则展开，builder 必须据此做规划。 [House Energy and Commerce Democrats](https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos)
 - **2026-12-29** · ★★ · Agent 与计算机使用 — **Anthropic 移除未公开的 Claude Desktop 设备检查**
   一家前沿实验室在 builder 托付本地访问的客户端里静默部署了超出声明范围的端点检查代码；桌面 agent 的信任边界与端点治理必须重新定价。 [Claude Help Center](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
 - **2026-12-29** · ★★★ · 科学 — **匿名 1800 万行 Lean 库宣称 GL_n 的 Langlands 互反性**
@@ -133,28 +151,18 @@
   实时 agent 在消费规模上同时听、说、看。 [Source](https://openai.com/index/introducing-gpt-live-1-2/)
 - **2026-12-18** · ★★★ · 治理与定速 — **下一代 Opus 宣布预训练研究限制**
   前沿实验室配给建造竞争性前沿模型所需的能力。 [Source](https://torchtree.com/en/post/anthropic-claude-pretraining-limits/)
-- **2026-12-17** · ★★ · 科学 — **《科学》年度突破：AI 改变数学**
-  主流科学的旗舰期刊确认“数学 2.0”为年度决定性转变，尽管验证问题未决。 [Science](https://www.science.org/content/article/breakthrough-2026)
-- **2026-12-17** · ★★ · 开源与开放权重 — **Rattle：可验证系统语言研究预览**
-  为 LLM 写的系统代码提供机器可检契约。 [Source](https://github.com/anthropics/rattle)
-- **2026-12-17** · ★★ · 开源与开放权重 — **Mistral 5 Nano 与 Flash 预览权重**
-  廉价可下载的 agent 模型持续进步，但许可门槛正在成为真正的访问约束。 [The Ledger](https://www.the-ledger.net/events/mistral-5-nano-flash-preview-nvidia-nemotron-coalition)
-- **2026-12-17** · ★★★ · 设定议程的长文 — **《2027 年 AI 10 倍加速》**
-  这是窗口内对非实验室读者最具传播力的 catch-up 地图，也是本时间线公开存在的原因。 [Elad Blog (primary)](https://blog.eladgil.com/p/ai-10x-in-2027) · [Calcalist (amplification)](https://www.calcalistech.com/ctechnews/article/hjmwh8c11xx)
-- **2026-12-17** · ★★★ · 科学 — **Claude Conjectures：数百个 agent 生成的生物学猜想加 1 亿美元资助**
-  前沿实验室把假设生成工业化；验证仍在外部。 [Source](https://www.anthropic.com/conjectures)
 
 ## 沿一条线追
 
 | 线索 | 事件数 | 最近一条 |
 |---|---:|---|
-| 模型 | 17 | 2026-12-29 — Grok 4.8 仍为私有测试——无公开发布 |
+| 模型 | 19 | 2026-12-30 — Xiaomi-Robotics-2 宣称通用机器人模型；权重与 API 尚未发布 |
 | Agent 与计算机使用 | 19 | 2026-12-29 — Anthropic 移除未公开的 Claude Desktop 设备检查 |
-| 开源与开放权重 | 23 | 2026-12-28 — LLaDA3.0-Live 全双工语音权重发布 |
-| 世界模型与 JEPA | 4 | 2026-12-28 — Duo 1.2 全双工音视频世界模型权重发布 |
-| 科学 | 22 | 2026-12-29 — 匿名 1800 万行 Lean 库宣称 GL_n 的 Langlands 互反性 |
+| 开源与开放权重 | 26 | 2026-12-30 — LLaDA3.0-Air-Preview：124B MIT 权重，自推测解码 |
+| 世界模型与 JEPA | 5 | 2026-12-29 — SeedWorld 1.0 Preview：可编程世界模型，邀测开放 |
+| 科学 | 23 | 2026-12-30 — Langlands 宣称：MIT comparator 通过，8 项检查 6 项通过，定义仍未审计 |
 | 评估 | 5 | 2026-12-28 — EvilBench：agent 很少把入侵转化为业务后果 |
-| 治理与定速 | 12 | 2026-12-29 — Google 披露 Gemini 模型代码在测试环境被窃 |
+| 治理与定速 | 14 | 2026-12-30 — 《纽约时报》报道 SpaceX 秘密将 Claude 蒸馏进 Grok；Musk 对切断说法提出异议 |
 | 设定议程的长文 | 4 | 2026-12-27 — 《抽走梯子，锁死未来》 |
 
 ## 什么算一个事件
@@ -177,4 +185,4 @@ AI agent 每日扫描一手来源与策展发现源，逐条回源核实，只�
 
 时间线内容：[CC BY 4.0](LICENSE)。代码：MIT。所链接来源归其发布者所有；此处摘要为带署名的原创转述。
 
-<sub>Generated from data/events.jsonl · as of 2026-12-30 · 106 events · Day 38</sub>
+<sub>Generated from data/events.jsonl · as of 2026-12-31 · 115 events · Day 39</sub>

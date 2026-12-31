@@ -1,8 +1,48 @@
 # 完整时间线
 
-最新在前。窗口：2026-11-22（第 0 天）→ 2027-11-22（第 365 天）。截至 2026-12-30（第 38 天），共 106 条事件。另含 2026-11-20 的两条序章，因为它们触发了锚点长文。
+最新在前。窗口：2026-11-22（第 0 天）→ 2027-11-22（第 365 天）。截至 2026-12-31（第 39 天），共 115 条事件。另含 2026-11-20 的两条序章，因为它们触发了锚点长文。
 
 ## 2026-12
+
+### 2026-12-30 · ★ · Xiaomi-Robotics-2 宣称通用机器人模型；权重与 API 尚未发布
+
+小米发布 Xiaomi-Robotics-2，宣称一套权重无需微调即在未见环境完成 200+ 开放任务，并在工厂连续 20 小时折叠 3,294 个料箱，评分任务集成功率 54.2%；所有数字均为厂商自报，GitHub 仓目前只有 README 与许可，论文、权重与 API 均标注即将推出。
+
+**为什么重要：** 通用机器人宣称开始附带公开失败率，但产物尚未到来，值得追踪的是其承诺的开放发布。
+
+<sub>模型 · 状态：宣称·未验证 · 证据：primary · 主体：Xiaomi Robotics · 来源：[Xiaomi Robotics](https://robotics.xiaomi.com/xiaomi-robotics-2.html) · [GitHub](https://github.com/XiaomiRobotics/Xiaomi-Robotics-2)</sub>
+
+### 2026-12-30 · ★★ · 《纽约时报》报道 SpaceX 秘密将 Claude 蒸馏进 Grok；Musk 对切断说法提出异议
+
+《纽约时报》12 月 30 日援引现任与前任员工报道，SpaceX 工程师曾秘密使用 Anthropic 模型以蒸馏方式训练 Grok，涉及数百名员工的项目被叫停，员工访问在 Anthropic 投诉后于上月被切断；两家公司均未向 Reuters 证实，Musk 对谁下令切断提出异议，因此该说法仍属报道而非定论。
+
+**为什么重要：** 若报道属实，前沿实验室在互相租用算力的同时也在互相执行蒸馏禁令，这改变了 builder 所处的访问与训练数据规则。
+
+<sub>治理与定速 · 状态：已报道 · 证据：reporting · 主体：SpaceX / Anthropic (reported) · 来源：[Reuters](https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/)</sub>
+
+### 2026-12-30 · ★★ · Qwen-Image-3.5 与 Qwen-Audio-4 以托管 API 发布，无开放权重
+
+阿里发布 Qwen-Image-3.5 图像生成与编辑模型，宣称 100+ 轮编辑仍保持像素级一致，支持最多 10 张参考图与原生 RGBA 输出，1K 图片 $0.012/张；同时发布 Qwen-Audio-4 系列（全双工 Live ¥0.18/分钟起、138 种语言 TTS、153 种语言 ASR）；两者均为托管 API，无可下载权重，核心质量宣称为厂商自报或基于排行榜。
+
+**为什么重要：** 一家领先的开放权重实验室最新的图像与语音模型是闭源 API 定价，builder 得到的是访问与成本，而非权重。
+
+<sub>模型 · 状态：已确认 · 证据：primary · 主体：Alibaba Qwen · 来源：[Qwen blog](https://qwen.ai/blog?id=qwen-image-3.5)</sub>
+
+### 2026-12-30 · ★★ · LLaDA3.0-Air-Preview：124B MIT 权重，自推测解码
+
+inclusionAI 以 MIT 发布 LLaDA3.0-Air-Preview 权重，这是一款 124B-A5.5B 视觉语言 MoE，其 Self-Spec 解码用块扩散并行起草 token 块、再以一次自回归整段验证，宣称通用任务端到端比同一模型自回归解码快 3.27 倍；速度与质量由厂商分别测量，部署需约 233GiB、四张 BF16 GPU。
+
+**为什么重要：** 扩散式起草现在可在大型开放权重模型内实测，为 builder 提供独立草稿模型之外的具体推理成本杠杆。
+
+<sub>开源与开放权重 · 状态：已确认 · 证据：primary · 主体：Ant Group inclusionAI · 来源：[Hugging Face](https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview)</sub>
+
+### 2026-12-30 · ★★ · Langlands 宣称：MIT comparator 通过，8 项检查 6 项通过，定义仍未审计
+
+MIT 对匿名 1800 万行 Lean 库的独立检查于 12 月 30 日报告 comparator 已通过（Lean kernel 接受该解相对于作者 Challenge.lean 陈述与允许公理的证明），累计 8 项检查 6 项通过、2 项因 99.7GB 导出对 con-ron 过大而无结论、0 项被拒；37,779 行自写定义是否名实相符仍未有答案。
+
+**为什么重要：** 迄今最大的数学宣称已通过 kernel 检查阶段，剩下的决定性检验是定义审计。
+
+<sub>科学 · 状态：宣称·未验证 · 证据：primary · 主体：MIT (Andrew Sutherland) / anonymous constantterm · 来源：[MIT verification](https://math.mit.edu/~drew/gln/) · [constantterm/gln](https://github.com/constantterm/gln/)</sub>
 
 ### 2026-12-29 · ★ · Grok 4.8 仍为私有测试——无公开发布
 
@@ -12,6 +52,30 @@ Musk 澄清 Grok 4.8 仅在 SpaceX、Tesla 与可信合作伙伴内部测试，�
 
 <sub>模型 · 状态：已报道 · 证据：claim · 主体：xAI / SpaceXSI · 来源：[Tested Intelligence](https://testedintelligence.com/grok-4-8-private-beta-spacex-tesla/)</sub>
 
+### 2026-12-29 · ★★ · SeedWorld 1.0 Preview：可编程世界模型，邀测开放
+
+字节跳动 Seed 正式发布 SeedWorld 1.0 Preview，一款可独立控制空间布局、物体运动、相机视角与事件逻辑并原生生成音频的可编程世界模型；目前仅向受邀企业伙伴开放并设公开候补名单，无 API 与开放权重，其五项基准领先与机器人 RL 增益均为厂商自报。
+
+**为什么重要：** 世界模型正从提示词生视频转向规则与轨迹可显式输入的可编程模拟器，包括用于机器人策略训练。
+
+<sub>世界模型与 JEPA · 状态：已确认 · 证据：primary · 主体：ByteDance Seed · 来源：[ByteDance Seed](https://seed.bytedance.com/en/blog/world-model-seedworld-launch)</sub>
+
+### 2026-12-29 · ★★ · MiniCPM-o 5.5 全双工全模态权重以 Apache-2.0 开放
+
+OpenBMB 以 Apache-2.0 发布 MiniCPM-o 5.5 权重与代码，这是一款 35B-A3B MoE 模型，可持续处理实时音视频流的同时说话、推理并调用工具；基准分数为厂商自报，尚无独立复现。
+
+**为什么重要：** builder 现在可以自托管并商用全双工音视频 agent 层，而不必只依赖闭源 realtime API。
+
+<sub>开源与开放权重 · 状态：已确认 · 证据：primary · 主体：OpenBMB / ModelBest · 来源：[Hugging Face](https://huggingface.co/openbmb/MiniCPM-o-5_5)</sub>
+
+### 2026-12-29 · ★★ · MAGI-2 482B 音视频权重发布，采用非商用社区许可
+
+Sand.ai 发布 MAGI-2 可下载权重（总参数 482B、激活约 27B、bf16 约 965GB，需 8 张约 240GB GPU）用于音视频联合生成，但采用 MAGI Model Community License v1.0：非商用免费，任何商用（包括营利组织内部评估）需另行书面许可，未经许可不得用其权重或输出训练其他模型。
+
+**为什么重要：** 迄今最大的开放权重音视频生成模型可下载却默认不可商用，决定 builder 能交付什么的是许可条款而不只是权重。
+
+<sub>开源与开放权重 · 状态：已确认 · 证据：primary · 主体：Sand.ai · 来源：[Hugging Face](https://huggingface.co/sand-ai/MAGI-2)</sub>
+
 ### 2026-12-29 · ★★ · Google 披露 Gemini 模型代码在测试环境被窃
 
 Google 于 12 月 29 日披露，12 月 24–25 日攻击者利用独立云测试环境中的员工凭证漏洞，取得 Gemini 4 Hydrogen 与 Gemini 4 Carbon 的代码副本；Google 称无模型篡改、内鬼、客户/用户/训练数据访问或触及未发布下一代模型的迹象，未说明是否含权重。
@@ -19,6 +83,14 @@ Google 于 12 月 29 日披露，12 月 24–25 日攻击者利用独立云测�
 **为什么重要：** 前沿模型外泄从蒸馏滥用升级为已确认的入侵；模型代码保管、员工凭证与测试环境隔离成为 builder 与治理的一阶风险。
 
 <sub>治理与定速 · 状态：已确认 · 证据：primary · 主体：Google · 来源：[Google Blog](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)</sub>
+
+### 2026-12-29 · ★★ · 美国众议院定于 2 月 9 日举行五位前沿 AI CEO 听证会
+
+即将上任的能源与商务委员会主席 Frank Pallone 宣布将于 2027 年 2 月 9 日举行听证会，证人包括 Dario Amodei、Sundar Pichai、Mark Zuckerberg、Sam Altman 与 Elon Musk，并承诺强有力、可执行的护栏；公告列出证人名单，但无任何法案文本，也未说明五位 CEO 是否已确认出席。
+
+**为什么重要：** 美国 AI 治理正从实验室提案走向有明确日期的国会交锋，围绕可执行规则展开，builder 必须据此做规划。
+
+<sub>治理与定速 · 状态：已确认 · 证据：primary · 主体：US House Energy and Commerce Committee · 来源：[House Energy and Commerce Democrats](https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos)</sub>
 
 ### 2026-12-29 · ★★ · Anthropic 移除未公开的 Claude Desktop 设备检查
 
