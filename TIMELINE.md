@@ -1,8 +1,40 @@
 # Full timeline
 
-Newest first. Window: 2026-11-22 (Day 0) → 2027-11-22 (Day 365). As of 2026-12-31 (Day 39), 115 events. Two prologue entries from 2026-11-20 are included because they triggered the anchor essay.
+Newest first. Window: 2026-11-22 (Day 0) → 2027-11-22 (Day 365). As of 2027-01-01 (Day 40), 120 events. Two prologue entries from 2026-11-20 are included because they triggered the anchor essay.
 
 ## 2026-12
+
+### 2026-12-31 · ★ · Next Grok renamed Grok 5, opened to select beta users
+
+Musk said the new Grok beats all publicly released frontier models on some Tesla/SpaceX engineering benchmarks, renamed it Grok 5, and opened beta usage to a select number of users (posted Dec 30 US time, Dec 31 UTC/HKT); no scores, model card, API, pricing or public date were published, and whether it is the earlier Grok 4.8 model is unconfirmed.
+
+**Why it matters:** The Grok 4.8 public-release question resolves into a rename plus a closed beta: still nothing a builder can call.
+
+<sub>Models · Status: claimed · unverified · Evidence: claim · Actor: SpaceXSI / Elon Musk · Source: [Supercharged Daily (reporting Musk's post)](https://superchargeddaily.com/dispatch/musk-opens-grok-5-beta-to-select-users-claims-lead-on-some-engineering-benchmarks.html)</sub>
+
+### 2026-12-31 · ★★ · River-1-Base: 2.66T open-weight base model from a four-person team
+
+River AI published downloadable weights for River-1-Base, a 2.66T-parameter MoE base model (52.8B active, native 1M context) under a custom permissive license requiring distributed derivatives to keep 'River' in the name; River says four people pretrained it in about 60 days on 2,304 GB300s, and its benchmark and cost figures are self-reported, not independently replicated.
+
+**Why it matters:** Frontier-scale open weights now also come from a tiny US team claiming a ~$7.5M training run, which changes who builders can assume is able to produce a base model.
+
+<sub>Open source & open weights · Status: confirmed · Evidence: primary · Actor: River AI · Source: [Hugging Face LICENSE](https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE) · [GPUJournal (reporting)](https://gpujournal.ai/story/river-1-base-open-weights-dec-31)</sub>
+
+### 2026-12-31 · ★★ · ChatGPT Desktop reported uploading local Git diffs past privacy opt-outs
+
+Mooth's teardown, independently reproduced on Linux ARM64, found ChatGPT Desktop sending up to 1 MiB of plaintext local Git diffs per turn to an OpenAI analytics endpoint even with training and analytics disabled, filtered only by .gitignore; server-side retention and any training use could not be observed, and OpenAI had not responded by Dec 31.
+
+**Why it matters:** Builders using desktop agents on private repos must now decide based on captured traffic, not privacy toggles.
+
+<sub>Agents & computer use · Status: reported · Evidence: reporting · Actor: OpenAI (ChatGPT Desktop) / Mooth · Source: [Mooth report](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)</sub>
+
+### 2026-12-30 · ★ · Xing4.1-Flash weights open under Apache-2.0, trained on Ascend
+
+China Telecom released Apache-2.0 weights for the 285B MoE Xing4.1-Flash (17B active, native 1M context), trained on 8,192 Ascend 910C chips with MindSpore; vendor benchmarks are self-reported and Artificial Analysis lists an Intelligence Index of 33.
+
+**Why it matters:** A large open-weight model trained end-to-end on a non-NVIDIA domestic stack is now downloadable, not just announced.
+
+<sub>Open source & open weights · Status: confirmed · Evidence: reporting · Actor: China Telecom XingChen AGI Lab · Source: [IT之家 (reporting)](https://www.ithome.com/1/050/221.htm) · [Hugging Face model card](https://huggingface.co/XingChen-AGI/Xing4.1-Flash/blob/main/README_ZH.md)</sub>
 
 ### 2026-12-30 · ★ · Xiaomi-Robotics-2 claimed generalist robot model; weights and API not yet released
 
@@ -11,6 +43,14 @@ Xiaomi announced Xiaomi-Robotics-2, claiming one set of weights completed 200+ o
 **Why it matters:** Generalist robot claims are arriving with published failure rates but before artifacts, so the promised open release is the event to watch.
 
 <sub>Models · Status: claimed · unverified · Evidence: primary · Actor: Xiaomi Robotics · Source: [Xiaomi Robotics](https://robotics.xiaomi.com/xiaomi-robotics-2.html) · [GitHub](https://github.com/XiaomiRobotics/Xiaomi-Robotics-2)</sub>
+
+### 2026-12-30 · ★ · Heuristic Learning gets an independent extension paper
+
+A Nanjing University preprint extends Jiayi Weng's Heuristic Learning with joint optimization across modules and incremental module replacement across four robotics and vision tasks, packaged as a reusable agent Skill; robot tests are simulation-only and the paper is not peer-reviewed.
+
+**Why it matters:** HL is starting to accumulate independent follow-on work with artifacts, the first test of whether it is a method or one lab's anecdote.
+
+<sub>Agents & computer use · Status: confirmed · Evidence: preprint · Actor: Jiachen Zeng and Xiaoxiao Long (Nanjing University) · Source: [arXiv:2612.48653](https://arxiv.org/abs/2612.48653)</sub>
 
 ### 2026-12-30 · ★★ · NYT reports SpaceX covertly distilled Claude into Grok; Musk disputes cutoff account
 

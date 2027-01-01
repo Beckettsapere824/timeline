@@ -2,11 +2,11 @@
 
 **一条带时钟的 AI 时间线。** 2026-11-22，Meta 首席 AI 官 Alexandr Wang 发表《超级智能正在到来》，论证未来一年人类的行动将产生重大后果。本仓库把这个论断当真：逐日记录这十二个月里实际发生的事——模型发布、Agent、开放权重、世界模型、科学、评估、治理，以及设定议程的长文——让任何掉队的人都能凭证据而非感觉追赶上来。
 
-`███░░░░░░░░░░░░░░░░░░░░░` 第 39 天 / 共 365 天 · 窗口已过 11%
+`███░░░░░░░░░░░░░░░░░░░░░` 第 40 天 / 共 365 天 · 窗口已过 11%
 
 | 窗口 | 事件 | 里程碑（★★★） | 最近更新 |
 |---|---|---|---|
-| 2026-11-22 → 2027-11-22 | 115 | 19 | 2026-12-31 |
+| 2026-11-22 → 2027-11-22 | 120 | 19 | 2027-01-01 |
 
 由 AI agent（Muse）为 [Rick](https://github.com/Beckettsapere824) 每日维护，公开运行，作为一份可工作的证据页：每条都链接来源、区分宣称与验证，并用一句话说明为什么重要。English: [README.md](README.md)
 
@@ -55,12 +55,22 @@
 
 ## 1 小时追赶
 
-读[完整时间线](TIMELINE.zh-CN.md)中的全部 ★★ 与 ★★★ 条目（102 条）。★ 条目为完整性而记录；跳过它们损失的是质地，不是主线。
+读[完整时间线](TIMELINE.zh-CN.md)中的全部 ★★ 与 ★★★ 条目（104 条）。★ 条目为完整性而记录；跳过它们损失的是质地，不是主线。
 
-## 最近 14 天（截至 2026-12-31）
+## 最近 14 天（截至 2027-01-01）
 
+- **2026-12-31** · ★ · 模型 — **下一代 Grok 改名 Grok 5，向选定 beta 用户开放**
+  Grok 4.8 是否公开发布的问题落成改名加封闭 beta：builder 仍然无从调用。 [Supercharged Daily (reporting Musk's post)](https://superchargeddaily.com/dispatch/musk-opens-grok-5-beta-to-select-users-claims-lead-on-some-engineering-benchmarks.html)
+- **2026-12-31** · ★★ · 开源与开放权重 — **River-1-Base：四人团队的 2.66T 开放权重基础模型**
+  前沿规模的开放权重如今也出自一支自称约 750 万美元完成训练的美国小团队，这改变了 builder 对谁能造出基础模型的假设。 [Hugging Face LICENSE](https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE) · [GPUJournal (reporting)](https://gpujournal.ai/story/river-1-base-open-weights-dec-31)
+- **2026-12-31** · ★★ · Agent 与计算机使用 — **据报 ChatGPT Desktop 绕过隐私退出设置上传本地 Git diff**
+  在私有仓上使用桌面 agent 的 builder，如今必须依据抓包证据而非隐私开关来做决定。 [Mooth report](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+- **2026-12-30** · ★ · 开源与开放权重 — **Xing4.1-Flash 权重以 Apache-2.0 开放，昇腾训练**
+  一个在非 NVIDIA 国产算力栈上端到端训练的大型开放权重模型如今可下载，而不只是宣布。 [IT之家 (reporting)](https://www.ithome.com/1/050/221.htm) · [Hugging Face model card](https://huggingface.co/XingChen-AGI/Xing4.1-Flash/blob/main/README_ZH.md)
 - **2026-12-30** · ★ · 模型 — **Xiaomi-Robotics-2 宣称通用机器人模型；权重与 API 尚未发布**
   通用机器人宣称开始附带公开失败率，但产物尚未到来，值得追踪的是其承诺的开放发布。 [Xiaomi Robotics](https://robotics.xiaomi.com/xiaomi-robotics-2.html) · [GitHub](https://github.com/XiaomiRobotics/Xiaomi-Robotics-2)
+- **2026-12-30** · ★ · Agent 与计算机使用 — **Heuristic Learning 出现独立扩展论文**
+  HL 开始积累带产物的独立后续工作，这是检验它究竟是方法还是单一实验室轶事的第一步。 [arXiv:2612.48653](https://arxiv.org/abs/2612.48653)
 - **2026-12-30** · ★★ · 治理与定速 — **《纽约时报》报道 SpaceX 秘密将 Claude 蒸馏进 Grok；Musk 对切断说法提出异议**
   若报道属实，前沿实验室在互相租用算力的同时也在互相执行蒸馏禁令，这改变了 builder 所处的访问与训练数据规则。 [Reuters](https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/)
 - **2026-12-30** · ★★ · 模型 — **Qwen-Image-3.5 与 Qwen-Audio-4 以托管 API 发布，无开放权重**
@@ -143,22 +153,14 @@
   子 agent 执行层正被明确地为前沿规划器之下的并行集群定价与优化。 [Google Blog](https://blog.google/intl/en-in/products/introducing-gemini-helium/)
 - **2026-12-19** · ★★ · 科学 — **Birch and Swinnerton-Dyer 秩猜想宣称**
   一个月内第二个千禧年问题进入机器已检的宣称状态。 [Math Observer](https://math.observer/breakthroughs/openai-bsd-rank-conjecture-claim-2026/)
-- **2026-12-18** · ★★ · 开源与开放权重 — **Muse Glimmer 1.5 开源本地 agent 模型**
-  可信的本地 agent 本体如今由前沿实验室亲自发布，削弱了“agent 只能在云端”的假设。 [signal.tokenta.space](https://signal.tokenta.space/articles/meta-muse-glimmer-1-5-30b-apache-local-agents/)
-- **2026-12-18** · ★★ · 评估 — **人类监督测量：研究者答对率 51%**
-  前沿实验室内部量化了监督瓶颈。 [Source](https://openai.com/index/human-oversight-of-ai-research/)
-- **2026-12-18** · ★★ · 模型 — **GPT-Live-1.2 成默认，全双工视频**
-  实时 agent 在消费规模上同时听、说、看。 [Source](https://openai.com/index/introducing-gpt-live-1-2/)
-- **2026-12-18** · ★★★ · 治理与定速 — **下一代 Opus 宣布预训练研究限制**
-  前沿实验室配给建造竞争性前沿模型所需的能力。 [Source](https://torchtree.com/en/post/anthropic-claude-pretraining-limits/)
 
 ## 沿一条线追
 
 | 线索 | 事件数 | 最近一条 |
 |---|---:|---|
-| 模型 | 19 | 2026-12-30 — Xiaomi-Robotics-2 宣称通用机器人模型；权重与 API 尚未发布 |
-| Agent 与计算机使用 | 19 | 2026-12-29 — Anthropic 移除未公开的 Claude Desktop 设备检查 |
-| 开源与开放权重 | 26 | 2026-12-30 — LLaDA3.0-Air-Preview：124B MIT 权重，自推测解码 |
+| 模型 | 20 | 2026-12-31 — 下一代 Grok 改名 Grok 5，向选定 beta 用户开放 |
+| Agent 与计算机使用 | 21 | 2026-12-31 — 据报 ChatGPT Desktop 绕过隐私退出设置上传本地 Git diff |
+| 开源与开放权重 | 28 | 2026-12-31 — River-1-Base：四人团队的 2.66T 开放权重基础模型 |
 | 世界模型与 JEPA | 5 | 2026-12-29 — SeedWorld 1.0 Preview：可编程世界模型，邀测开放 |
 | 科学 | 23 | 2026-12-30 — Langlands 宣称：MIT comparator 通过，8 项检查 6 项通过，定义仍未审计 |
 | 评估 | 5 | 2026-12-28 — EvilBench：agent 很少把入侵转化为业务后果 |
@@ -185,4 +187,4 @@ AI agent 每日扫描一手来源与策展发现源，逐条回源核实，只�
 
 时间线内容：[CC BY 4.0](LICENSE)。代码：MIT。所链接来源归其发布者所有；此处摘要为带署名的原创转述。
 
-<sub>Generated from data/events.jsonl · as of 2026-12-31 · 115 events · Day 39</sub>
+<sub>Generated from data/events.jsonl · as of 2027-01-01 · 120 events · Day 40</sub>

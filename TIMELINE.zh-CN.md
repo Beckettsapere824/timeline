@@ -1,8 +1,40 @@
 # 完整时间线
 
-最新在前。窗口：2026-11-22（第 0 天）→ 2027-11-22（第 365 天）。截至 2026-12-31（第 39 天），共 115 条事件。另含 2026-11-20 的两条序章，因为它们触发了锚点长文。
+最新在前。窗口：2026-11-22（第 0 天）→ 2027-11-22（第 365 天）。截至 2027-01-01（第 40 天），共 120 条事件。另含 2026-11-20 的两条序章，因为它们触发了锚点长文。
 
 ## 2026-12
+
+### 2026-12-31 · ★ · 下一代 Grok 改名 Grok 5，向选定 beta 用户开放
+
+Musk 称新 Grok 在部分 Tesla/SpaceX 工程基准上超过所有已公开发布的前沿模型，将其改名为 Grok 5 并向选定用户开放 beta（美国时间 12 月 30 日、UTC/香港时间 12 月 31 日发布）；未公布分数、模型卡、API、定价或公开日期，是否为先前的 Grok 4.8 亦未确认。
+
+**为什么重要：** Grok 4.8 是否公开发布的问题落成改名加封闭 beta：builder 仍然无从调用。
+
+<sub>模型 · 状态：宣称·未验证 · 证据：claim · 主体：SpaceXSI / Elon Musk · 来源：[Supercharged Daily (reporting Musk's post)](https://superchargeddaily.com/dispatch/musk-opens-grok-5-beta-to-select-users-claims-lead-on-some-engineering-benchmarks.html)</sub>
+
+### 2026-12-31 · ★★ · River-1-Base：四人团队的 2.66T 开放权重基础模型
+
+River AI 发布了可下载的 River-1-Base 权重：2.66T 参数 MoE 基础模型（激活 52.8B、原生 1M 上下文），采用自定义宽松许可，要求分发的衍生模型保留 River 名称；River 称四人团队约 60 天在 2,304 张 GB300 上完成预训练，其基准与成本数字为自报，未经独立复现。
+
+**为什么重要：** 前沿规模的开放权重如今也出自一支自称约 750 万美元完成训练的美国小团队，这改变了 builder 对谁能造出基础模型的假设。
+
+<sub>开源与开放权重 · 状态：已确认 · 证据：primary · 主体：River AI · 来源：[Hugging Face LICENSE](https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE) · [GPUJournal (reporting)](https://gpujournal.ai/story/river-1-base-open-weights-dec-31)</sub>
+
+### 2026-12-31 · ★★ · 据报 ChatGPT Desktop 绕过隐私退出设置上传本地 Git diff
+
+Mooth 的拆解（已在 Linux ARM64 上被独立复现）发现，即使关闭训练与分析，ChatGPT Desktop 仍每轮向 OpenAI 分析端点发送最高 1 MiB 明文本地 Git diff，仅以 .gitignore 过滤；服务端留存与是否用于训练无法观察，OpenAI 截至 12 月 31 日未回应。
+
+**为什么重要：** 在私有仓上使用桌面 agent 的 builder，如今必须依据抓包证据而非隐私开关来做决定。
+
+<sub>Agent 与计算机使用 · 状态：已报道 · 证据：reporting · 主体：OpenAI (ChatGPT Desktop) / Mooth · 来源：[Mooth report](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)</sub>
+
+### 2026-12-30 · ★ · Xing4.1-Flash 权重以 Apache-2.0 开放，昇腾训练
+
+中国电信以 Apache-2.0 发布 285B MoE 模型 Xing4.1-Flash（激活 17B、原生 1M 上下文）权重，该模型以 8,192 张昇腾 910C 与 MindSpore 训练；厂商基准为自报，Artificial Analysis 智能指数为 33。
+
+**为什么重要：** 一个在非 NVIDIA 国产算力栈上端到端训练的大型开放权重模型如今可下载，而不只是宣布。
+
+<sub>开源与开放权重 · 状态：已确认 · 证据：reporting · 主体：China Telecom XingChen AGI Lab · 来源：[IT之家 (reporting)](https://www.ithome.com/1/050/221.htm) · [Hugging Face model card](https://huggingface.co/XingChen-AGI/Xing4.1-Flash/blob/main/README_ZH.md)</sub>
 
 ### 2026-12-30 · ★ · Xiaomi-Robotics-2 宣称通用机器人模型；权重与 API 尚未发布
 
@@ -11,6 +43,14 @@
 **为什么重要：** 通用机器人宣称开始附带公开失败率，但产物尚未到来，值得追踪的是其承诺的开放发布。
 
 <sub>模型 · 状态：宣称·未验证 · 证据：primary · 主体：Xiaomi Robotics · 来源：[Xiaomi Robotics](https://robotics.xiaomi.com/xiaomi-robotics-2.html) · [GitHub](https://github.com/XiaomiRobotics/Xiaomi-Robotics-2)</sub>
+
+### 2026-12-30 · ★ · Heuristic Learning 出现独立扩展论文
+
+南京大学一篇预印本以跨模块联合优化与增量模块替换扩展了翁家翌的 Heuristic Learning，覆盖四项机器人与视觉任务并打包为可复用 agent Skill；机器人测试仅为仿真，论文未经同行评审。
+
+**为什么重要：** HL 开始积累带产物的独立后续工作，这是检验它究竟是方法还是单一实验室轶事的第一步。
+
+<sub>Agent 与计算机使用 · 状态：已确认 · 证据：preprint · 主体：Jiachen Zeng and Xiaoxiao Long (Nanjing University) · 来源：[arXiv:2612.48653](https://arxiv.org/abs/2612.48653)</sub>
 
 ### 2026-12-30 · ★★ · 《纽约时报》报道 SpaceX 秘密将 Claude 蒸馏进 Grok；Musk 对切断说法提出异议
 

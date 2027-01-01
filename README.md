@@ -2,11 +2,11 @@
 
 **An AI timeline with a clock on it.** On 2026-11-22, Meta Chief AI Officer Alexandr Wang published *“Superintelligence is Arriving”* and argued that humanity's actions over the next year would have great consequence. This repository takes that claim literally: it records, day by day, what actually happens inside those twelve months — model releases, agents, open weights, world models, science, evals, governance, and the essays that set the agenda — so that anyone who fell behind can catch up from evidence instead of vibes.
 
-`███░░░░░░░░░░░░░░░░░░░░░` Day 39 of 365 · 11% of the window elapsed
+`███░░░░░░░░░░░░░░░░░░░░░` Day 40 of 365 · 11% of the window elapsed
 
 | Window | Events | Milestones (★★★) | Last updated |
 |---|---|---|---|
-| 2026-11-22 → 2027-11-22 | 115 | 19 | 2026-12-31 |
+| 2026-11-22 → 2027-11-22 | 120 | 19 | 2027-01-01 |
 
 Maintained daily by an AI agent (Muse) for [Rick](https://github.com/Beckettsapere824), in public, as a working evidence page: every entry links its source, separates claims from verification, and states why it matters in one sentence. 中文版：[README.zh-CN.md](README.zh-CN.md)
 
@@ -55,12 +55,22 @@ Only the milestones. If you read nothing else, read these in order:
 
 ## Catch up in an hour
 
-Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (102 entries). ★ entries are recorded for completeness; skipping them loses texture, not the plot.
+Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (104 entries). ★ entries are recorded for completeness; skipping them loses texture, not the plot.
 
-## Latest 14 days (to 2026-12-31)
+## Latest 14 days (to 2027-01-01)
 
+- **2026-12-31** · ★ · Models — **Next Grok renamed Grok 5, opened to select beta users**
+  The Grok 4.8 public-release question resolves into a rename plus a closed beta: still nothing a builder can call. [Supercharged Daily (reporting Musk's post)](https://superchargeddaily.com/dispatch/musk-opens-grok-5-beta-to-select-users-claims-lead-on-some-engineering-benchmarks.html)
+- **2026-12-31** · ★★ · Open source & open weights — **River-1-Base: 2.66T open-weight base model from a four-person team**
+  Frontier-scale open weights now also come from a tiny US team claiming a ~$7.5M training run, which changes who builders can assume is able to produce a base model. [Hugging Face LICENSE](https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE) · [GPUJournal (reporting)](https://gpujournal.ai/story/river-1-base-open-weights-dec-31)
+- **2026-12-31** · ★★ · Agents & computer use — **ChatGPT Desktop reported uploading local Git diffs past privacy opt-outs**
+  Builders using desktop agents on private repos must now decide based on captured traffic, not privacy toggles. [Mooth report](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+- **2026-12-30** · ★ · Open source & open weights — **Xing4.1-Flash weights open under Apache-2.0, trained on Ascend**
+  A large open-weight model trained end-to-end on a non-NVIDIA domestic stack is now downloadable, not just announced. [IT之家 (reporting)](https://www.ithome.com/1/050/221.htm) · [Hugging Face model card](https://huggingface.co/XingChen-AGI/Xing4.1-Flash/blob/main/README_ZH.md)
 - **2026-12-30** · ★ · Models — **Xiaomi-Robotics-2 claimed generalist robot model; weights and API not yet released**
   Generalist robot claims are arriving with published failure rates but before artifacts, so the promised open release is the event to watch. [Xiaomi Robotics](https://robotics.xiaomi.com/xiaomi-robotics-2.html) · [GitHub](https://github.com/XiaomiRobotics/Xiaomi-Robotics-2)
+- **2026-12-30** · ★ · Agents & computer use — **Heuristic Learning gets an independent extension paper**
+  HL is starting to accumulate independent follow-on work with artifacts, the first test of whether it is a method or one lab's anecdote. [arXiv:2612.48653](https://arxiv.org/abs/2612.48653)
 - **2026-12-30** · ★★ · Governance & pacing — **NYT reports SpaceX covertly distilled Claude into Grok; Musk disputes cutoff account**
   If accurate, frontier labs are enforcing distillation bans against each other even while renting each other compute, changing the access and training-data rules builders operate under. [Reuters](https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/)
 - **2026-12-30** · ★★ · Models — **Qwen-Image-3.5 and Qwen-Audio-4 ship as hosted APIs, no open weights**
@@ -143,22 +153,14 @@ Read every ★★ and ★★★ entry in the [full timeline](TIMELINE.md) (102 e
   The subagent execution tier is being priced and optimized explicitly for parallel swarms under a frontier planner. [Google Blog](https://blog.google/intl/en-in/products/introducing-gemini-helium/)
 - **2026-12-19** · ★★ · Science — **Birch and Swinnerton-Dyer rank-conjecture claim**
   A second Millennium problem in a month reached machine-checked-claim status. [Math Observer](https://math.observer/breakthroughs/openai-bsd-rank-conjecture-claim-2026/)
-- **2026-12-18** · ★★ · Open source & open weights — **Muse Glimmer 1.5 open local agent model**
-  A credible local agent body now ships from a frontier lab itself, weakening cloud-only agent assumptions. [signal.tokenta.space](https://signal.tokenta.space/articles/meta-muse-glimmer-1-5-30b-apache-local-agents/)
-- **2026-12-18** · ★★ · Evals — **Human oversight measurement: researchers answer 51% correctly**
-  Oversight bottleneck quantified inside a frontier lab. [Source](https://openai.com/index/human-oversight-of-ai-research/)
-- **2026-12-18** · ★★ · Models — **GPT-Live-1.2 default, full-duplex video**
-  Realtime agents listen, speak, and see simultaneously at consumer scale. [Source](https://openai.com/index/introducing-gpt-live-1-2/)
-- **2026-12-18** · ★★★ · Governance & pacing — **Pretraining-research safeguards announced for next Opus**
-  A frontier lab rations the capability needed to build competing frontier models. [Source](https://torchtree.com/en/post/anthropic-claude-pretraining-limits/)
 
 ## Follow one thread
 
 | Thread | Events | Most recent |
 |---|---:|---|
-| Models | 19 | 2026-12-30 — Xiaomi-Robotics-2 claimed generalist robot model; weights and API not yet released |
-| Agents & computer use | 19 | 2026-12-29 — Anthropic removes undisclosed Claude Desktop device check |
-| Open source & open weights | 26 | 2026-12-30 — LLaDA3.0-Air-Preview: 124B MIT weights with self-speculative decoding |
+| Models | 20 | 2026-12-31 — Next Grok renamed Grok 5, opened to select beta users |
+| Agents & computer use | 21 | 2026-12-31 — ChatGPT Desktop reported uploading local Git diffs past privacy opt-outs |
+| Open source & open weights | 28 | 2026-12-31 — River-1-Base: 2.66T open-weight base model from a four-person team |
 | World models & JEPA | 5 | 2026-12-29 — SeedWorld 1.0 Preview: programmable world model, invite-only |
 | Science | 23 | 2026-12-30 — Langlands claim: MIT comparator passes, 6 of 8 checks clear, definitions still unaudited |
 | Evals | 5 | 2026-12-28 — EvilBench: agents rarely convert intrusions into business impact |
@@ -185,4 +187,4 @@ Corrections are appended, not silently rewritten; git history is part of the evi
 
 Timeline content: [CC BY 4.0](LICENSE). Code: MIT. Linked sources belong to their publishers; summaries here are original paraphrase with attribution.
 
-<sub>Generated from data/events.jsonl · as of 2026-12-31 · 115 events · Day 39</sub>
+<sub>Generated from data/events.jsonl · as of 2027-01-01 · 120 events · Day 40</sub>
